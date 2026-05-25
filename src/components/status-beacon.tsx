@@ -1,0 +1,60 @@
+"use client";
+
+import { Radio } from "lucide-react";
+import { useEffect, useState } from "react";
+import type { ServerStatus } from "@/lib/server-status";
+
+type StatusBeaconProps = {
+  initialStatus: ServerStatus;
+};
+
+export function StatusBeacon({ initialStatus }: StatusBeaconProps) {
+  const [status, setStatus] = useState(initialStatus);
+
+  useEffect(() => {
+    let cancelled = false;
+
+    async function loadStatus() {
+      const response = await fetch("/api/server-status", {
+        cache: "no-store"
+      });
+
+      if (!response.ok || cancelled) {
+        return;
+      }
+
+      const payload = (await response.json()) as ServerStatus;
+      setStatus(payload);
+    }
+
+    void loadStatus();
+    const interval = window.setInterval(() => void loadStatus(), 60_000);
+
+    return () => {
+      cancelled = true;
+      window.clearInterval(interval);
+    };
+  }, []);
+
+  return (
+    <div className="grid gap-3 rounded border border-amber-300/20 bg-amber-300/5 p-4 text-sm text-amber-100">
+      <div className="flex items-center gap-3">
+        <span className="relative grid h-8 w-8 place-items-center rounded border border-amber-300/30">
+          <span className="absolute h-2 w-2 animate-ping rounded-full bg-amber-300" />
+          <Radio size={15} />
+        </span>
+        <div>
+          <p className="text-[0.68rem] font-bold uppercase text-amber-200/70">
+            Estado do beta
+          </p>
+          <p>{status.message}</p>
+        </div>
+      </div>
+      {status.nextTestWindow ? (
+        <p className="border-t border-amber-300/10 pt-3 text-xs text-amber-100/75">
+          Proxima janela: {status.nextTestWindow}
+        </p>
+      ) : null}
+    </div>
+  );
+}

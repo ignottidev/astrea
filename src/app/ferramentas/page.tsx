@@ -1,0 +1,79 @@
+import { ArrowRight, Calculator, MessageCircle, ScrollText } from "lucide-react";
+import Link from "next/link";
+import { Header } from "@/components/header";
+import { MotionSection } from "@/components/motion-section";
+import { NexusPlanner } from "@/components/nexus-planner";
+import { PageMotion } from "@/components/page-motion";
+import { SiteFooter } from "@/components/site-footer";
+import { discordInvite, toolSummaries } from "@/lib/content";
+
+export default function ToolsPage() {
+  return (
+    <main className="site-shell">
+      <PageMotion />
+      <Header />
+
+      <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
+        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,0.5fr)] lg:items-end">
+          <div className="page-hero-copy">
+            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              Ferramentas
+            </p>
+            <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
+              Planeje antes de marchar.
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
+              Calculadoras simples com base nas regras publicas do mod:
+              HP do Nexus, cap de chunks, tributo de vassalagem, taxa P2P e
+              resumo de guerra formal.
+            </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href={discordInvite}
+                className="button-primary inline-flex gap-3"
+                rel="noreferrer"
+                target="_blank"
+              >
+                Tirar duvidas no Discord
+                <MessageCircle size={17} />
+              </a>
+              <Link href="/avancado" className="button-secondary inline-flex gap-3">
+                Abrir receitas
+                <ArrowRight size={17} />
+              </Link>
+            </div>
+          </div>
+
+          <div className="feature-quote page-reveal">
+            <Calculator size={34} />
+            <h2 className="display">Numeros mudam decisoes.</h2>
+            <span>
+              Estas ferramentas evitam promessa vaga: cada resultado aponta
+              para uma regra documentada ou para um campo marcado como em breve.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <MotionSection className="section-frame px-5 py-8 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-2 xl:grid-cols-4">
+          {toolSummaries.map((tool) => (
+            <article key={tool.title} className="motion-card lore-card">
+              <ScrollText className="text-[var(--old-gold)]" size={24} />
+              <h2 className="display mt-6 text-2xl">{tool.title}</h2>
+              <p className="mt-3 text-sm leading-6 text-zinc-400">{tool.text}</p>
+            </article>
+          ))}
+        </div>
+      </MotionSection>
+
+      <MotionSection className="px-5 py-8 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <NexusPlanner />
+        </div>
+      </MotionSection>
+
+      <SiteFooter />
+    </main>
+  );
+}

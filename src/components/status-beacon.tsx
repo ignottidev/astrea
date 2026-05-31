@@ -1,12 +1,14 @@
 "use client";
 
-import { Radio } from "lucide-react";
+import { Radio, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { ServerStatus } from "@/lib/server-status";
 
 type StatusBeaconProps = {
   initialStatus: ServerStatus;
 };
+
+const numberFormat = new Intl.NumberFormat("pt-BR");
 
 export function StatusBeacon({ initialStatus }: StatusBeaconProps) {
   const [status, setStatus] = useState(initialStatus);
@@ -54,9 +56,20 @@ export function StatusBeacon({ initialStatus }: StatusBeaconProps) {
           <p>{status.message}</p>
         </div>
       </div>
+      {typeof status.onlineCount === "number" && status.onlineCount > 0 ? (
+        <p className="flex items-center gap-2 border-t border-amber-300/10 pt-3 text-xs font-bold text-emerald-200">
+          <Users size={14} />
+          <span>
+            <strong className="text-emerald-100">
+              {numberFormat.format(status.onlineCount)}
+            </strong>{" "}
+            online agora no Discord oficial
+          </span>
+        </p>
+      ) : null}
       {status.nextTestWindow ? (
         <p className="border-t border-amber-300/10 pt-3 text-xs text-amber-100/75">
-          Proxima janela: {status.nextTestWindow}
+          Próxima janela: {status.nextTestWindow}
         </p>
       ) : null}
     </div>

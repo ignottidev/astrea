@@ -35,6 +35,7 @@ import {
   discordChecklist,
   factionSystems,
   faqItems,
+  founderReward,
   heroSignals,
   loreBeats,
   mediaSlots,
@@ -45,6 +46,7 @@ import {
   systemShowcase,
   visualGallery
 } from "@/lib/content";
+import { getDiscordPresence } from "@/lib/discord-presence";
 import { getServerStatus } from "@/lib/server-status";
 
 const systemIcons = [Crown, Compass, Swords, Handshake, Banknote, Gem, Shield];
@@ -81,13 +83,14 @@ const campaignHubs = [
   }
 ];
 
-export default function Home() {
-  const status = getServerStatus();
+export default async function Home() {
+  const presence = await getDiscordPresence();
+  const status = { ...getServerStatus(), onlineCount: presence?.online ?? null };
   const commandSignals = heroSignals.map((signal, index) =>
     index === 2
       ? {
           ...signal,
-          value: status.operationalState === "maintenance" ? "Manutencao" : "Discord oficial",
+          value: status.operationalState === "maintenance" ? "Manutenção" : "Discord oficial",
           detail: status.phase
         }
       : signal
@@ -163,7 +166,7 @@ export default function Home() {
                   key={item.label}
                   className="signal-card border border-white/10 bg-black/24 px-4 py-3 backdrop-blur"
                 >
-                  <p className="text-[0.62rem] font-bold uppercase text-zinc-500">
+                  <p className="text-[0.62rem] font-bold uppercase text-zinc-400">
                     {item.label}
                   </p>
                   <p className="mt-1 text-[0.82rem] font-bold uppercase text-white">
@@ -313,7 +316,7 @@ export default function Home() {
               </div>
               <div className="flex items-center gap-3">
                 <Hammer size={18} className="text-amber-200" />
-                Arietes reforcam a leitura de cerco e invasao.
+                Aríetes reforçam a leitura de cerco e invasão.
               </div>
             </div>
           </div>
@@ -425,7 +428,7 @@ export default function Home() {
                 </p>
                 <div className="mt-5 flex items-end gap-3">
                   <span className="display text-5xl text-white">{item.value}</span>
-                  <span className="pb-2 text-xs font-bold uppercase text-zinc-500">
+                  <span className="pb-2 text-xs font-bold uppercase text-zinc-400">
                     {item.label}
                   </span>
                 </div>
@@ -441,7 +444,7 @@ export default function Home() {
                   <Icon className="text-[var(--old-gold)]" size={32} strokeWidth={1.8} />
                   <h3 className="display mt-7 text-2xl">{system.title}</h3>
                   <p className="mt-3 text-sm leading-6 text-zinc-400">{system.text}</p>
-                  <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-500">
+                  <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-400">
                     {system.facts.map((fact) => (
                       <li key={fact} className="flex items-center gap-2">
                         <CircleDot size={11} className="text-emerald-300" />
@@ -501,7 +504,7 @@ export default function Home() {
                   </span>
                   <div>
                     <p className="font-bold text-zinc-100">{step.title}</p>
-                    <p className="text-sm leading-6 text-zinc-500">{step.text}</p>
+                    <p className="text-sm leading-6 text-zinc-400">{step.text}</p>
                   </div>
                 </div>
               ))}
@@ -528,7 +531,11 @@ export default function Home() {
               width={382}
             />
             <div className="relative z-10 max-w-2xl">
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              <span className="founder-badge inline-flex items-center gap-2 rounded-full border border-amber-300/45 bg-amber-300/10 px-3 py-1 text-[0.66rem] font-bold uppercase tracking-[0.12em] text-amber-100">
+                <Crown size={13} />
+                {founderReward.badge}
+              </span>
+              <p className="mt-4 text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
                 Portão do beta
               </p>
               <h3 className="display mt-4 text-5xl leading-none md:text-7xl">
@@ -539,6 +546,10 @@ export default function Home() {
                 e organização das facções. Entre, leia o passo a passo e aguarde
                 as instruções da equipe.
               </p>
+              <div className="mt-6 flex items-start gap-3 rounded border border-amber-300/30 bg-amber-300/[0.07] p-4">
+                <Crown size={20} className="mt-0.5 shrink-0 text-amber-200" />
+                <p className="text-sm leading-6 text-amber-100/90">{founderReward.text}</p>
+              </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
                   href={discordInvite}

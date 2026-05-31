@@ -1,13 +1,19 @@
 import { NextResponse } from "next/server";
+import { getDiscordPresence } from "@/lib/discord-presence";
 import { getServerStatus } from "@/lib/server-status";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-export function GET() {
-  return NextResponse.json(getServerStatus(), {
-    headers: {
-      "cache-control": "no-store"
+export async function GET() {
+  const presence = await getDiscordPresence();
+
+  return NextResponse.json(
+    { ...getServerStatus(), onlineCount: presence?.online ?? null },
+    {
+      headers: {
+        "cache-control": "no-store"
+      }
     }
-  });
+  );
 }

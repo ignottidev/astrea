@@ -1,6 +1,7 @@
 .next/
 node_modules/
 coverage/
+*.tsbuildinfo
 dist/
 out/
 .env

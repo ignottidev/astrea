@@ -177,7 +177,7 @@ function CompactFacts({
       <div className="mt-6 grid gap-3">
         {facts.map((fact) => (
           <div key={fact.label} className="command-row grid gap-2 rounded border border-white/10 bg-black/20 p-4 sm:grid-cols-[0.26fr_0.22fr_0.52fr]">
-            <p className="text-xs font-bold uppercase text-zinc-500">{fact.label}</p>
+            <p className="text-xs font-bold uppercase text-zinc-400">{fact.label}</p>
             <p className="font-bold text-amber-100">{fact.value}</p>
             <p className="text-sm leading-6 text-zinc-400">{fact.text}</p>
           </div>

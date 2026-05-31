@@ -32,11 +32,6 @@ html {
   scroll-margin-top: 6.5rem;
 }
 
-#discord {
-  margin-top: -6.5rem;
-  padding-top: calc(2rem + 6.5rem);
-}
-
 body {
   margin: 0;
   min-height: 100vh;
@@ -145,118 +140,6 @@ body::after {
   animation-duration: 19s;
 }
 
-.fortress-stage {
-  filter: drop-shadow(0 24px 80px rgba(0, 0, 0, 0.42));
-}
-
-.war-table {
-  position: absolute;
-  left: 50%;
-  top: 58%;
-  width: min(36rem, 76%);
-  height: min(19rem, 42%);
-  border: 1px solid rgba(214, 169, 79, 0.24);
-  border-radius: 8px;
-  clip-path: polygon(7% 18%, 90% 4%, 100% 74%, 18% 96%, 0 36%);
-  background:
-    radial-gradient(ellipse at center, rgba(31, 95, 76, 0.28), transparent 62%),
-    repeating-linear-gradient(90deg, rgba(214, 169, 79, 0.16) 0 1px, transparent 1px 56px),
-    repeating-linear-gradient(0deg, rgba(245, 247, 250, 0.05) 0 1px, transparent 1px 42px);
-  box-shadow:
-    inset 0 0 80px rgba(0, 0, 0, 0.35),
-    0 24px 90px rgba(0, 0, 0, 0.38);
-  transform: translate(-50%, -50%) perspective(280px) rotateX(58deg) rotateZ(-7deg);
-}
-
-.castle-sigil {
-  position: absolute;
-  left: 50%;
-  top: 44%;
-  display: grid;
-  width: 5.4rem;
-  height: 5.4rem;
-  place-items: center;
-  border: 1px solid rgba(214, 169, 79, 0.42);
-  border-radius: 8px;
-  color: #f5f7fa;
-  background:
-    linear-gradient(145deg, rgba(201, 150, 67, 0.2), rgba(47, 111, 78, 0.16)),
-    rgba(10, 9, 6, 0.72);
-  box-shadow: 0 0 50px rgba(214, 169, 79, 0.18);
-  transform: translate(-50%, -50%) rotate(45deg);
-}
-
-.castle-sigil span {
-  display: block;
-  transform: rotate(-45deg);
-}
-
-.castle-keep {
-  position: absolute;
-  width: 6.2rem;
-  height: 3.8rem;
-  border: 1px solid rgba(245, 247, 250, 0.12);
-  border-radius: 7px 7px 18px 18px;
-  background:
-    linear-gradient(180deg, rgba(214, 169, 79, 0.12), transparent 32%),
-    linear-gradient(145deg, rgba(17, 24, 39, 0.96), rgba(6, 8, 15, 0.72));
-  box-shadow:
-    inset 0 0 26px rgba(214, 169, 79, 0.06),
-    0 20px 70px rgba(0, 0, 0, 0.35);
-  animation: keep-float 7s ease-in-out infinite alternate;
-}
-
-.castle-keep::before {
-  position: absolute;
-  left: 14%;
-  right: 14%;
-  top: -1.6rem;
-  height: 1.7rem;
-  content: "";
-  clip-path: polygon(0 100%, 16% 24%, 32% 100%, 50% 8%, 68% 100%, 84% 24%, 100% 100%);
-  background: linear-gradient(180deg, rgba(214, 169, 79, 0.7), rgba(31, 95, 76, 0.18));
-}
-
-.castle-keep-left {
-  left: 20%;
-  top: 55%;
-}
-
-.castle-keep-right {
-  right: 13%;
-  top: 34%;
-  scale: 0.86;
-  animation-delay: -1.5s;
-}
-
-.castle-keep-front {
-  left: 54%;
-  top: 72%;
-  scale: 1.08;
-  animation-delay: -2.4s;
-}
-
-.war-banner {
-  position: absolute;
-  width: 1.1rem;
-  height: 6rem;
-  border-left: 2px solid rgba(214, 169, 79, 0.42);
-  background: linear-gradient(90deg, rgba(47, 111, 78, 0.74), rgba(143, 47, 60, 0.5));
-  clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 58%, 0 70%);
-  animation: banner-sway 3.8s ease-in-out infinite alternate;
-}
-
-.war-banner-left {
-  left: 31%;
-  top: 36%;
-}
-
-.war-banner-right {
-  right: 24%;
-  top: 49%;
-  animation-delay: -1.2s;
-}
-
 a {
   color: inherit;
   text-decoration: none;
@@ -267,6 +150,16 @@ input,
 select,
 textarea {
   font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--old-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 ::selection {
@@ -282,30 +175,8 @@ textarea {
   text-transform: uppercase;
 }
 
-.brand-mark {
-  position: relative;
-  display: grid;
-  width: 2.65rem;
-  height: 2.65rem;
-  place-items: center;
-  border: 1px solid rgba(201, 150, 67, 0.42);
-  border-radius: 6px;
-  color: var(--parchment);
-  background:
-    radial-gradient(circle at 50% 30%, rgba(244, 234, 210, 0.13), transparent 44%),
-    linear-gradient(145deg, rgba(201, 150, 67, 0.18), rgba(47, 111, 78, 0.12)),
-    rgba(0, 0, 0, 0.32);
-  box-shadow:
-    inset 0 0 20px rgba(201, 150, 67, 0.08),
-    0 0 28px rgba(201, 150, 67, 0.14);
-}
-
 .brand-name {
   text-shadow: 0 0 24px rgba(201, 150, 67, 0.12);
-}
-
-.brand-subtitle {
-  color: rgba(198, 188, 166, 0.7);
 }
 
 .site-header {
@@ -482,15 +353,8 @@ textarea {
     display: none !important;
   }
 
-  .hero-signals,
-  .hero-scroll-cue,
-  .hero-caption,
-  .hero-hud .hud-panel:last-child {
+  .hero-signals {
     display: none !important;
-  }
-
-  .hero-hud {
-    width: 310px;
   }
 
   .hero-copy p:not(:first-child) {
@@ -722,66 +586,6 @@ textarea {
     linear-gradient(135deg, transparent, rgba(47, 111, 78, 0.14), transparent 54%);
 }
 
-.hero-command {
-  border-color: rgba(201, 150, 67, 0.32);
-  background:
-    radial-gradient(ellipse at 68% 12%, rgba(201, 150, 67, 0.18), transparent 20rem),
-    linear-gradient(180deg, rgba(34, 27, 16, 0.92), rgba(8, 7, 5, 0.8)),
-    rgba(10, 9, 6, 0.74);
-}
-
-.hero-video-window {
-  position: relative;
-  box-shadow:
-    inset 0 0 34px rgba(0, 0, 0, 0.45),
-    0 18px 70px rgba(0, 0, 0, 0.28);
-}
-
-.hero-video-window::after {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  content: "";
-  background:
-    linear-gradient(180deg, transparent 55%, rgba(0, 0, 0, 0.42)),
-    linear-gradient(90deg, rgba(201, 150, 67, 0.1), transparent 40%);
-}
-
-.command-step {
-  display: grid;
-  grid-template-columns: 2.25rem 1fr;
-  gap: 0.75rem;
-  align-items: start;
-  border: 1px solid rgba(244, 234, 210, 0.1);
-  border-radius: 7px;
-  padding: 0.82rem;
-  background: rgba(0, 0, 0, 0.24);
-}
-
-.command-step > span {
-  display: grid;
-  height: 2rem;
-  place-items: center;
-  border: 1px solid rgba(201, 150, 67, 0.42);
-  border-radius: 6px;
-  color: #f6d996;
-  font-size: 0.76rem;
-  font-weight: 800;
-}
-
-.command-step p {
-  color: var(--moon-white);
-  font-weight: 800;
-}
-
-.command-step small {
-  display: block;
-  margin-top: 0.2rem;
-  color: rgba(198, 188, 166, 0.68);
-  font-size: 0.82rem;
-  line-height: 1.55;
-}
-
 .oath-strip {
   overflow: hidden;
   border: 1px solid rgba(244, 234, 210, 0.12);
@@ -835,7 +639,7 @@ textarea {
 .compact-media-note p,
 .feature-quote p {
   display: block;
-  color: rgba(198, 188, 166, 0.66);
+  color: rgba(214, 205, 184, 0.86);
   font-size: 0.66rem;
   font-weight: 900;
   letter-spacing: 0.12em;
@@ -1224,7 +1028,7 @@ textarea {
 .tool-output span {
   display: block;
   margin-top: 0.45rem;
-  color: rgba(198, 188, 166, 0.68);
+  color: rgba(214, 205, 184, 0.82);
   font-size: 0.78rem;
 }
 
@@ -1324,8 +1128,7 @@ textarea {
 
 .panel,
 .button-primary,
-.button-secondary,
-.field {
+.button-secondary {
   position: relative;
 }
 
@@ -1361,44 +1164,6 @@ textarea {
 .lore-card > * {
   position: relative;
   z-index: 1;
-}
-
-.hero-hud {
-  justify-self: end;
-  width: min(330px, 100%);
-  gap: 12px;
-}
-
-.hud-panel {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid rgba(214, 169, 79, 0.2);
-  border-radius: 8px;
-  padding: 14px;
-  background:
-    linear-gradient(180deg, rgba(28, 23, 15, 0.76), rgba(10, 9, 6, 0.5)),
-    rgba(8, 7, 5, 0.48);
-  box-shadow:
-    0 18px 70px rgba(0, 0, 0, 0.3),
-    inset 0 0 32px rgba(214, 169, 79, 0.055);
-  backdrop-filter: blur(14px);
-}
-
-.signal-wave {
-  background:
-    linear-gradient(90deg, rgba(201, 150, 67, 0.08), rgba(201, 150, 67, 0.24), rgba(47, 111, 78, 0.1)),
-    repeating-linear-gradient(
-      90deg,
-      transparent 0 10px,
-      rgba(214, 169, 79, 0.86) 10px 12px,
-      transparent 12px 19px,
-      rgba(248, 193, 74, 0.56) 19px 20px,
-      transparent 20px 32px
-    );
-  background-size:
-    100% 100%,
-    86px 100%;
-  animation: signal-wave 1.7s linear infinite;
 }
 
 .system-card,
@@ -1644,66 +1409,6 @@ textarea {
   clip-path: polygon(0 100%, 0 35%, 12% 35%, 12% 18%, 24% 18%, 24% 35%, 40% 35%, 40% 6%, 58% 6%, 58% 35%, 74% 35%, 74% 18%, 86% 18%, 86% 35%, 100% 35%, 100% 100%);
 }
 
-.war-map-board {
-  background:
-    linear-gradient(90deg, rgba(214, 169, 79, 0.08), transparent 40%),
-    repeating-linear-gradient(90deg, rgba(214, 169, 79, 0.1) 0 1px, transparent 1px 48px),
-    repeating-linear-gradient(0deg, rgba(245, 247, 250, 0.045) 0 1px, transparent 1px 42px),
-    radial-gradient(ellipse at center, rgba(31, 95, 76, 0.18), transparent 64%);
-}
-
-.war-road {
-  position: absolute;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(214, 169, 79, 0.65), transparent);
-  transform-origin: left center;
-}
-
-.war-road-one {
-  left: 14%;
-  top: 61%;
-  width: 68%;
-  transform: rotate(-13deg);
-}
-
-.war-road-two {
-  left: 24%;
-  top: 35%;
-  width: 58%;
-  transform: rotate(18deg);
-}
-
-.war-map-keep {
-  position: absolute;
-  display: grid;
-  width: 3.25rem;
-  height: 3.25rem;
-  place-items: center;
-  border: 1px solid rgba(214, 169, 79, 0.34);
-  border-radius: 7px;
-  color: #f6d996;
-  background: rgba(8, 8, 13, 0.66);
-  box-shadow: 0 0 34px rgba(214, 169, 79, 0.1);
-}
-
-.war-map-standard {
-  position: absolute;
-  width: 1rem;
-  height: 3rem;
-  border-left: 2px solid rgba(245, 247, 250, 0.4);
-}
-
-.war-map-standard::after {
-  position: absolute;
-  left: 0.15rem;
-  top: 0;
-  width: 1.7rem;
-  height: 1.3rem;
-  content: "";
-  background: linear-gradient(90deg, rgba(47, 111, 78, 0.84), rgba(143, 47, 60, 0.62));
-  clip-path: polygon(0 0, 100% 0, 100% 78%, 0 58%);
-}
-
 .data-table {
   width: 100%;
   border-collapse: collapse;
@@ -1751,21 +1456,6 @@ textarea {
   background:
     radial-gradient(circle at 50% 0%, rgba(214, 169, 79, 0.08), transparent 44%),
     rgba(14, 12, 8, 0.86);
-}
-
-.relic-glyph {
-  display: grid;
-  width: 54px;
-  height: 54px;
-  place-items: center;
-  border: 1px solid currentColor;
-  border-radius: 8px;
-  background: color-mix(in srgb, currentColor 12%, transparent);
-  box-shadow: 0 0 36px color-mix(in srgb, currentColor 28%, transparent);
-}
-
-.relic-core {
-  animation: relic-core 3.8s ease-in-out infinite alternate;
 }
 
 .button-primary,
@@ -1829,27 +1519,6 @@ textarea {
   transform: translateX(36%);
 }
 
-.field {
-  width: 100%;
-  min-height: 50px;
-  border: 1px solid rgba(245, 247, 250, 0.14);
-  border-radius: 6px;
-  color: var(--moon-white);
-  background: rgba(10, 9, 6, 0.74);
-  outline: none;
-  padding: 14px 15px;
-  transition:
-    border-color 160ms ease,
-    box-shadow 160ms ease,
-    background 160ms ease;
-}
-
-.field:focus {
-  border-color: rgba(214, 169, 79, 0.72);
-  box-shadow: 0 0 0 3px rgba(214, 169, 79, 0.12);
-  background: rgba(24, 20, 13, 0.92);
-}
-
 .discord-access-card {
   position: relative;
   display: flex;
@@ -1908,10 +1577,6 @@ textarea {
   transform: translateY(-50%);
 }
 
-.field::placeholder {
-  color: rgba(245, 247, 250, 0.46);
-}
-
 .reveal-line {
   transform-origin: left center;
 }
@@ -1948,24 +1613,6 @@ textarea {
   }
 }
 
-@keyframes keep-float {
-  from {
-    translate: 0 -8px;
-  }
-  to {
-    translate: 0 10px;
-  }
-}
-
-@keyframes banner-sway {
-  from {
-    transform: skewX(-2deg) translateY(-2px);
-  }
-  to {
-    transform: skewX(4deg) translateY(3px);
-  }
-}
-
 @keyframes ember-lane {
   from {
     background-position:
@@ -1989,30 +1636,6 @@ textarea {
     background-position:
       120px -180px,
       212px -220px;
-  }
-}
-
-@keyframes signal-wave {
-  from {
-    background-position:
-      0 0,
-      0 0;
-  }
-  to {
-    background-position:
-      0 0,
-      86px 0;
-  }
-}
-
-@keyframes relic-core {
-  from {
-    filter: hue-rotate(0deg) drop-shadow(0 0 18px rgba(201, 150, 67, 0.45));
-    transform: translate(-50%, -50%) scale(0.96);
-  }
-  to {
-    filter: hue-rotate(8deg) drop-shadow(0 0 26px rgba(47, 111, 78, 0.42));
-    transform: translate(-50%, -50%) scale(1.04);
   }
 }
 

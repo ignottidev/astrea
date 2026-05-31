@@ -1,27 +1,8 @@
 import type { NextConfig } from "next";
 
-const isDevelopment = process.env.NODE_ENV !== "production";
-
+// A Content-Security-Policy é definida dinamicamente (com nonce) em
+// src/middleware.ts. Aqui ficam apenas os headers de segurança estáticos.
 const securityHeaders = [
-  {
-    key: "Content-Security-Policy",
-    value: [
-      "default-src 'self'",
-      `script-src 'self' 'unsafe-inline'${isDevelopment ? " 'unsafe-eval'" : ""}`,
-      "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: blob:",
-      "font-src 'self' data:",
-      "connect-src 'self'",
-      "frame-src 'none'",
-      "worker-src 'self' blob:",
-      "base-uri 'self'",
-      "form-action 'self'",
-      "frame-ancestors 'none'",
-      "manifest-src 'self'",
-      "object-src 'none'",
-      "upgrade-insecure-requests"
-    ].join("; ")
-  },
   {
     key: "Referrer-Policy",
     value: "strict-origin-when-cross-origin"

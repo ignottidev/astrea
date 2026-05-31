@@ -5,9 +5,9 @@ describe("official Astrea rules content", () => {
   it("summarizes the Discord regulation from the official PDF", () => {
     expect(discordRuleGroups.map((group) => group.title)).toEqual([
       "Respeito e boa conduta",
-      "Seguranca e conteudo",
-      "Comunicacao: chat e voz",
-      "Moderacao e suporte"
+      "Segurança e conteúdo",
+      "Comunicação: chat e voz",
+      "Moderação e suporte"
     ]);
 
     const allRules = discordRuleGroups.flatMap((group) => group.items).join(" ");
@@ -21,9 +21,9 @@ describe("official Astrea rules content", () => {
     expect(serverRuleGroups.map((group) => group.title)).toEqual([
       "Beta e reporte de bugs",
       "Integridade e gameplay honesta",
-      "Territorios, construcoes e raids",
+      "Territórios, construções e raids",
       "Conduta no jogo e chat",
-      "Sistema de punicoes"
+      "Sistema de punições"
     ]);
 
     const allRules = serverRuleGroups.flatMap((group) => group.items).join(" ");

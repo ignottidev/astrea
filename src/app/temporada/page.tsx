@@ -62,7 +62,7 @@ export default function SeasonPage() {
                 <MessageCircle size={17} />
               </a>
               <Link href="/ferramentas" className="button-secondary inline-flex gap-3">
-                Preparar estrategia
+                Preparar estratégia
                 <ArrowRight size={17} />
               </Link>
             </div>

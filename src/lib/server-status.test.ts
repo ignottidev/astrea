@@ -7,7 +7,7 @@ describe("getServerStatus", () => {
 
     expect(status.phase).toBe("beta-fechado");
     expect(status.operationalState).toBe("discord");
-    expect(status.discordInvite).toBe("https://discord.gg/jxtsFxTC95");
+    expect(status.discordInvite).toBe("https://discord.gg/27pN9eRUFW");
   });
 
   it("reads public status fields from explicit environment", () => {
@@ -37,6 +37,6 @@ describe("getServerStatus", () => {
     expect(status.phase).toBe("beta-fechado");
     expect(status.nextTestWindow).toBeNull();
     expect(status.message).toBe("Acesso ao beta centralizado no Discord oficial do Astrea.");
-    expect(status.discordInvite).toBe("https://discord.gg/jxtsFxTC95");
+    expect(status.discordInvite).toBe("https://discord.gg/27pN9eRUFW");
   });
 });

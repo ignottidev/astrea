@@ -36,7 +36,7 @@ export default function ReferencePage() {
               para problemas comuns antes de chamar a moderação.
             </p>
             <Link href="/avancado" className="button-primary mt-8 inline-flex gap-3">
-              Ver area avancada
+              Ver área avançada
               <ArrowRight size={17} />
             </Link>
           </div>

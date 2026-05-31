@@ -15,7 +15,7 @@ export const secondaryNavItems = [
   { href: "/sobre", label: "Sobre" }
 ];
 
-export const discordInvite = "https://discord.gg/jxtsFxTC95";
+export const discordInvite = "https://discord.gg/27pN9eRUFW";
 
 export const heroSignals = [
   {
@@ -89,7 +89,7 @@ export const serverPillars = [
     title: "Nexus como castelo",
     text:
       "O Nexus é o núcleo físico da facção. Ele funda a capital, abre o painel, sustenta claims e vira o alvo principal de qualquer cerco.",
-    facts: ["Chunk Zero protegida", "Painel por clique-direito", "Anti-boxing obrigatorio"]
+    facts: ["Chunk Zero protegida", "Painel por clique-direito", "Anti-boxing obrigatório"]
   },
   {
     title: "Economia como sustentação",
@@ -171,7 +171,7 @@ export const warMapNodes = [
   },
   {
     name: "Capital",
-    role: "Terras contiguas",
+    role: "Terras contíguas",
     detail:
       "Chunks conectadas ao Nexus. O cap cresce por nível: L1 9, L2 25, L3 49, L4 81, L5 121.",
     accent: "#2F6F4E",
@@ -180,9 +180,9 @@ export const warMapNodes = [
   },
   {
     name: "Outpost",
-    role: "Posto avancado",
+    role: "Posto avançado",
     detail:
-      "Posto avancado fora da capital, sem protecao total de bloco e vulneravel a cerco mesmo fora de guerra.",
+      "Posto avançado fora da capital, sem proteção total de bloco e vulnerável a cerco mesmo fora de guerra.",
     accent: "#C99643",
     x: 74,
     y: 34
@@ -207,8 +207,6 @@ export const warMapNodes = [
   }
 ];
 
-export const territoryNodes = warMapNodes;
-
 export const factionSystems = [
   {
     title: "Facções",
@@ -232,7 +230,7 @@ export const factionSystems = [
     title: "Diplomacia",
     text:
       "NEUTRAL, ENEMY e VASSAL definem a diplomacia. Marcar inimigo não inicia guerra; guerra é fluxo separado.",
-    facts: ["ENEMY unilateral", "VASSAL automatico", "20% de tributo"]
+    facts: ["ENEMY unilateral", "VASSAL automático", "20% de tributo"]
   },
   {
     title: "Economia",
@@ -301,7 +299,7 @@ export const relicSystems = [
     type: "Tecnologia Militar",
     accent: "#8F2F3C",
     text:
-      "Multiplica HP maximo do Nexus e burn duration dos Standards em x1,2 / x1,4 / x1,6."
+      "Multiplica HP máximo do Nexus e burn duration dos Standards em x1,2 / x1,4 / x1,6."
   },
   {
     name: "Strong Borders",
@@ -508,7 +506,7 @@ export const advancedSections = [
       "Comandos de suporte, bug report, preferências, ranking e Discord para manter a operação organizada durante o beta.",
     items: [
       "Tickets por /astrea help open",
-      "Bug report com snapshot tecnico",
+      "Bug report com snapshot técnico",
       "Preferências pessoais como friendly fire"
     ]
   }
@@ -539,7 +537,7 @@ export const economyFacts = [
 
 export const warFacts = [
   {
-    label: "Declaracao",
+    label: "Declaração",
     value: "5.000 IP",
     text: "Pago imediatamente pela facção atacante ao confirmar guerra."
   },
@@ -852,6 +850,13 @@ export const siegeAssets = [
       "A imagem reforça o ponto central da guerra: coordenar ataque, abrir caminho e atingir estruturas vitais."
   }
 ];
+
+export const founderReward = {
+  badge: "Recompensa de fundador",
+  title: "Entre no beta e garanta o cargo de Fundador",
+  text:
+    "Todo jogador que participa do beta fechado recebe o cargo de Fundador no Discord oficial — reconhecimento permanente de quem ergueu o reino antes da Temporada 0."
+};
 
 export const betaAccessSteps = [
   {

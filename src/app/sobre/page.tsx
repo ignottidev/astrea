@@ -94,7 +94,7 @@ export default function AboutPage() {
                 <Icon className="text-[var(--old-gold)]" size={34} strokeWidth={1.8} />
                 <h2 className="display mt-7 text-3xl">{pillar.title}</h2>
                 <p className="mt-3 text-sm leading-6 text-zinc-400">{pillar.text}</p>
-                <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-500">
+                <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-400">
                   {pillar.facts.map((fact) => (
                     <li key={fact}>{fact}</li>
                   ))}
@@ -131,7 +131,7 @@ export default function AboutPage() {
                 </p>
                 <div className="mt-5 flex items-end gap-3">
                   <span className="display text-5xl text-white">{item.value}</span>
-                  <span className="pb-2 text-xs font-bold uppercase text-zinc-500">
+                  <span className="pb-2 text-xs font-bold uppercase text-zinc-400">
                     {item.label}
                   </span>
                 </div>

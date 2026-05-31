@@ -42,7 +42,7 @@ export default function ToolsPage() {
                 rel="noreferrer"
                 target="_blank"
               >
-                Tirar duvidas no Discord
+                Tirar dúvidas no Discord
                 <MessageCircle size={17} />
               </a>
               <Link href="/avancado" className="button-secondary inline-flex gap-3">

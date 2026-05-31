@@ -51,7 +51,9 @@ O site nao coleta inscricoes. O acesso ao beta e organizado exclusivamente pelo 
 
 ## Seguranca
 
-- Headers de producao em `next.config.ts`: CSP, HSTS, X-Frame-Options, Referrer-Policy, Permissions-Policy e X-Content-Type-Options.
+- CSP com nonce por requisicao em `src/proxy.ts` (script-src sem `unsafe-inline` em producao; usa `strict-dynamic`).
+- Demais headers de producao em `next.config.ts`: HSTS, X-Frame-Options, Referrer-Policy, Permissions-Policy e X-Content-Type-Options.
+- A CSP com nonce torna as paginas dinamicas (server-rendered) em vez de estaticas; reverter para a versao estatica restaura o prerender.
 - Rotas antigas de inscricao foram desativadas e nao coletam dados do jogador.
 - Nao ha webhook, service role, segredo de banco ou token anti-spam no fluxo publico atual.
 

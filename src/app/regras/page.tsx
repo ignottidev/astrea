@@ -42,7 +42,7 @@ export default function RulesPage() {
                 rel="noreferrer"
                 target="_blank"
               >
-                Tirar duvidas no Discord
+                Tirar dúvidas no Discord
                 <MessageCircle size={17} />
               </a>
               <Link href="/referencia" className="button-secondary inline-flex gap-3">

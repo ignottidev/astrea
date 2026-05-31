@@ -18,6 +18,7 @@ import {
   betaReadiness,
   discordInvite,
   discordChecklist,
+  founderReward,
   officialServerProfile
 } from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
@@ -84,6 +85,25 @@ export default function BetaPage() {
         </div>
       </section>
 
+      <MotionSection className="px-5 pt-2 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="motion-card flex flex-col items-start gap-4 rounded border border-amber-300/30 bg-amber-300/[0.07] p-5 md:flex-row md:items-center md:gap-5 lg:p-6">
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-amber-300/45 bg-amber-300/10 text-amber-100">
+              <Crown size={22} />
+            </span>
+            <div>
+              <p className="text-[0.66rem] font-bold uppercase tracking-[0.16em] text-amber-200">
+                {founderReward.badge}
+              </p>
+              <h2 className="display mt-1 text-2xl md:text-3xl">{founderReward.title}</h2>
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-amber-100/85">
+                {founderReward.text}
+              </p>
+            </div>
+          </div>
+        </div>
+      </MotionSection>
+
       <MotionSection className="section-frame px-5 py-8 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">
           {betaAccessSteps.map((step, index) => (
@@ -130,7 +150,7 @@ export default function BetaPage() {
                 <Icon className="text-[var(--old-gold)]" size={34} strokeWidth={1.7} />
                 <h2 className="display mt-7 text-3xl">{item.title}</h2>
                 <p className="mt-3 text-sm leading-6 text-zinc-400">{item.text}</p>
-                <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-500">
+                <ul className="mt-5 grid gap-2 text-xs font-bold uppercase text-zinc-400">
                   {item.items.map((entry) => (
                     <li key={entry} className="flex items-center gap-2">
                       <CheckCircle2 size={12} className="text-emerald-300" />

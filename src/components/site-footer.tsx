@@ -49,7 +49,7 @@ export function SiteFooter() {
               Wiki
             </a>
           </nav>
-          <p className="max-w-3xl text-sm leading-6 text-zinc-500">
+          <p className="max-w-3xl text-sm leading-6 text-zinc-400">
             Astrea não é afiliada a Hypixel Studios, Riot Games ou Hytale. Hytale
             é marca de seus respectivos proprietários. O acesso ao beta é
             organizado exclusivamente pelo Discord oficial informado neste site.

@@ -26,6 +26,6 @@ describe("/api/whitelist", () => {
 
     expect(response.status).toBe(410);
     expect(response.headers.get("cache-control")).toBe("no-store");
-    expect(payload.discordInvite).toBe("https://discord.gg/jxtsFxTC95");
+    expect(payload.discordInvite).toBe("https://discord.gg/27pN9eRUFW");
   });
 });

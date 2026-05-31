@@ -6,9 +6,12 @@ export type ServerStatus = {
   message: string;
   discordInvite: string | null;
   updatedAt: string;
+  // Preenchido pela rota/SSR a partir do widget do Discord; null quando
+  // indisponível ou desabilitado. getServerStatus não define este campo.
+  onlineCount?: number | null;
 };
 
-const DEFAULT_DISCORD_INVITE = "https://discord.gg/jxtsFxTC95";
+const DEFAULT_DISCORD_INVITE = "https://discord.gg/27pN9eRUFW";
 const DEFAULT_STATUS_MESSAGE = "Acesso ao beta centralizado no Discord oficial do Astrea.";
 const ALLOWED_DISCORD_HOSTS = new Set([
   "discord.gg",

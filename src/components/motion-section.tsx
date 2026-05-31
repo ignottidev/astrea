@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "motion/react";
 import type { ReactNode } from "react";
 
 type MotionSectionProps = {
@@ -9,10 +6,13 @@ type MotionSectionProps = {
   children: ReactNode;
 };
 
+// Entrada/scroll das seções é animada via GSAP (.motion-card em PageMotion).
+// Este componente é apenas o elemento semântico de seção, mantido como
+// ponto único caso a animação por seção volte a ser necessária.
 export function MotionSection({ id, className, children }: MotionSectionProps) {
   return (
-    <motion.section id={id} className={className}>
+    <section id={id} className={className}>
       {children}
-    </motion.section>
+    </section>
   );
 }

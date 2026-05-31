@@ -9,7 +9,7 @@ const initialStatus: ServerStatus = {
   operationalState: "discord",
   nextTestWindow: null,
   message: "Status inicial pelo Discord.",
-  discordInvite: "https://discord.gg/jxtsFxTC95",
+  discordInvite: "https://discord.gg/27pN9eRUFW",
   updatedAt: "2026-05-24T00:00:00.000Z"
 };
 

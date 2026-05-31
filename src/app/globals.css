@@ -383,6 +383,18 @@ textarea {
   display: none;
 }
 
+.wiki-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.wiki-menu[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.wiki-menu summary svg {
+  transition: transform 160ms ease;
+}
+
 .hero-title {
   font-size: 3.15rem;
 }

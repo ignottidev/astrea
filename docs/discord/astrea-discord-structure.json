@@ -1,0 +1,355 @@
+{
+  "serverName": "Astrea Factions",
+  "locale": "pt-BR",
+  "description": "Discord oficial do servidor Hytale Factions Astrea, focado em facções, Nexus, território, guerra, economia, Fama e beta fechado.",
+  "themeDirection": "Medieval-fantasia de factions: facções rivais, Nexus protegido, claims, estandartes, guerra, diplomacia, mercado, Fama e vassalagem. Inspiração indireta em jogos de fortaleza e aliança, sem copiar marcas ou termos proprietários.",
+  "wikiAlignment": {
+    "coreSystems": ["Facções", "Nexus", "Chunk Zero", "Claims", "Capital", "Outposts", "Estandartes", "Guerra", "Diplomacia", "Economia", "Fama", "Ranking"],
+    "inGameRoles": ["LEADER", "OFFICER", "MEMBER", "RECRUIT"],
+    "references": [
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Faccoes",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Nexus-e-Territorio",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Guerra",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Diplomacia",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Economia",
+      "https://github.com/Nick11014/Astrea-Factions-Wiki/wiki/Ranking-e-Leaderboards"
+    ]
+  },
+  "visualStyle": {
+    "categoryPattern": "╔════ EMOJI NOME DA ÁREA ════╗",
+    "textChannelPattern": "emoji│nome-do-canal",
+    "voiceChannelPattern": "emoji Nome da sala",
+    "rolePattern": "emoji Nome do Cargo",
+    "privateFactionCategoryPattern": "╔════ 🏴 FACÇÃO [TAG] ════╗",
+    "spacingRule": "Use categorias decoradas como separadores. Não crie canais vazios apenas por estética."
+  },
+  "roles": [
+    {
+      "name": "👑 Soberano de Astrea",
+      "plainName": "Soberano de Astrea",
+      "type": "staff",
+      "color": "#C99643",
+      "purpose": "Dono do projeto",
+      "permissions": ["Administrator"]
+    },
+    {
+      "name": "⚜️ Conselho Real",
+      "plainName": "Conselho Real",
+      "type": "staff",
+      "color": "#8F2F3C",
+      "purpose": "Administração, cargos, punições e canais",
+      "permissions": ["Manage Server", "Manage Channels", "Manage Roles", "Manage Messages", "Moderate Members", "View Audit Log"]
+    },
+    {
+      "name": "🛡️ Marechal da Guarda",
+      "plainName": "Marechal da Guarda",
+      "type": "staff",
+      "color": "#2F6F4E",
+      "purpose": "Moderação, tickets, timeout e triagem",
+      "permissions": ["Manage Messages", "Manage Threads", "Moderate Members", "View Audit Log"]
+    },
+    {
+      "name": "📯 Arauto de Suporte",
+      "plainName": "Arauto de Suporte",
+      "type": "staff",
+      "color": "#D77A3D",
+      "purpose": "Tickets, dúvidas e encaminhamento de bugs",
+      "permissions": ["Manage Threads", "Send Messages", "Read Message History"]
+    },
+    {
+      "name": "🔮 Arquimago do Nexus",
+      "plainName": "Arquimago do Nexus",
+      "type": "staff",
+      "color": "#5BA7C7",
+      "purpose": "Desenvolvimento, patch notes e triagem técnica",
+      "permissions": ["Send Messages", "Manage Threads", "Attach Files", "Embed Links"]
+    },
+    {
+      "name": "🤖 Constructo Arcano",
+      "plainName": "Constructo Arcano",
+      "type": "system",
+      "color": "#7289DA",
+      "purpose": "Bots oficiais e integrações",
+      "permissions": ["Manage Channels as needed", "Manage Roles as needed", "Send Messages", "Embed Links"]
+    },
+    {
+      "name": "⚔️ Vanguarda Beta",
+      "plainName": "Vanguarda Beta",
+      "type": "community",
+      "color": "#C99643",
+      "purpose": "Acesso aos canais de beta"
+    },
+    {
+      "name": "🏴 Líder de Facção",
+      "plainName": "Líder de Facção",
+      "type": "faction",
+      "color": "#F4EAD2",
+      "purpose": "Equivalente social do LEADER in-game"
+    },
+    {
+      "name": "🛡️ Oficial de Facção",
+      "plainName": "Oficial de Facção",
+      "type": "faction",
+      "color": "#C6BCA6",
+      "purpose": "Equivalente social do OFFICER in-game"
+    },
+    {
+      "name": "🧱 Membro de Facção",
+      "plainName": "Membro de Facção",
+      "type": "faction",
+      "color": "#7D8B7A",
+      "purpose": "Jogador já ligado a uma facção"
+    },
+    {
+      "name": "🧭 Recruta de Astrea",
+      "plainName": "Recruta de Astrea",
+      "type": "community",
+      "color": "#2F6F4E",
+      "purpose": "Membro verificado da comunidade"
+    },
+    {
+      "name": "💰 Mercador",
+      "plainName": "Mercador",
+      "type": "community",
+      "color": "#C99643",
+      "purpose": "Foco em mercado, contratos e economia"
+    },
+    {
+      "name": "🎭 Bardo Criador",
+      "plainName": "Bardo Criador",
+      "type": "community",
+      "color": "#D77A3D",
+      "purpose": "Criadores de conteúdo aprovados"
+    },
+    {
+      "name": "📖 Cronista de Guerra",
+      "plainName": "Cronista de Guerra",
+      "type": "community",
+      "color": "#8F2F3C",
+      "purpose": "Relatos, highlights e crônicas aprovadas"
+    },
+    { "name": "🔔 Sino: Anúncios", "plainName": "Sino: Anúncios", "type": "ping", "color": "#C99643" },
+    { "name": "🕯️ Sino: Janela de Teste", "plainName": "Sino: Janela de Teste", "type": "ping", "color": "#C99643" },
+    { "name": "⚒️ Sino: Patch Notes", "plainName": "Sino: Patch Notes", "type": "ping", "color": "#C99643" },
+    { "name": "⚔️ Sino: Guerra e Eventos", "plainName": "Sino: Guerra e Eventos", "type": "ping", "color": "#C99643" },
+    { "name": "🚩 Sino: Recrutamento", "plainName": "Sino: Recrutamento", "type": "ping", "color": "#C99643" },
+    { "name": "🏆 Sino: Ranking e Temporada", "plainName": "Sino: Ranking e Temporada", "type": "ping", "color": "#C99643" }
+  ],
+  "permissionProfiles": {
+    "publicReadOnly": {
+      "view": ["@everyone"],
+      "send": ["staff", "🤖 Constructo Arcano"],
+      "deny": ["Send Messages for @everyone", "Create Public Threads for @everyone", "Mention Everyone for non-staff"]
+    },
+    "communityOpen": {
+      "view": ["🧭 Recruta de Astrea", "staff"],
+      "send": ["🧭 Recruta de Astrea", "staff"],
+      "deny": ["Mention Everyone for non-staff", "Manage Messages for non-staff"]
+    },
+    "factionOfficialForum": {
+      "view": ["🧭 Recruta de Astrea", "staff"],
+      "createPosts": ["🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"],
+      "reply": ["🧭 Recruta de Astrea", "staff"],
+      "deny": ["Manage Messages for non-staff"]
+    },
+    "factionLeadership": {
+      "view": ["🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"],
+      "send": ["🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"],
+      "deny": ["View Channel for @everyone", "View Channel for non-leadership"]
+    },
+    "warBoard": {
+      "view": ["🧭 Recruta de Astrea", "staff"],
+      "createPosts": ["🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"],
+      "reply": ["🧭 Recruta de Astrea", "staff"],
+      "deny": ["Manage Messages for non-staff"]
+    },
+    "betaReadOnly": {
+      "view": ["⚔️ Vanguarda Beta", "staff"],
+      "send": ["staff"],
+      "deny": ["View Channel for @everyone", "Send Messages for ⚔️ Vanguarda Beta"]
+    },
+    "betaForum": {
+      "view": ["⚔️ Vanguarda Beta", "staff"],
+      "send": ["⚔️ Vanguarda Beta", "staff"],
+      "deny": ["Mention Everyone for non-staff", "Manage Messages for non-staff"]
+    },
+    "supportReadOnly": {
+      "view": ["🧭 Recruta de Astrea", "staff"],
+      "send": ["staff", "🤖 Constructo Arcano"],
+      "deny": ["Send Messages for community"]
+    },
+    "staffOnly": {
+      "view": ["👑 Soberano de Astrea", "⚜️ Conselho Real", "🛡️ Marechal da Guarda", "📯 Arauto de Suporte", "🔮 Arquimago do Nexus", "🤖 Constructo Arcano"],
+      "send": ["staff", "🤖 Constructo Arcano"],
+      "deny": ["View Channel for @everyone", "View Channel for community"]
+    }
+  },
+  "categories": [
+    {
+      "name": "╔════ 🏰 PORTÃO DE ASTREA ════╗",
+      "slug": "portao-de-astrea",
+      "permissionProfile": "publicReadOnly",
+      "channels": [
+        { "name": "🏰│portao-de-astrea", "slug": "portao-de-astrea", "type": "text", "topic": "Entrada oficial do Astrea Factions.", "permissionProfile": "publicReadOnly" },
+        { "name": "📜│juramento-e-regras", "slug": "juramento-e-regras", "type": "text", "topic": "Regulamento do Discord e do servidor in-game.", "permissionProfile": "publicReadOnly" },
+        { "name": "⚔️│alistamento-beta", "slug": "alistamento-beta", "type": "text", "topic": "Passo a passo do beta fechado.", "permissionProfile": "publicReadOnly" },
+        { "name": "📣│arautos-oficiais", "slug": "arautos-oficiais", "type": "announcement", "topic": "Comunicados oficiais.", "permissionProfile": "publicReadOnly" },
+        { "name": "🔥│farol-do-beta", "slug": "farol-do-beta", "type": "text", "topic": "Estado do beta e próximas janelas.", "permissionProfile": "publicReadOnly" }
+      ]
+    },
+    {
+      "name": "╔════ 🧭 FUNDAÇÃO DA FACÇÃO ════╗",
+      "slug": "fundacao-da-faccao",
+      "permissionProfile": "publicReadOnly",
+      "channels": [
+        { "name": "🧭│primeiros-passos", "slug": "primeiros-passos", "type": "text", "topic": "Do lobby ao primeiro Nexus.", "permissionProfile": "publicReadOnly" },
+        { "name": "🔷│nexus-e-chunk-zero", "slug": "nexus-e-chunk-zero", "type": "text", "topic": "Fundação da facção, Nexus e Chunk Zero.", "permissionProfile": "publicReadOnly" },
+        { "name": "🚩│claims-e-estandartes", "slug": "claims-e-estandartes", "type": "text", "topic": "Claims, estandartes e expansão territorial.", "permissionProfile": "publicReadOnly" },
+        { "name": "🏯│capital-e-outposts", "slug": "capital-e-outposts", "type": "text", "topic": "Capital, Outposts e estratégia territorial.", "permissionProfile": "publicReadOnly" },
+        { "name": "📖│pergaminho-de-comandos", "slug": "pergaminho-de-comandos", "type": "text", "topic": "Referência rápida de comandos.", "permissionProfile": "publicReadOnly" },
+        { "name": "❔│duvidas-de-faccao", "slug": "duvidas-de-faccao", "type": "forum", "topic": "Perguntas sobre facções, Nexus e território.", "permissionProfile": "communityOpen" }
+      ]
+    },
+    {
+      "name": "╔════ 🏴 FACÇÕES E RECRUTAMENTO ════╗",
+      "slug": "faccoes-e-recrutamento",
+      "permissionProfile": "communityOpen",
+      "channels": [
+        { "name": "🏴│mural-de-faccoes", "slug": "mural-de-faccoes", "type": "forum", "topic": "Apresentação pública das facções.", "permissionProfile": "factionOfficialForum" },
+        { "name": "🧭│procurando-faccao", "slug": "procurando-faccao", "type": "forum", "topic": "Jogadores procurando facção.", "permissionProfile": "communityOpen" },
+        { "name": "🚩│recrutamento-de-faccoes", "slug": "recrutamento-de-faccoes", "type": "forum", "topic": "Facções recrutando membros.", "permissionProfile": "factionOfficialForum" },
+        { "name": "🛡️│lideres-e-oficiais", "slug": "lideres-e-oficiais", "type": "forum", "topic": "Coordenação pública de líderes e oficiais.", "permissionProfile": "factionLeadership" },
+        { "name": "📌│convites-tags-e-cargos", "slug": "convites-tags-e-cargos", "type": "text", "topic": "Instruções para validar tags, cargos e convites.", "permissionProfile": "supportReadOnly" }
+      ]
+    },
+    {
+      "name": "╔════ ⚔️ GUERRA, FAMA E DIPLOMACIA ════╗",
+      "slug": "guerra-fama-e-diplomacia",
+      "permissionProfile": "warBoard",
+      "channels": [
+        { "name": "⚔️│declaracoes-de-guerra", "slug": "declaracoes-de-guerra", "type": "forum", "topic": "Comunicados públicos de guerra.", "permissionProfile": "warBoard" },
+        { "name": "🩸│inimigos-e-rivalidades", "slug": "inimigos-e-rivalidades", "type": "forum", "topic": "Rivalidades, inimigos e provocações dentro das regras.", "permissionProfile": "warBoard" },
+        { "name": "🤝│tratados-e-diplomacia", "slug": "tratados-e-diplomacia", "type": "forum", "topic": "Tratados, neutralidade e acordos entre facções.", "permissionProfile": "warBoard" },
+        { "name": "👑│vassalagem-e-tributos", "slug": "vassalagem-e-tributos", "type": "forum", "topic": "Vassalagem, tributos e condições públicas.", "permissionProfile": "warBoard" },
+        { "name": "🏆│ranking-e-fama", "slug": "ranking-e-fama", "type": "text", "topic": "Ranking, Fama e destaques da temporada.", "permissionProfile": "supportReadOnly" },
+        { "name": "🗺️│mapa-de-conflitos", "slug": "mapa-de-conflitos", "type": "forum", "topic": "Histórico de guerras, queda de Nexus e mudanças de domínio.", "view": ["🧭 Recruta de Astrea", "staff"], "createPosts": ["📖 Cronista de Guerra", "🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"], "reply": ["🧭 Recruta de Astrea", "staff"] }
+      ]
+    },
+    {
+      "name": "╔════ 💰 MERCADO E UPGRADES ════╗",
+      "slug": "mercado-e-upgrades",
+      "permissionProfile": "communityOpen",
+      "channels": [
+        { "name": "💰│mercado-astrea", "slug": "mercado-astrea", "type": "text", "topic": "Astrea Market, preços e avisos de economia.", "permissionProfile": "supportReadOnly" },
+        { "name": "🏦│banco-da-faccao", "slug": "banco-da-faccao", "type": "text", "topic": "Banco da Facção, Upkeep e gestão econômica.", "permissionProfile": "supportReadOnly" },
+        { "name": "⚒️│arvore-tecnologica", "slug": "arvore-tecnologica", "type": "text", "topic": "Upgrades e árvore tecnológica.", "permissionProfile": "supportReadOnly" },
+        { "name": "🧾│trocas-e-contratos", "slug": "trocas-e-contratos", "type": "forum", "topic": "Trocas, contratos e ofertas entre jogadores.", "permissionProfile": "communityOpen" }
+      ]
+    },
+    {
+      "name": "╔════ 🛡️ BASTIÃO DO BETA ════╗",
+      "slug": "bastiao-do-beta",
+      "requiresRole": "⚔️ Vanguarda Beta",
+      "permissionProfile": "betaReadOnly",
+      "channels": [
+        { "name": "🛡️│preparar-a-vanguarda", "slug": "preparar-a-vanguarda", "type": "text", "topic": "Preparação antes da janela.", "permissionProfile": "betaReadOnly" },
+        { "name": "📯│chamado-de-teste", "slug": "chamado-de-teste", "type": "announcement", "topic": "Datas e instruções de teste.", "permissionProfile": "betaReadOnly" },
+        { "name": "⚒️│forja-de-patches", "slug": "forja-de-patches", "type": "announcement", "topic": "Mudanças do mod e balanceamento.", "permissionProfile": "betaReadOnly" },
+        { "name": "🗣️│relatos-da-vanguarda", "slug": "relatos-da-vanguarda", "type": "forum", "topic": "Feedback organizado de gameplay.", "permissionProfile": "betaForum" },
+        { "name": "🧪│mural-de-bugs", "slug": "mural-de-bugs", "type": "forum", "topic": "Bugs aceitos e estado de correção.", "permissionProfile": "betaForum" }
+      ]
+    },
+    {
+      "name": "╔════ 🏮 TAVERNA DA CAPITAL ════╗",
+      "slug": "taverna-da-capital",
+      "permissionProfile": "communityOpen",
+      "channels": [
+        { "name": "🏮│taverna", "slug": "taverna", "type": "text", "topic": "Conversa geral.", "permissionProfile": "communityOpen" },
+        { "name": "❔│duvidas-da-taverna", "slug": "duvidas-da-taverna", "type": "forum", "topic": "Perguntas da comunidade.", "permissionProfile": "communityOpen" },
+        { "name": "🖼️│galeria-do-reino", "slug": "galeria-do-reino", "type": "media", "topic": "Prints, vídeos e clipes.", "permissionProfile": "communityOpen" },
+        { "name": "🎭│bardos-e-cronistas", "slug": "bardos-e-cronistas", "type": "forum", "topic": "Conteúdo, vídeos e crônicas aprovadas.", "view": ["🧭 Recruta de Astrea", "staff"], "createPosts": ["🎭 Bardo Criador", "📖 Cronista de Guerra", "staff"], "reply": ["🧭 Recruta de Astrea", "staff"] }
+      ]
+    },
+    {
+      "name": "╔════ ⚖️ TRIBUNAL E SUPORTE ════╗",
+      "slug": "tribunal-e-suporte",
+      "permissionProfile": "supportReadOnly",
+      "channels": [
+        { "name": "🎫│abrir-peticao", "slug": "abrir-peticao", "type": "text", "topic": "Painel de ticket.", "permissionProfile": "supportReadOnly" },
+        { "name": "🧪│reportar-falha", "slug": "reportar-falha", "type": "text", "topic": "Instruções de /astrea bug report.", "permissionProfile": "supportReadOnly" },
+        { "name": "⚖️│apelacoes-ao-conselho", "slug": "apelacoes-ao-conselho", "type": "text", "topic": "Orientação para contestar punições.", "permissionProfile": "supportReadOnly" }
+      ]
+    },
+    {
+      "name": "╔════ 🔊 SALAS DE CERCO ════╗",
+      "slug": "salas-de-cerco",
+      "permissionProfile": "communityOpen",
+      "channels": [
+        { "name": "🔊 Portão de Voz", "slug": "portao-de-voz", "type": "voice", "connect": ["🧭 Recruta de Astrea", "staff"] },
+        { "name": "🏮 Taverna", "slug": "taverna-voz", "type": "voice", "connect": ["🧭 Recruta de Astrea", "staff"] },
+        { "name": "🚩 Recrutamento", "slug": "recrutamento-voz", "type": "voice", "connect": ["🧭 Recruta de Astrea", "staff"] },
+        { "name": "🔷 Defesa do Nexus", "slug": "defesa-do-nexus", "type": "voice", "connect": ["⚔️ Vanguarda Beta", "staff"] },
+        { "name": "⚔️ Cerco I", "slug": "cerco-1", "type": "voice", "connect": ["⚔️ Vanguarda Beta", "staff"] },
+        { "name": "🩸 Cerco II", "slug": "cerco-2", "type": "voice", "connect": ["⚔️ Vanguarda Beta", "staff"] },
+        { "name": "🏴 Conselho de Facção", "slug": "conselho-de-faccao", "type": "voice", "connect": ["🏴 Líder de Facção", "🛡️ Oficial de Facção", "staff"] },
+        { "name": "🎫 Audiência de Suporte", "slug": "audiencia-de-suporte", "type": "voice", "connect": ["staff"], "note": "Staff move o membro para atendimento." }
+      ]
+    },
+    {
+      "name": "╔════ 🕯️ TORRE DA VIGIA ════╗",
+      "slug": "torre-da-vigia",
+      "requiresAnyRole": ["👑 Soberano de Astrea", "⚜️ Conselho Real", "🛡️ Marechal da Guarda", "📯 Arauto de Suporte", "🔮 Arquimago do Nexus"],
+      "permissionProfile": "staffOnly",
+      "channels": [
+        { "name": "👑│conselho-staff", "slug": "conselho-staff", "type": "text", "topic": "Coordenação interna.", "permissionProfile": "staffOnly" },
+        { "name": "🧾│mod-log", "slug": "mod-log", "type": "text", "topic": "Logs de moderação e AutoMod.", "permissionProfile": "staffOnly" },
+        { "name": "🧪│triagem-bugs", "slug": "triagem-bugs", "type": "forum", "topic": "Bugs vindos do jogo e Discord.", "permissionProfile": "staffOnly" },
+        { "name": "🎫│peticoes-staff", "slug": "peticoes-staff", "type": "text", "topic": "Acompanhamento de tickets.", "permissionProfile": "staffOnly" },
+        { "name": "🗺️│mapa-do-beta", "slug": "mapa-do-beta", "type": "text", "topic": "Datas, riscos e preparação.", "permissionProfile": "staffOnly" },
+        { "name": "✒️│scriptorium-site-wiki", "slug": "scriptorium-site-wiki", "type": "text", "topic": "Screenshots, posts e wiki.", "permissionProfile": "staffOnly" }
+      ]
+    }
+  ],
+  "privateFactionTemplate": {
+    "categoryName": "╔════ 🏴 FACÇÃO [TAG] ════╗",
+    "createOnlyFor": "Facções aprovadas ou relevantes no beta.",
+    "roles": ["🏴 [TAG] Nome", "🛡️ [TAG] Liderança"],
+    "channels": [
+      { "name": "📣│avisos-da-faccao", "type": "text", "view": ["🏴 [TAG] Nome", "staff"], "send": ["🛡️ [TAG] Liderança", "staff"] },
+      { "name": "💬│chat-da-faccao", "type": "text", "view": ["🏴 [TAG] Nome", "staff"], "send": ["🏴 [TAG] Nome", "staff"] },
+      { "name": "🔷│nexus-e-claims", "type": "text", "view": ["🏴 [TAG] Nome", "staff"], "send": ["🏴 [TAG] Nome", "staff"] },
+      { "name": "⚔️│planos-de-guerra", "type": "text", "view": ["🏴 [TAG] Nome", "staff"], "send": ["🛡️ [TAG] Liderança", "staff"] },
+      { "name": "🔊 Sala da Facção", "type": "voice", "connect": ["🏴 [TAG] Nome", "staff"] }
+    ]
+  },
+  "onboarding": [
+    {
+      "question": "Qual será sua função na disputa por Astrea?",
+      "answers": [
+        { "label": "Quero fundar uma facção", "showChannels": ["🔷│nexus-e-chunk-zero", "🚩│claims-e-estandartes", "🏴│mural-de-faccoes"] },
+        { "label": "Procuro uma facção", "showChannel": "🧭│procurando-faccao" },
+        { "label": "Quero recrutar", "role": "🚩 Sino: Recrutamento", "showChannel": "🚩│recrutamento-de-faccoes" },
+        { "label": "Quero acompanhar guerras", "role": "⚔️ Sino: Guerra e Eventos", "showChannel": "⚔️│declaracoes-de-guerra" }
+      ]
+    },
+    {
+      "question": "Quais sinos você quer ouvir?",
+      "answers": [
+        { "label": "Anúncios", "role": "🔔 Sino: Anúncios" },
+        { "label": "Janela de Teste", "role": "🕯️ Sino: Janela de Teste" },
+        { "label": "Patch Notes", "role": "⚒️ Sino: Patch Notes" },
+        { "label": "Guerra e Eventos", "role": "⚔️ Sino: Guerra e Eventos" },
+        { "label": "Recrutamento", "role": "🚩 Sino: Recrutamento" },
+        { "label": "Ranking e Temporada", "role": "🏆 Sino: Ranking e Temporada" }
+      ]
+    }
+  ],
+  "automod": [
+    "Bloquear doxxing, links suspeitos e convites não autorizados.",
+    "Limitar menções massivas.",
+    "Bloquear termos de ódio, assédio, NSFW, gore e pirataria.",
+    "Bloquear tentativa de venda por dinheiro real, trapaça, macro pago, dupe e serviços externos não autorizados.",
+    "Alertar a equipe em 🧾│mod-log para reincidência."
+  ]
+}

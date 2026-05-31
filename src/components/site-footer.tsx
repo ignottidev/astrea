@@ -20,7 +20,7 @@ export function SiteFooter() {
             <div>
               <p className="display text-4xl">Astrea</p>
               <p className="mt-1 text-xs font-bold uppercase text-amber-200/75">
-                Nexus. Territorio. Fama.
+                Nexus. Território. Fama.
               </p>
             </div>
           </div>
@@ -50,8 +50,8 @@ export function SiteFooter() {
             </a>
           </nav>
           <p className="max-w-3xl text-sm leading-6 text-zinc-500">
-            Astrea nao e afiliada a Hypixel Studios, Riot Games ou Hytale. Hytale
-            e marca de seus respectivos proprietarios. O acesso ao beta e
+            Astrea não é afiliada a Hypixel Studios, Riot Games ou Hytale. Hytale
+            é marca de seus respectivos proprietários. O acesso ao beta é
             organizado exclusivamente pelo Discord oficial informado neste site.
           </p>
         </div>

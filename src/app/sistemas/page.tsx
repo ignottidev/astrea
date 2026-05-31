@@ -29,8 +29,16 @@ import {
   techCategories,
   warFacts
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
 
 const icons = [Crown, Castle, Swords, Handshake, Banknote, Gem, Compass];
+
+export const metadata = createPageMetadata({
+  title: "Sistemas Principais do Mod",
+  description:
+    "Manual dos sistemas do Astrea Factions: facções, Nexus, território, guerra, economia, diplomacia e tecnologia.",
+  path: "/sistemas"
+});
 
 export default function SystemsPage() {
   return (
@@ -49,7 +57,7 @@ export default function SystemsPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
               Aqui ficam os pilares que um jogador precisa entender antes de
-              reunir uma casa: faccoes, Nexus, territorio, guerra, diplomacia,
+              reunir uma facção: facções, Nexus, território, guerra, diplomacia,
               economia, tecnologia e teleporte.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -78,16 +86,16 @@ export default function SystemsPage() {
           <div className="grid gap-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:items-end">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-                Condicoes de dominio
+                Condições de domínio
               </p>
               <h2 className="display mt-3 text-5xl md:text-6xl">
-                A temporada e vencida em quatro frentes.
+                A temporada é vencida em quatro frentes.
               </h2>
             </div>
             <p className="max-w-2xl leading-7 text-zinc-400 lg:justify-self-end">
-              O jogador entende Astrea mais rapido quando ve o ciclo completo:
-              organizar pessoas, defender o Nexus, pagar o custo do imperio e
-              transformar guerra em poder politico.
+              O jogador entende Astrea mais rápido quando vê o ciclo completo:
+              organizar pessoas, defender o Nexus, pagar o custo do império e
+              transformar guerra em poder político.
             </p>
           </div>
           <div className="showcase-grid mt-8">
@@ -138,9 +146,9 @@ export default function SystemsPage() {
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-                Evolucao do Nexus
+                Evolução do Nexus
               </p>
-              <h2 className="display mt-3 text-5xl md:text-6xl">Da fundacao ao imperio</h2>
+              <h2 className="display mt-3 text-5xl md:text-6xl">Da fundação ao império</h2>
             </div>
             <Shield className="text-amber-200" size={42} strokeWidth={1.5} />
           </div>
@@ -152,8 +160,10 @@ export default function SystemsPage() {
                   <th>Titulo</th>
                   <th>Fama</th>
                   <th>Gold</th>
-                  <th>Cap de chunks</th>
+                  <th>Claims mínimas</th>
                   <th>War wins</th>
+                  <th>Cap de chunks</th>
+                  <th>Materiais consumidos</th>
                 </tr>
               </thead>
               <tbody>
@@ -163,12 +173,41 @@ export default function SystemsPage() {
                     <td>{level.title}</td>
                     <td>{level.fame}</td>
                     <td>{level.gold}</td>
-                    <td>{level.chunks}</td>
+                    <td>{level.minChunks}</td>
                     <td>{level.warWins}</td>
+                    <td>{level.chunks}</td>
+                    <td>{level.materials}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
+          </div>
+        </div>
+      </MotionSection>
+
+      <MotionSection className="px-5 py-8 lg:px-8">
+        <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
+          <div className="grid gap-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)]">
+            <div>
+              <h2 className="display text-5xl">Outposts não são cofres.</h2>
+              <p className="mt-5 leading-7 text-zinc-400">
+                Vanguard Standards projetam presença fora da capital, mas
+                outposts são zonas de PvP livre, sem proteção de blocos contra
+                inimigos e podem ser sitiados a qualquer momento, mesmo fora de
+                guerra formal.
+              </p>
+            </div>
+            <div className="grid gap-3 md:grid-cols-3">
+              {[
+                "Não guarde riquezas em outposts como se fossem capital.",
+                "Se o standard central cair ou queimar, as chunks sofrem unclaim.",
+                "Use outposts como avanço tático, não como base segura."
+              ].map((item) => (
+                <div key={item} className="rounded border border-white/10 bg-black/20 p-4 text-sm font-bold uppercase leading-6 text-zinc-300">
+                  {item}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </MotionSection>
@@ -183,11 +222,11 @@ export default function SystemsPage() {
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.35fr)_minmax(0,0.65fr)] lg:p-9">
           <div>
-            <h2 className="display text-5xl">Arvore tecnologica</h2>
+            <h2 className="display text-5xl">Árvore tecnológica</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              As melhorias sao compradas na aba Buffs do Painel da Faccao. A
-              wiki reforca um ponto importante: tiers sequenciais nao somam; o
-              tier mais alto desbloqueado e o que vale mecanicamente.
+              As melhorias são compradas na aba Buffs do Painel da Facção.
+              Tiers sequenciais não somam: o tier mais alto desbloqueado é o
+              que vale mecanicamente.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {techCategories.map((category) => (

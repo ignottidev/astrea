@@ -1,18 +1,18 @@
 export const navItems = [
-  { href: "/", label: "Inicio" },
+  { href: "/", label: "Início" },
   { href: "/beta", label: "Beta" },
+  { href: "/regras", label: "Regras" },
   { href: "/temporada", label: "Temporada" },
   { href: "/sistemas", label: "Sistemas" },
   { href: "/ferramentas", label: "Ferramentas" },
-  { href: "/cronicas", label: "Cronicas" },
-  { href: "/#discord", label: "Discord" }
+  { href: "/cronicas", label: "Crônicas" }
 ];
 
 export const secondaryNavItems = [
-  { href: "/sobre", label: "Sobre" },
   { href: "/guia", label: "Guia" },
+  { href: "/referencia", label: "Comandos" },
   { href: "/avancado", label: "Receitas" },
-  { href: "/referencia", label: "Comandos" }
+  { href: "/sobre", label: "Sobre" }
 ];
 
 export const discordInvite = "https://discord.gg/jxtsFxTC95";
@@ -21,11 +21,11 @@ export const heroSignals = [
   {
     label: "Juramento",
     value: "Fundar, guerrear, prosperar",
-    detail: "Nexus, territorio, ouro e Fama"
+    detail: "Nexus, território, ouro e Fama"
   },
   {
-    label: "Trono da casa",
-    value: "Painel da Faccao",
+    label: "Trono da facção",
+    value: "Painel da Facção",
     detail: "Aberto diretamente no Nexus"
   },
   {
@@ -39,28 +39,28 @@ export const coreLoop = [
   {
     title: "Fundar",
     text:
-      "Crafte a Bancada de Faccoes, erga o Nexus e estabeleca a Chunk Zero do seu reino."
+      "Crafte a Bancada de Facções, erga o Nexus e estabeleça a Chunk Zero da sua facção."
   },
   {
     title: "Conquistar",
     text:
-      "Expanda terras contiguas com Estandartes, projete outposts e prepare cercos contra rivais."
+      "Expanda terras contíguas com Estandartes, projete outposts e prepare cercos contra rivais."
   },
   {
     title: "Prosperar",
     text:
-      "Ganhe IP e Fama, encha o banco de ouro e compre melhorias para manter o dominio."
+      "Ganhe IP e Fama, encha o banco de ouro e compre melhorias para manter o domínio."
   }
 ];
 
 export const conquestPath = [
   {
-    title: "Entre no Discord",
-    text: "Acesso, regras e comunicados oficiais ficam centralizados la."
+    title: "Participe do beta",
+    text: "Inscrição e liberação de vagas acontecem pelo Discord oficial."
   },
   {
-    title: "Monte sua casa",
-    text: "Organize lider, oficiais, construtores, coletores e linha de frente."
+    title: "Monte sua facção",
+    text: "Organize líder, oficiais, construtores, coletores e linha de frente."
   },
   {
     title: "Erga o Nexus",
@@ -68,66 +68,71 @@ export const conquestPath = [
   },
   {
     title: "Dispute a temporada",
-    text: "Territorio, economia, diplomacia e guerra definem o mapa."
+    text: "Território, economia, diplomacia e guerra definem o mapa."
   }
 ];
 
 export const betaPacts = [
-  "Sem formulario no site: acesso somente pelo Discord oficial.",
+  "Sem formulário no site: acesso somente pelo Discord oficial.",
   "Passos, cargos e janelas de teste ficam fixados nos canais do servidor.",
-  "Chegue com uma faccao organizada para acelerar o primeiro Nexus."
+  "Chegue com uma facção organizada para acelerar o primeiro Nexus."
 ];
 
 export const serverPillars = [
   {
-    title: "Faccao como reino",
+    title: "Facção como organização",
     text:
-      "Astrea trata cada faccao como uma casa em ascensao: lider, oficiais, membros e recrutas dividem poder, risco e responsabilidade.",
-    facts: ["LEADER/OFFICER/MEMBER/RECRUIT", "Cap base de 10 membros", "Housing expande ate 30"]
+      "Astrea trata cada facção como uma força política: líder, oficiais, membros e recrutas dividem poder, risco e responsabilidade.",
+    facts: ["LEADER/OFFICER/MEMBER/RECRUIT", "Cap base de 10 membros", "Housing expande até 30"]
   },
   {
     title: "Nexus como castelo",
     text:
-      "O Nexus e o nucleo fisico da faccao. Ele funda a capital, abre o painel, sustenta claims e vira o alvo principal de qualquer cerco.",
+      "O Nexus é o núcleo físico da facção. Ele funda a capital, abre o painel, sustenta claims e vira o alvo principal de qualquer cerco.",
     facts: ["Chunk Zero protegida", "Painel por clique-direito", "Anti-boxing obrigatorio"]
   },
   {
-    title: "Economia como sustentacao",
+    title: "Economia como sustentação",
     text:
-      "O mercado, o banco e o upkeep fazem a guerra custar caro. Quem nao alimenta o cofre perde buffs e defesa estrutural.",
+      "O mercado, o banco e o upkeep fazem a guerra custar caro. Quem não alimenta o cofre perde buffs e defesa estrutural.",
     facts: ["Astrea Market AMM", "Banco paga upkeep", "Fama registra o legado"]
   },
   {
-    title: "Guerra com consequencia",
+    title: "Guerra com consequência",
     text:
-      "Declarar guerra custa IP, exige alvo online e pode terminar em pilhagem, vassalagem e tributo. Vencer muda o mapa politico.",
+      "Declarar guerra custa IP, exige alvo online e pode terminar em pilhagem, vassalagem e tributo. Vencer muda o mapa político.",
     facts: ["5.000 IP para declarar", "3h de pilhagem", "7 dias de vassalagem"]
   }
 ];
 
 export const loreBeats = [
   {
-    title: "O Nexus e o coracao",
+    title: "O Nexus é o coração",
     text:
-      "Toda casa nasce de um bloco fisico. Quem protege o Nexus protege painel, capital, upgrades e destino politico."
+      "Toda facção nasce de um bloco físico. Quem protege o Nexus protege painel, capital, upgrades e destino político."
   },
   {
     title: "A Fama registra o legado",
     text:
-      "IP pode ser gasto, decair ou acabar. Fama guarda o historico vitalicio do esforco e move o ranking do servidor."
+      "IP pode ser gasto, decair ou acabar. Fama guarda o histórico vitalício do esforço e move o ranking do servidor."
   },
   {
-    title: "Derrota vira politica",
+    title: "Derrota vira política",
     text:
-      "Perder uma guerra nao e fim de jogo: pilhagem, vassalagem e tributo criam revanche, aliancas e pressao economica."
+      "Perder uma guerra não é fim de jogo: pilhagem, vassalagem e tributo criam revanche, alianças e pressão econômica."
   }
 ];
 
 export const firstTenMinutes = [
   {
-    title: "Leia os paineis do lobby",
+    title: "Leia os painéis do lobby",
     text:
-      "O lobby e safe zone: sem PvP e sem quebra/colocacao de blocos. Ele resume claims, guerra, mercado e suporte."
+      "O lobby é safe zone: sem PvP e sem quebra/colocação de blocos. Ele resume claims, guerra, mercado e suporte."
+  },
+  {
+    title: "Resgate o kit inicial",
+    text:
+      "Use /kit inicial no começo para receber ferramentas e comidas básicas antes do farm manual primário."
   },
   {
     title: "Crafte a Astrea Factions Bench",
@@ -140,26 +145,26 @@ export const firstTenMinutes = [
   {
     title: "Plante o Nexus",
     text:
-      "Se voce ainda nao tem faccao, o Painel de Criacao abre automaticamente para nome e tag."
+      "Se você ainda não tem facção, o Painel de Criação abre automaticamente para nome e tag."
   },
   {
     title: "Confirme a Chunk Zero",
     text:
-      "A chunk onde o Nexus foi colocado vira a capital inicial e recebe protecao imediatamente."
+      "A chunk onde o Nexus foi colocado vira a capital inicial e recebe proteção imediatamente."
   },
   {
-    title: "Abra o Painel da Faccao",
+    title: "Abra o Painel da Facção",
     text:
-      "Clique-direito no Nexus para gerenciar visao geral, membros, buffs, diplomacia, banco e settings."
+      "Clique-direito no Nexus para gerenciar visão geral, membros, buffs, diplomacia, banco e settings."
   }
 ];
 
 export const warMapNodes = [
   {
     name: "Nexus",
-    role: "Castelo da faccao",
+    role: "Castelo da facção",
     detail:
-      "Funda a faccao, abre o painel e sustenta a Chunk Zero. Deve ficar a 128 blocos de outro Nexus.",
+      "Funda a facção, abre o painel e sustenta a Chunk Zero. Deve ficar a 128 blocos de outro Nexus.",
     accent: "#C99643",
     x: 52,
     y: 53
@@ -168,7 +173,7 @@ export const warMapNodes = [
     name: "Capital",
     role: "Terras contiguas",
     detail:
-      "Chunks conectadas ao Nexus. O cap cresce por nivel: L1 9, L2 25, L3 49, L4 81, L5 121.",
+      "Chunks conectadas ao Nexus. O cap cresce por nível: L1 9, L2 25, L3 49, L4 81, L5 121.",
     accent: "#2F6F4E",
     x: 28,
     y: 36
@@ -195,7 +200,7 @@ export const warMapNodes = [
     name: "Economia",
     role: "Astrea Market e banco",
     detail:
-      "Mercado AMM, banco da faccao, upkeep diario, tributo de vassalagem e ranking por Fama.",
+      "Mercado AMM, banco da facção, upkeep diário, tributo de vassalagem e ranking por Fama.",
     accent: "#D77A3D",
     x: 78,
     y: 72
@@ -206,69 +211,75 @@ export const territoryNodes = warMapNodes;
 
 export const factionSystems = [
   {
-    title: "Faccoes",
+    title: "Facções",
     text:
-      "LEADER, OFFICER, MEMBER e RECRUIT organizam comando, defesa interna e recrutamento pelo Painel da Faccao.",
+      "LEADER, OFFICER, MEMBER e RECRUIT organizam comando, defesa interna e recrutamento pelo Painel da Facção.",
     facts: ["Cap base: 10 membros", "Housing: 15 / 20 / 30", "Convite pelo painel"]
   },
   {
-    title: "Nexus e Territorio",
+    title: "Nexus e Território",
     text:
-      "O Nexus cria a Chunk Zero; Faction Standards expandem terras contiguas e Vanguard Standards projetam outposts.",
-    facts: ["Distancia: 128 blocos", "Claims por nivel", "Anti-boxing ativo"]
+      "O Nexus cria a Chunk Zero; Faction Standards expandem terras contíguas e Vanguard Standards projetam outposts vulneráveis.",
+    facts: ["Distância: 128 blocos", "Claims por nível", "Outposts são PvP livre"]
   },
   {
     title: "Guerra",
     text:
-      "Conflitos oficiais custam IP, tem protecao anti-offline, grace de 60s e consequencias pesadas para quem perde.",
+      "Conflitos oficiais custam IP, têm proteção anti-offline, grace de 60s e consequências pesadas para quem perde.",
     facts: ["5.000 IP", "3h de pilhagem", "7d de vassalagem"]
   },
   {
     title: "Diplomacia",
     text:
-      "NEUTRAL, ENEMY e VASSAL definem a diplomacia. Marcar inimigo nao inicia guerra; guerra e fluxo separado.",
+      "NEUTRAL, ENEMY e VASSAL definem a diplomacia. Marcar inimigo não inicia guerra; guerra é fluxo separado.",
     facts: ["ENEMY unilateral", "VASSAL automatico", "20% de tributo"]
   },
   {
     title: "Economia",
     text:
-      "Astrea Market usa AMM: o servidor compra e vende, os precos mudam por estoque e o banco paga upkeep.",
-    facts: ["Spread base 20%", "P2P com taxa 5%", "Circuit breaker"]
+      "Astrea Market usa AMM: o servidor compra e vende, os preços mudam por estoque e o banco paga upkeep.",
+    facts: ["Spread base 20%", "P2P cobra 5% além do envio", "Kits ajudam no começo"]
   },
   {
-    title: "Arvore Tecnologica",
+    title: "Árvore Tecnológica",
     text:
-      "Upgrades de influencia, ouro, outposts, portais, militar, economia e politica mudam o poder da faccao.",
-    facts: ["Tiers nao somam", "Buffs pelo painel", "IP + Gold"]
+      "Upgrades de influência, ouro, outposts, portais, militar, economia e política mudam o poder da facção.",
+    facts: ["Tiers não somam", "Buffs pelo painel", "IP + Gold"]
+  },
+  {
+    title: "Kits",
+    text:
+      "Os comandos /kit inicial e /kit apoiador aceleram a preparação sem substituir a progressão de facção.",
+    facts: ["/kit inicial", "/kit apoiador", "Cooldowns definidos no servidor"]
   },
   {
     title: "Home e Teleporte",
     text:
-      "Home pessoal e home da faccao tem cast de 10s, cooldown de 60s e invalidacao automatica quando a chunk cai.",
+      "Home pessoal e home da facção têm cast de 10s, cooldown de 60s e invalidação automática quando a chunk cai.",
     facts: ["0,5 bloco cancela", "Cooldown separado", "Fallback no Nexus"]
   }
 ];
 
 export const modFeatures = [
-  "Nexus como centro fisico: sem comando remoto para abrir o painel principal.",
-  "Territorio com claims contiguas, estandartes, outposts e anti-boxing em tempo real.",
+  "Nexus como centro físico: sem comando remoto para abrir o painel principal.",
+  "Território com claims contíguas, estandartes, outposts vulneráveis e anti-boxing em tempo real.",
   "Guerra com custo de IP, defesa anti-offline, cerco ao Nexus, pilhagem e vassalagem.",
-  "Economia AMM com precos dinamicos, banco da faccao, upkeep e Fama vitalicia.",
-  "Arvore tecnologica com upgrades militares, economicos, politicos e de logistica."
+  "Economia AMM com preços dinâmicos, banco da facção, upkeep e Fama vitalícia.",
+  "Árvore tecnológica com upgrades militares, econômicos, políticos e de logística."
 ];
 
 export const systemShowcase = [
   {
-    title: "Casa",
+    title: "Facção",
     value: "30",
     label: "membros com Housing",
-    text: "Lider, oficiais, membros e recrutas formam uma estrutura politica real, com recrutamento e poder distribuidos."
+    text: "Líder, oficiais, membros e recrutas formam uma estrutura política real, com recrutamento e poder distribuídos."
   },
   {
     title: "Nexus",
     value: "121",
     label: "chunks no L5",
-    text: "A capital cresce por nivel, sustenta claims e obriga a faccao a defender um centro fisico no mundo."
+    text: "A capital cresce por nível, sustenta claims e obriga a facção a defender um centro físico no mundo."
   },
   {
     title: "Guerra",
@@ -280,7 +291,7 @@ export const systemShowcase = [
     title: "Economia",
     value: "20%",
     label: "tributo de vassalo",
-    text: "Mercado AMM, banco, upkeep e Fama fazem o dominio depender de gestao, nao apenas de PvP."
+    text: "Mercado AMM, banco, upkeep e Fama fazem o domínio depender de gestão, não apenas de PvP."
   }
 ];
 
@@ -294,35 +305,86 @@ export const relicSystems = [
   },
   {
     name: "Strong Borders",
-    type: "Tecnologia Politica",
+    type: "Tecnologia Política",
     accent: "#2F6F4E",
     text:
       "Aumenta o tempo de captura inimiga em x1,5 / x2,0 / x2,5 conforme o tier comprado."
+  },
+  {
+    name: "Vigor",
+    type: "Buffs de Influência",
+    accent: "#2F6F4E",
+    text:
+      "Custa 500 IP, exige Nexus L2 e concede +1 de regeneração de HP a cada 3 segundos em território protegido."
+  },
+  {
+    name: "Sentinel",
+    type: "Buffs de Influência",
+    accent: "#C99643",
+    text:
+      "Custa 750 IP, exige Nexus L3 e alerta a facção quando inimigos invadem claims."
+  },
+  {
+    name: "Inspiração Coletiva",
+    type: "Buffs de Influência",
+    accent: "#D77A3D",
+    text:
+      "Custa 1.000 IP, exige Nexus L3 e adiciona +15% ao IP passivo total da facção."
   },
   {
     name: "Tratados Comerciais",
     type: "Buffs de Ouro",
     accent: "#D77A3D",
     text:
-      "Reduz o spread do mercado em 3% / 5% / 10%, melhorando a margem de venda da faccao."
+      "Reduz o spread do mercado em 3% / 5% / 10%, melhorando a margem de venda da facção."
+  },
+  {
+    name: "Logística Ágil",
+    type: "Buffs de Ouro",
+    accent: "#C99643",
+    text:
+      "Custa 800g, exige Nexus L3 e reduz o cooldown de teletransportes em 25%."
+  },
+  {
+    name: "Tax Exemption I/II/III",
+    type: "Buffs de Ouro",
+    accent: "#C99643",
+    text:
+      "Concede juros semanais ao banco da facção em +2%, +4% ou +10%, conforme o tier desbloqueado."
   },
   {
     name: "Housing",
-    type: "Tecnologia Politica",
+    type: "Tecnologia Política",
     accent: "#C99643",
     text:
       "Aumenta o cap de membros para 15, 20 ou 30. Apenas o tier mais alto desbloqueado vale."
+  },
+  {
+    name: "Cofre Dimensional I/II/III",
+    type: "Tecnologia Econômica",
+    accent: "#5BA7C7",
+    text:
+      "Expande o espaço do cofre coletivo do Nexus conforme a progressão econômica da facção."
+  },
+  {
+    name: "Rotas Comerciais I/II/III",
+    type: "Tecnologia Econômica",
+    accent: "#D77A3D",
+    text:
+      "Exige Nexus L3/L4/L5 e aumenta ganhos de venda no Astrea Market em +5%, +10% ou +15%."
   }
 ];
 
 export const nexusLevels = [
   {
     level: "L1",
-    title: "Fundacao",
+    title: "Fundação",
     fame: "Inicial",
     gold: "Craft",
     chunks: "9",
-    warWins: "-"
+    minChunks: "-",
+    warWins: "-",
+    materials: "Craft inicial"
   },
   {
     level: "L2",
@@ -330,7 +392,9 @@ export const nexusLevels = [
     fame: "5.000",
     gold: "5.000",
     chunks: "25",
-    warWins: "-"
+    minChunks: "0",
+    warWins: "-",
+    materials: "30x Copper Bar · 20x Iron Bar · 20x Linen Fabric"
   },
   {
     level: "L3",
@@ -338,40 +402,46 @@ export const nexusLevels = [
     fame: "30.000",
     gold: "25.000",
     chunks: "49",
-    warWins: "-"
+    minChunks: "20",
+    warWins: "-",
+    materials: "40x Iron Bar · 25x Gold Bar · 15x Silver Bar"
   },
   {
     level: "L4",
-    title: "Bastiao",
+    title: "Bastião",
     fame: "120.000",
     gold: "100.000",
     chunks: "81",
-    warWins: "1"
+    minChunks: "40",
+    warWins: "1",
+    materials: "50x Gold Bar · 30x Cobalt Bar · 20x Thorium Bar"
   },
   {
     level: "L5",
-    title: "Imperio",
+    title: "Império",
     fame: "300.000",
     gold: "500.000",
     chunks: "121",
-    warWins: "-"
+    minChunks: "70",
+    warWins: "-",
+    materials: "60x Cobalt Bar · 40x Thorium Bar · 25x Mithril Bar"
   }
 ];
 
 export const techCategories = [
-  "Buffs de Influencia",
+  "Buffs de Influência",
   "Buffs de Ouro",
-  "Postos e Portoes Magicos",
+  "Postos & Portais Astrais",
   "Tecnologia Militar",
-  "Tecnologia Economica",
-  "Tecnologia Politica"
+  "Tecnologia Econômica",
+  "Tecnologia Política"
 ];
 
 export const recipeHighlights = [
   {
-    title: "Subir o Nexus de nivel",
+    title: "Subir o Nexus de nível",
     text:
-      "Clique-direito no Nexus, confira materiais, Fama, chunks e War Wins; quando todos os slots ficam verdes, o botao UPGRADE desbloqueia."
+      "Clique-direito no Nexus, confira materiais, Fama, claims mínimos e War Wins; quando todos os slots ficam verdes, o botão UPGRADE desbloqueia."
   },
   {
     title: "Declarar guerra",
@@ -379,22 +449,22 @@ export const recipeHighlights = [
       "Pelo Painel > Diplomacia. Requer LEADER/OFFICER, 5.000 IP e pelo menos um LEADER/OFFICER inimigo online."
   },
   {
-    title: "Queimar territorio inimigo",
+    title: "Queimar território inimigo",
     text:
-      "Na guerra, chunks inimigas nao trocam direto de dono: primeiro o Standard queima e vira wilderness."
+      "Na guerra, chunks inimigas não trocam direto de dono: primeiro o Standard queima e vira wilderness."
   },
   {
     title: "Sair da vassalagem",
     text:
-      "Nao existe botao de liberdade. O vinculo acaba em 7 dias, se o suzerano cair ou se outro conquistador assumir."
+      "Não existe botão de liberdade. O vínculo acaba em 7 dias, se o suserano cair ou se outro conquistador assumir."
   },
   {
     title: "Mover o Nexus",
     text:
-      "Nao ha realocacao direta. O workaround e disband para recuperar o item ou quebrar o Nexus e perder o territorio."
+      "Não há realocação direta. O workaround é disband para recuperar o item ou quebrar o Nexus e perder o território."
   },
   {
-    title: "Fazer dinheiro rapido",
+    title: "Fazer dinheiro rápido",
     text:
       "Saia para a Wilderness, foque ores como Iron_Ore e venda no Astrea Market enquanto o multiplicador estiver alto."
   }
@@ -402,43 +472,44 @@ export const recipeHighlights = [
 
 export const advancedSections = [
   {
-    title: "Receitas avancadas",
+    title: "Receitas avançadas",
     text:
-      "Passo a passo para tarefas que exigem decisao: subir Nexus, declarar guerra, mover a capital, expulsar membros e ganhar ouro no comeco.",
+      "Passo a passo para tarefas que exigem decisão: subir Nexus, declarar guerra, mover a capital, expulsar membros e ganhar ouro no começo.",
     items: [
       "Upgrade L1-L5 com Fama, ouro, chunks, War Wins e materiais",
-      "Declaracao de guerra pelo Painel > Diplomacia",
+      "Declaração de guerra pelo Painel > Diplomacia",
       "Disband ou quebra do Nexus como workarounds para mover a capital"
     ]
   },
   {
-    title: "Territorio e cerco",
+    title: "Território e cerco",
     text:
-      "Detalhes para lideres que precisam planejar fronteiras, outposts e defesa sem cair em erros como anti-boxing ou upkeep alto.",
+      "Detalhes para líderes que precisam planejar fronteiras, outposts e defesa sem cair em erros como anti-boxing ou upkeep alto.",
     items: [
-      "Captura minima de 2s e custo crescente por claims",
-      "Outposts fora da capital com regras proprias de risco",
+      "Captura mínima de 2s e custo crescente por claims",
+      "Outposts são PvP livre, não protegem blocos e podem ser sitiados fora de guerra",
       "Surrender Standard para abandonar chunk fora de guerra"
     ]
   },
   {
     title: "Economia profunda",
     text:
-      "A area para entender como o ouro circula: mercado automatico, spread, P2P, banco, juros, upkeep e penalidades.",
+      "A área para entender como o ouro circula: mercado automático, spread, P2P, banco, juros, upkeep e penalidades.",
     items: [
-      "AMM com estoque-alvo e preco dinamico",
+      "AMM com estoque-alvo e preço dinâmico",
+      "P2P com taxa exclusiva: destinatário recebe o valor integral e o remetente paga 5% a mais",
       "Circuit breaker contra abuso de mercado",
-      "Upkeep de gold e IP como limite natural de imperio"
+      "Upkeep de gold e IP como limite natural de império"
     ]
   },
   {
-    title: "Operacao e suporte",
+    title: "Operação e suporte",
     text:
-      "Comandos de suporte, bug report, preferencias, ranking e Discord para manter a operacao organizada durante o beta.",
+      "Comandos de suporte, bug report, preferências, ranking e Discord para manter a operação organizada durante o beta.",
     items: [
       "Tickets por /astrea help open",
       "Bug report com snapshot tecnico",
-      "Preferencias pessoais como friendly fire"
+      "Preferências pessoais como friendly fire"
     ]
   }
 ];
@@ -447,22 +518,22 @@ export const economyFacts = [
   {
     label: "Astrea Market",
     value: "AMM",
-    text: "O servidor e sempre a loja; preco sobe quando compram e cai quando vendem."
+    text: "O servidor é sempre a loja; preço sobe quando compram e cai quando vendem."
   },
   {
     label: "Spread base",
     value: "20%",
-    text: "Venda padrao paga 80% do preco de compra atual, antes dos upgrades."
+    text: "Venda padrão paga 80% do preço de compra atual, antes dos upgrades."
   },
   {
     label: "P2P",
     value: "5%",
-    text: "Transferencias queimam 5% de taxa e limitam cada envio a 10.000 gold."
+    text: "Transferências debitam 5% além do valor enviado; o destinatário recebe o valor integral."
   },
   {
     label: "Upkeep",
-    value: "Diario",
-    text: "Banco zerado desativa buffs no dia 1 e remove protecao estrutural no dia 7."
+    value: "Diário",
+    text: "Banco zerado desativa buffs no dia 1 e remove proteção estrutural no dia 7."
   }
 ];
 
@@ -470,12 +541,12 @@ export const warFacts = [
   {
     label: "Declaracao",
     value: "5.000 IP",
-    text: "Pago imediatamente pela faccao atacante ao confirmar guerra."
+    text: "Pago imediatamente pela facção atacante ao confirmar guerra."
   },
   {
     label: "Grace",
     value: "60s",
-    text: "A guerra nao comeca instantaneamente; defensor pode reagir ou adiar."
+    text: "A guerra não começa instantaneamente; defensor pode reagir ou adiar."
   },
   {
     label: "Derrota",
@@ -484,8 +555,8 @@ export const warFacts = [
   },
   {
     label: "Nexus",
-    value: "500 x nivel",
-    text: "HP maximo base escala pelo nivel e pode ser multiplicado por upgrades."
+    value: "500 x nível",
+    text: "HP máximo base escala pelo nível e pode ser multiplicado por upgrades."
   }
 ];
 
@@ -496,26 +567,32 @@ export const commandGroups = [
       {
         command: "/astrea home",
         description: "Teleporta para o home pessoal",
-        access: "Membro de faccao",
+        access: "Membro de facção",
         limit: "10s cast, 60s cooldown"
       },
       {
         command: "/astrea home faction",
-        description: "Teleporta para o home da faccao",
-        access: "Membro de faccao",
+        description: "Teleporta para o home da facção",
+        access: "Membro de facção",
         limit: "10s cast, cooldown separado"
       },
       {
         command: "/astrea set home",
-        description: "Salva home pessoal na posicao atual",
-        access: "Membro de faccao",
-        limit: "Precisa estar em territorio proprio"
+        description: "Salva home pessoal na posição atual",
+        access: "Membro de facção",
+        limit: "Precisa estar em território próprio"
       },
       {
         command: "/astrea set home faction",
-        description: "Salva home da faccao",
-        access: "Lider de faccao",
-        limit: "Precisa estar em territorio proprio"
+        description: "Salva home da facção",
+        access: "Líder de facção",
+        limit: "Precisa estar em território próprio"
+      },
+      {
+        command: "/astrea spawn-out",
+        description: "Sai do lobby para o ponto de saída configurado",
+        access: "Qualquer jogador",
+        limit: "Sem cast, sem cooldown"
       }
     ]
   },
@@ -530,7 +607,7 @@ export const commandGroups = [
       },
       {
         command: "/astrea economia carteira",
-        description: "Abre carteira, saldo, P2P e historico",
+        description: "Abre carteira, saldo, P2P e histórico",
         access: "Qualquer jogador",
         limit: "-"
       }
@@ -541,7 +618,7 @@ export const commandGroups = [
     commands: [
       {
         command: "/astrea ranking",
-        description: "Top 10 faccoes por Fama",
+        description: "Top 10 facções por Fama",
         access: "Qualquer jogador",
         limit: "-"
       },
@@ -560,31 +637,88 @@ export const commandGroups = [
     ]
   },
   {
-    title: "Suporte, Discord e Preferencias",
+    title: "Suporte e Bug Reports",
     commands: [
       {
         command: "/astrea help open",
-        description: "Abre ticket de ajuda para moderacao",
+        description: "Abre ticket de ajuda para moderação",
         access: "Qualquer jogador",
         limit: "120s cooldown"
+      },
+      {
+        command: "/astrea help status <id>",
+        description: "Mostra o estado atual do ticket",
+        access: "Qualquer jogador",
+        limit: "-"
+      },
+      {
+        command: "/astrea help chat enter <id>",
+        description: "Entra no chat privado 1-a-1 do ticket",
+        access: "Participante",
+        limit: "-"
+      },
+      {
+        command: "/astrea help chat leave",
+        description: "Sai do modo de chat privado do ticket",
+        access: "Participante",
+        limit: "-"
       },
       {
         command: "/astrea bug report",
         description: "Envia bundle de bug com snapshot do estado do jogador",
         access: "Qualquer jogador",
         limit: "300s cooldown"
-      },
+      }
+    ]
+  },
+  {
+    title: "Discord",
+    commands: [
       {
         command: "/astrea link <code>",
-        description: "Vincula Discord com codigo recebido por DM",
+        description: "Vincula o jogo ao Discord com o código de 6 dígitos recebido após usar /link no bot",
         access: "Qualquer jogador",
         limit: "5 tentativas/hora"
+      }
+    ]
+  },
+  {
+    title: "Preferências",
+    commands: [
+      {
+        command: "/astrea pref get <chave>",
+        description: "Mostra o valor atual de uma preferência",
+        access: "Qualquer jogador",
+        limit: "-"
+      },
+      {
+        command: "/astrea pref set <chave> <valor>",
+        description: "Define o valor de uma preferência",
+        access: "Qualquer jogador",
+        limit: "-"
       },
       {
         command: "/astrea pref list",
-        description: "Lista preferencias pessoais disponiveis",
+        description: "Lista preferências pessoais disponíveis",
         access: "Qualquer jogador",
         limit: "-"
+      }
+    ]
+  },
+  {
+    title: "Kits",
+    commands: [
+      {
+        command: "/kit inicial",
+        description: "Resgata ferramentas e comidas básicas para começar sem farm manual primário",
+        access: "Qualquer jogador",
+        limit: "Cooldown e itens exatos definidos no servidor"
+      },
+      {
+        command: "/kit apoiador",
+        description: "Resgata o kit de apoiador quando o jogador tiver permissão/cargo correspondente",
+        access: "Apoiador autorizado",
+        limit: "Cooldown e itens exatos definidos no servidor"
       }
     ]
   }
@@ -600,45 +734,45 @@ export const mediaSlots = [
     src: "/media/astrea/nexus-field-loop.webm",
     mp4Src: "/media/astrea/nexus-field-loop.mp4",
     poster: "/media/astrea/nexus-field-loop-poster.webp",
-    alt: "Nexus do Astrea em uma area fortificada durante a noite"
+    alt: "Nexus do Astrea em uma área fortificada durante a noite"
   },
   {
     type: "image",
     title: "Factions Bench + receita do Nexus",
     description:
-      "Mesa de trabalho do mod, usada para introduzir o fluxo de craft da Bancada de Faccoes e do Nexus.",
+      "Mesa de trabalho do mod, usada para introduzir o fluxo de craft da Bancada de Facções e do Nexus.",
     target: "Guia",
     src: "/media/astrea/factions-bench.webp",
     alt: "Jogador usando a mesa de trabalho do mod Astrea Factions"
   },
   {
     type: "image",
-    title: "Estandarte de Faccao",
+    title: "Estandarte de Facção",
     description:
-      "Captura do estandarte em uma base, reforcando que claims e expansao acontecem no mundo, nao so em menus.",
+      "Captura do estandarte em uma base, reforçando que claims e expansão acontecem no mundo, não só em menus.",
     target: "Guia / Sistemas",
     src: "/media/astrea/faction-standard-balcony.webp",
-    alt: "Estandarte azul da faccao pendurado em uma varanda fortificada"
+    alt: "Estandarte azul da facção pendurado em uma varanda fortificada"
   },
   {
     type: "video",
     title: "Estandarte em movimento",
     description:
-      "Loop curto do Faction Standard, conectado as regras de claim, queima e controle de territorio.",
+      "Loop curto do Faction Standard, conectado às regras de claim, queima e controle de território.",
     target: "Sistemas",
     src: "/media/astrea/faction-standard-loop.webm",
     mp4Src: "/media/astrea/faction-standard-loop.mp4",
     poster: "/media/astrea/faction-standard-loop-poster.webp",
-    alt: "Estandarte de faccao tremulando em uma plantacao a noite"
+    alt: "Estandarte de facção tremulando em uma plantação à noite"
   },
   {
     type: "image",
     title: "Panorama do Reino",
     description:
-      "Visao ampla do territorio para dar escala ao mundo, aos rios, fortalezas e rotas de expansao.",
-    target: "Referencia",
+      "Visão ampla do território para dar escala ao mundo, aos rios, fortalezas e rotas de expansão.",
+    target: "Referência",
     src: "/media/astrea/realm-panorama.webp",
-    alt: "Panorama amplo do reino Astrea com rios, montanhas e construcoes medievais"
+    alt: "Panorama amplo do reino Astrea com rios, montanhas e construções medievais"
   }
 ];
 
@@ -649,9 +783,9 @@ export const nexusCrystalLoops = [
     src: "/media/astrea/nexus-crystal-l1.webm",
     mp4Src: "/media/astrea/nexus-crystal-l1.mp4",
     poster: "/media/astrea/nexus-crystal-l1-poster.webp",
-    alt: "Cristal vermelho do Nexus nivel 1 girando",
+    alt: "Cristal vermelho do Nexus nível 1 girando",
     text:
-      "Fundacao da faccao e Chunk Zero. HP base segue a regra da wiki: 500 vezes o nivel do Nexus."
+      "Fundação da facção e Chunk Zero. HP base: 500 vezes o nível do Nexus."
   },
   {
     level: "L2",
@@ -659,9 +793,9 @@ export const nexusCrystalLoops = [
     src: "/media/astrea/nexus-crystal-l2.webm",
     mp4Src: "/media/astrea/nexus-crystal-l2.mp4",
     poster: "/media/astrea/nexus-crystal-l2-poster.webp",
-    alt: "Cristal vermelho do Nexus nivel 2 sobre base reforcada",
+    alt: "Cristal vermelho do Nexus nível 2 sobre base reforçada",
     text:
-      "Primeira grande expansao: L2 aumenta o cap da capital para 25 chunks e exige 5.000 Fama e 5.000 Gold."
+      "Primeira grande expansão: L2 aumenta o cap da capital para 25 chunks e exige 5.000 Fama, 5.000 Gold e materiais."
   },
   {
     level: "L3",
@@ -669,9 +803,9 @@ export const nexusCrystalLoops = [
     src: "/media/astrea/nexus-crystal-l3.webm",
     mp4Src: "/media/astrea/nexus-crystal-l3.mp4",
     poster: "/media/astrea/nexus-crystal-l3-poster.webp",
-    alt: "Cristal azul do Nexus nivel 3 com aneis arcanos",
+    alt: "Cristal azul do Nexus nível 3 com anéis arcanos",
     text:
-      "No L3, o Nexus muda de escala, chega a 49 chunks de cap e desbloqueia requisitos maiores de progressao."
+      "No L3, o Nexus muda de escala, chega a 49 chunks de cap e exige pelo menos 20 claims ativas."
   }
 ];
 
@@ -680,42 +814,42 @@ export const visualGallery = [
     title: "Vale da capital",
     src: "/media/astrea/realm-harbor.webp",
     alt: "Vista diurna da capital medieval do Astrea ao lado de um rio",
-    text: "Primeira impressao do reino: agua, montanhas, muralhas e rotas naturais para expansao."
+    text: "Primeira impressão do reino: água, montanhas, muralhas e rotas naturais para expansão."
   },
   {
-    title: "Santuario do Nexus",
+    title: "Santuário do Nexus",
     src: "/media/astrea/nexus-shrine-night.webp",
-    alt: "Santuario noturno de madeira e tochas no territorio Astrea",
-    text: "Ambiente de base e reuniao para faccoes que querem transformar um claim em fortaleza."
+    alt: "Santuário noturno de madeira e tochas no território Astrea",
+    text: "Ambiente de base e reunião para facções que querem transformar um claim em fortaleza."
   },
   {
     title: "Panorama de guerra",
     src: "/media/astrea/realm-panorama.webp",
     alt: "Mapa amplo do reino com rios, vilas, montanhas e campos",
-    text: "Escala territorial para mostrar que rotas, pontes, rios e montanhas importam no jogo politico."
+    text: "Escala territorial para mostrar que rotas, pontes, rios e montanhas importam no jogo político."
   },
   {
-    title: "Estandarte da casa",
+    title: "Estandarte da facção",
     src: "/media/astrea/faction-standard-balcony.webp",
-    alt: "Estandarte azul em uma fortificacao de madeira e pedra",
-    text: "Identidade visual da faccao no mundo, ligada a claims, defesa e leitura de territorio."
+    alt: "Estandarte azul em uma fortificação de madeira e pedra",
+    text: "Identidade visual da facção no mundo, ligada a claims, defesa e leitura de território."
   }
 ];
 
 export const siegeAssets = [
   {
-    title: "Ariete de campanha",
+    title: "Aríete de campanha",
     src: "/media/astrea/siege-ram-cart.webp",
-    alt: "Ariete com carroca sob ceu noturno",
+    alt: "Aríete com carroça sob céu noturno",
     text:
-      "Equipamento de cerco para vender a fantasia de guerra organizada, invasao e pressao sobre bases."
+      "Equipamento de cerco para reforçar guerra organizada, invasão e pressão sobre bases."
   },
   {
-    title: "Ariete manual",
+    title: "Aríete manual",
     src: "/media/astrea/siege-ram-manual.webp",
-    alt: "Jogador carregando ariete em uma muralha destruida",
+    alt: "Jogador carregando aríete em uma muralha destruída",
     text:
-      "A imagem reforca o ponto central da guerra: coordenar ataque, abrir caminho e atingir estruturas vitais."
+      "A imagem reforça o ponto central da guerra: coordenar ataque, abrir caminho e atingir estruturas vitais."
   }
 ];
 
@@ -726,11 +860,11 @@ export const betaAccessSteps = [
   },
   {
     title: "Siga o passo a passo",
-    text: "No Discord voce recebe instrucoes do beta, regras, cargos e proximas janelas de teste."
+    text: "No Discord você recebe instruções do beta, regras, cargos e próximas janelas de teste."
   },
   {
-    title: "Prepare sua casa",
-    text: "Monte sua faccao, combine funcoes e chegue pronto para craftar o Nexus quando o acesso abrir."
+    title: "Prepare sua facção",
+    text: "Monte sua facção, combine funções e chegue pronto para craftar o Nexus quando o acesso abrir."
   }
 ];
 
@@ -738,7 +872,7 @@ export const discordChecklist = [
   "Ler regras e canais fixados",
   "Receber cargo do beta",
   "Acompanhar janelas de teste",
-  "Recrutar ou entrar em uma casa",
+  "Recrutar ou entrar em uma facção",
   "Reportar bugs e feedback"
 ];
 
@@ -746,22 +880,22 @@ export const betaCommandments = [
   {
     title: "Leia antes de pedir cargo",
     text:
-      "O Discord concentra regras, avisos e canais fixados. Quem entende o fluxo entra mais rapido e evita retrabalho."
+      "O Discord concentra regras, avisos e canais fixados. Quem entende o fluxo entra mais rápido e evita retrabalho."
   },
   {
-    title: "Chegue com funcao definida",
+    title: "Chegue com função definida",
     text:
-      "Lider, oficiais, construtores, coletores e linha de frente aceleram o primeiro Nexus e reduzem caos no beta."
+      "Líder, oficiais, construtores, coletores e linha de frente aceleram o primeiro Nexus e reduzem caos no beta."
   },
   {
     title: "Use a wiki como manual",
     text:
-      "Guia, sistemas, comandos e receitas do site apontam para mecanicas reais documentadas no mod."
+      "Guia, sistemas, comandos e receitas do site apontam para mecânicas reais documentadas no mod."
   },
   {
-    title: "Reportar bug tambem e progresso",
+    title: "Reportar bug também é progresso",
     text:
-      "O beta existe para validar guerra, economia, territorio e UX. Feedback claro ajuda a temporada abrir melhor."
+      "O beta existe para validar guerra, economia, território e UX. Feedback claro ajuda a temporada abrir melhor."
   }
 ];
 
@@ -769,52 +903,52 @@ export const officialServerProfile = [
   { label: "Modo", value: "Hytale Factions" },
   { label: "Tema", value: "Medieval fantasia" },
   { label: "Idioma", value: "PT-BR" },
-  { label: "Regiao", value: "Brasil / South America" },
+  { label: "Região", value: "Brasil / South America" },
   { label: "Entrada", value: "Discord oficial" },
   { label: "Estado", value: "Beta fechado" },
-  { label: "Dominio", value: "Em preparacao" },
+  { label: "Domínio", value: "Em preparação" },
   { label: "Descoberta Hytale", value: "Preparado para perfil oficial" }
 ];
 
 export const betaReadiness = [
   {
     title: "Jogador solo",
-    text: "Aprenda comandos, mercado, home e suporte antes de procurar uma casa.",
+    text: "Aprenda comandos, mercado, home e suporte antes de procurar uma facção.",
     items: ["Ler guia inicial", "Testar economia", "Entrar no Discord"]
   },
   {
-    title: "Lider de casa",
-    text: "Defina tag, cargos, rota de recursos, posicao do Nexus e estrategia de claim.",
+    title: "Líder de facção",
+    text: "Defina tag, cargos, rota de recursos, posição do Nexus e estratégia de claim.",
     items: ["Montar equipe", "Planejar Nexus", "Separar ouro e IP"]
   },
   {
     title: "Linha de frente",
     text: "Entenda guerra, pilhagem, vassalagem e defesa estrutural antes do primeiro cerco.",
-    items: ["Estudar guerra", "Revisar territorio", "Praticar comunicacao"]
+    items: ["Estudar guerra", "Revisar território", "Praticar comunicação"]
   }
 ];
 
 export const seasonPreview = [
   {
     phase: "Temporada 0",
-    title: "Fundacao",
+    title: "Fundação",
     state: "Em breve",
     text:
-      "Primeira fase publica para validar ritmo de progresso, economia, guerra e formacao das casas."
+      "Primeira fase pública para validar ritmo de progresso, economia, guerra e formação das facções."
   },
   {
     phase: "Objetivo",
     title: "Dominar por Fama",
     state: "Em breve",
     text:
-      "A Fama deve ser o registro principal de legado, com rankings de faccao, jogador e economia."
+      "A Fama deve ser o registro principal de legado, com rankings de facção, jogador e economia."
   },
   {
     phase: "Fechamento",
-    title: "Cronica da temporada",
+    title: "Crônica da temporada",
     state: "Em breve",
     text:
-      "Resultados, historias de guerra, casas vencedoras e dados de equilibrio serao publicados depois."
+      "Resultados, histórias de guerra, facções vencedoras e dados de equilíbrio serão publicados depois."
   }
 ];
 
@@ -822,7 +956,7 @@ export const hallOfHouses = [
   {
     title: "Top Fama",
     value: "Em breve",
-    text: "Casas com maior legado acumulado na temporada."
+    text: "Facções com maior legado acumulado na temporada."
   },
   {
     title: "Top Guerras",
@@ -832,19 +966,19 @@ export const hallOfHouses = [
   {
     title: "Top Economia",
     value: "Em breve",
-    text: "Saldos, mercado, tributos e sustentacao do reino."
+    text: "Saldos, mercado, tributos e sustentação do reino."
   },
   {
     title: "Top Construtores",
     value: "Em breve",
-    text: "Bases, rotas, defesas e presenca visual das casas."
+    text: "Bases, rotas, defesas e presença visual das facções."
   }
 ];
 
 export const seasonRules = [
-  "A temporada oficial ainda nao abriu; as regras finais serao publicadas no Discord.",
-  "Rankings reais entram apenas quando a telemetria e os dados da temporada estiverem estaveis.",
-  "Nenhum dado exibido nesta pagina e inventado: blocos marcados como em breve aguardam beta/temporada."
+  "A temporada oficial ainda não abriu; as regras finais serão publicadas no Discord.",
+  "Rankings reais entram apenas quando a telemetria e os dados da temporada estiverem estáveis.",
+  "Nenhum dado exibido nesta página é inventado: blocos marcados como em breve aguardam beta/temporada."
 ];
 
 export const chronicles = [
@@ -853,49 +987,65 @@ export const chronicles = [
     title: "O papel do Nexus na temporada",
     state: "Em breve",
     text:
-      "Um texto curto para explicar como capital, painel, HP e progresso criam o centro politico da casa."
+      "Um texto curto para explicar como capital, painel, HP e progresso criam o centro político da facção."
   },
   {
     type: "Guia",
-    title: "Como montar uma casa eficiente",
+    title: "Como montar uma facção eficiente",
     state: "Em breve",
     text:
-      "Roteiro editorial para lideres organizarem cargos, recursos, defesa e comunicacao antes do beta."
+      "Roteiro editorial para líderes organizarem cargos, recursos, defesa e comunicação antes do beta."
   },
   {
     type: "Cronica",
     title: "Primeiras guerras do reino",
     state: "Em breve",
     text:
-      "Espaco para relatos de guerra, vassalagem, rivalidade e mudancas politicas da primeira temporada."
+      "Espaço para relatos de guerra, vassalagem, rivalidade e mudanças políticas da primeira temporada."
   },
   {
     type: "Patch notes",
-    title: "Equilibrio de economia e territorio",
+    title: "Equilíbrio de economia e território",
     state: "Em breve",
     text:
-      "Atualizacoes do mod, ajustes de mercado, custos, claims, buffs e regras de guerra."
+      "Atualizações do mod, ajustes de mercado, custos, claims, buffs e regras de guerra."
   }
 ];
 
 export const chroniclePrinciples = [
-  "Publicar apenas informacao real ou marcada como em breve.",
-  "Usar screenshots e videos do servidor sempre que possivel.",
-  "Transformar mudancas tecnicas em texto claro para jogador e lider."
+  "Publicar apenas informação real ou marcada como em breve.",
+  "Usar screenshots e vídeos do servidor sempre que possível.",
+  "Transformar mudanças técnicas em texto claro para jogador e líder."
 ];
 
 export const toolSummaries = [
   {
     title: "Planejador de Nexus",
-    text: "Calcula HP base, reforco estrutural e cap de chunks por nivel."
+    text: "Calcula HP base, reforço estrutural e cap de chunks por nível."
+  },
+  {
+    title: "Upgrade do Nexus",
+    text: "Mostra ouro, Fama, claims mínimos, War Wins e materiais para subir de nível."
+  },
+  {
+    title: "Upkeep diário",
+    text: "Aplica a fórmula da wiki para custo diário em gold por claims e nível."
+  },
+  {
+    title: "Claim e captura",
+    text: "Estima tempo mínimo e custo em IP conforme tamanho do reino e distância."
   },
   {
     title: "Tributo de vassalagem",
     text: "Mostra 20% de tributo e o saldo restante depois da derrota politica."
   },
   {
-    title: "Transferencia P2P",
-    text: "Aplica a taxa documentada de 5% para entender quanto chega ao alvo."
+    title: "Transferência P2P",
+    text: "Aplica taxa exclusiva de 5%: quem recebe fica com o valor integral e quem envia paga a taxa."
+  },
+  {
+    title: "Cerco ao Nexus",
+    text: "Converte HP, dano por golpe e número de atacantes em tempo estimado."
   },
   {
     title: "Guerra formal",
@@ -908,7 +1058,7 @@ export const roadmap = [
     phase: "Agora",
     title: "Discord e guia oficial",
     state: "Ativo",
-    items: ["Acesso pelo Discord", "Guia de primeiros passos", "Referencia de comandos"]
+    items: ["Acesso pelo Discord", "Guia de primeiros passos", "Referência de comandos"]
   },
   {
     phase: "Beta",
@@ -918,27 +1068,27 @@ export const roadmap = [
   },
   {
     phase: "Temporada",
-    title: "Competicao aberta",
+    title: "Competição aberta",
     state: "Futuro",
-    items: ["Rankings por Fama", "Historia das faccoes", "Midia e highlights reais"]
+    items: ["Rankings por Fama", "História das facções", "Mídia e highlights reais"]
   }
 ];
 
 export const faqItems = [
   {
-    question: "Como crio uma faccao?",
+    question: "Como crio uma facção?",
     answer:
-      "Crafte a Astrea Factions Bench, crafte o Nexus e coloque-o no mundo. Se voce nao tiver faccao, o Painel de Criacao abre automaticamente."
+      "Crafte a Astrea Factions Bench, crafte o Nexus e coloque-o no mundo. Se você não tiver facção, o Painel de Criação abre automaticamente."
   },
   {
-    question: "Por que nao consigo abrir o Painel da Faccao por comando?",
+    question: "Por que não consigo abrir o Painel da Facção por comando?",
     answer:
-      "O design da wiki define o Nexus como centro fisico do poder. O painel abre interagindo diretamente no bloco Nexus."
+      "O Nexus é o centro físico do poder. O painel abre interagindo diretamente no bloco Nexus."
   },
   {
-    question: "Marcar uma faccao como ENEMY inicia guerra?",
+    question: "Marcar uma facção como ENEMY inicia guerra?",
     answer:
-      "Nao. ENEMY e uma etiqueta unilateral. Guerra formal e outro fluxo, custa 5.000 IP e acontece pela aba Diplomacia."
+      "Não. ENEMY é uma etiqueta unilateral. Guerra formal é outro fluxo, custa 5.000 IP e acontece pela aba Diplomacia."
   },
   {
     question: "O que acontece se perder uma guerra?",
@@ -946,8 +1096,8 @@ export const faqItems = [
       "A derrota dispara 3 horas de pilhagem, 7 dias de vassalagem, 20% de tributo ao vencedor e troca de Fama."
   },
   {
-    question: "Como peco suporte?",
+    question: "Como peço suporte?",
     answer:
-      "Use /astrea help open para moderacao ou /astrea bug report para enviar snapshot tecnico do problema."
+      "Use /astrea help open para moderação ou /astrea bug report para enviar snapshot técnico do problema."
   }
 ];

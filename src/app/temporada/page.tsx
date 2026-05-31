@@ -20,8 +20,16 @@ import {
   seasonRules,
   systemShowcase
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
 
 const hallIcons = [Trophy, Crown, ScrollText, Hourglass];
+
+export const metadata = createPageMetadata({
+  title: "Hall da Fama e Temporadas de Astrea",
+  description:
+    "Prévia da Temporada 0 do Astrea Factions, com Hall das Facções e rankings marcados como em breve.",
+  path: "/temporada"
+});
 
 export default function SeasonPage() {
   return (
@@ -39,8 +47,8 @@ export default function SeasonPage() {
               Temporada 0 em breve.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              Esta sera a pagina publica de competicao: regras, Hall das Casas,
-              rankings, cronicas e fechamento da temporada. Por enquanto, tudo
+              Esta será a página pública de competição: regras, Hall das Facções,
+              rankings, crônicas e fechamento da temporada. Por enquanto, tudo
               que depende de dados reais fica marcado como em breve.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -63,7 +71,7 @@ export default function SeasonPage() {
           <div className="season-seal page-reveal">
             <Lock size={34} />
             <p>Em breve</p>
-            <h2 className="display">Hall das Casas</h2>
+            <h2 className="display">Hall das Facções</h2>
             <span>Rankings entram quando a temporada oficial abrir.</span>
           </div>
         </div>
@@ -87,12 +95,12 @@ export default function SeasonPage() {
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
-                Hall das Casas
+                Hall das Facções
               </p>
               <h2 className="display mt-3 text-5xl md:text-6xl">Rankings em breve</h2>
             </div>
             <p className="max-w-xl leading-7 text-zinc-400">
-              A estrutura ja esta pronta para receber dados reais sem inventar
+              A estrutura já está pronta para receber dados reais sem inventar
               placares antes da temporada.
             </p>
           </div>
@@ -121,10 +129,10 @@ export default function SeasonPage() {
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.35fr)_minmax(0,0.65fr)] lg:p-9">
           <div>
-            <h2 className="display text-5xl md:text-6xl">Condicoes de vitoria</h2>
+            <h2 className="display text-5xl md:text-6xl">Condições de vitória</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               O site prepara a leitura competitiva: pessoas, Nexus, guerra e
-              economia. A regra final da temporada sera publicada antes da
+              economia. A regra final da temporada será publicada antes da
               abertura oficial.
             </p>
           </div>

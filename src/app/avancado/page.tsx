@@ -11,6 +11,14 @@ import {
   recipeHighlights,
   warFacts
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "Receitas de Crafting e Progressão Avançada",
+  description:
+    "Receitas avançadas, fórmulas e decisões de líder para território, guerra, economia e Nexus.",
+  path: "/avancado"
+});
 
 export default function AdvancedPage() {
   return (
@@ -22,13 +30,13 @@ export default function AdvancedPage() {
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
             <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-              Avancado
+              Avançado
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
-              Receitas, formulas e decisoes de lider.
+              Receitas, fórmulas e decisões de líder.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              Esta area e para jogadores que ja entenderam o basico e precisam
+              Esta área é para jogadores que já entenderam o básico e precisam
               decidir como crescer sem quebrar o cofre, quando declarar guerra,
               como lidar com vassalagem e quais upgrades priorizar.
             </p>
@@ -47,7 +55,7 @@ export default function AdvancedPage() {
           <div className="hero-console page-reveal">
             <div className="relative z-10">
               <p className="text-[0.68rem] font-bold uppercase text-amber-200">
-                Indice avancado
+                Índice avançado
               </p>
               <div className="mt-5 grid gap-3">
                 {advancedSections.map((section) => (
@@ -87,8 +95,9 @@ export default function AdvancedPage() {
           <div>
             <h2 className="display text-5xl">Receitas essenciais</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              A wiki usa receitas para responder como eu faco X. Aqui ficam
-              os caminhos que mais afetam poder, territorio e risco politico.
+              Receitas respondem “como faço isso?” sem tirar o jogador do
+              fluxo: aqui ficam os caminhos que mais afetam poder, território e
+              risco político.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">
@@ -104,10 +113,11 @@ export default function AdvancedPage() {
 
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
-          <h2 className="display text-5xl">Tabela de progressao do Nexus</h2>
+          <h2 className="display text-5xl">Tabela de progressão do Nexus</h2>
           <p className="mt-4 max-w-3xl leading-7 text-zinc-400">
-            O L5 e o teto atual. L4 exige uma vitoria de guerra; L5 exige Fama,
-            ouro, chunks e materiais raros, mas nao exige war wins adicionais.
+            O L5 é o teto atual. L4 exige uma vitória de guerra; L5 exige Fama,
+            ouro, claims mínimas e materiais raros, mas não exige war wins
+            adicionais.
           </p>
           <div className="mt-8 overflow-x-auto">
             <table className="data-table min-w-[760px]">
@@ -117,8 +127,10 @@ export default function AdvancedPage() {
                   <th>Titulo</th>
                   <th>Fama</th>
                   <th>Gold</th>
-                  <th>Cap de chunks</th>
+                  <th>Claims mínimas</th>
                   <th>War wins</th>
+                  <th>Cap de chunks</th>
+                  <th>Materiais consumidos</th>
                 </tr>
               </thead>
               <tbody>
@@ -128,8 +140,10 @@ export default function AdvancedPage() {
                     <td>{level.title}</td>
                     <td>{level.fame}</td>
                     <td>{level.gold}</td>
-                    <td>{level.chunks}</td>
+                    <td>{level.minChunks}</td>
                     <td>{level.warWins}</td>
+                    <td>{level.chunks}</td>
+                    <td>{level.materials}</td>
                   </tr>
                 ))}
               </tbody>

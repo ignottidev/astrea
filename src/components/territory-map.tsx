@@ -25,7 +25,7 @@ export function TerritoryMap() {
         className="absolute inset-0 h-full w-full"
         viewBox="0 0 100 100"
         role="img"
-        aria-label="Mapa de guerra dos sistemas de territorio do Astrea"
+        aria-label="Mapa de guerra dos sistemas de território do Astrea"
       >
         <defs>
           <filter id="territory-glow">

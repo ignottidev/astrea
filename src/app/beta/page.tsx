@@ -20,8 +20,16 @@ import {
   discordChecklist,
   officialServerProfile
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
 
 const readinessIcons = [Users, Crown, ShieldCheck];
+
+export const metadata = createPageMetadata({
+  title: "Acesso ao Beta Fechado",
+  description:
+    "Como entrar no beta fechado do Astrea Factions pelo Discord oficial e preparar sua facção.",
+  path: "/beta"
+});
 
 export default function BetaPage() {
   return (
@@ -36,11 +44,11 @@ export default function BetaPage() {
               Acesso ao beta
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
-              Entre preparado, nao perdido.
+              Entre preparado, não perdido.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              O beta do Astrea acontece pelo Discord. Esta pagina organiza o
-              caminho certo: entrar, ler, receber cargo, montar casa e chegar
+              O beta do Astrea acontece pelo Discord. Esta página organiza o
+              caminho certo: entrar, ler, receber cargo, montar facção e chegar
               pronto para erguer o primeiro Nexus.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -96,8 +104,8 @@ export default function BetaPage() {
               Checklist antes da janela.
             </h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              O objetivo e reduzir friccao: o jogador entende onde clicar, o que
-              ler, qual cargo buscar e como se organizar antes de entrar.
+              Prepare sua equipe antes da abertura das janelas: defina os cargos
+              de liderança, organize suas rotas e prepare suas claims.
             </p>
           </div>
 
@@ -142,8 +150,8 @@ export default function BetaPage() {
             <div>
               <h2 className="display text-5xl md:text-6xl">Pacto do beta</h2>
               <p className="mt-5 leading-7 text-zinc-400">
-                Astrea precisa de jogador organizado, feedback claro e casas
-                dispostas a testar guerra, economia e territorio de verdade.
+                Astrea precisa de jogador organizado, feedback claro e facções
+                dispostas a testar guerra, economia e território de verdade.
               </p>
             </div>
             <div className="grid gap-4 md:grid-cols-2">

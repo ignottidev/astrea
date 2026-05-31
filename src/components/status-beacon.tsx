@@ -15,16 +15,20 @@ export function StatusBeacon({ initialStatus }: StatusBeaconProps) {
     let cancelled = false;
 
     async function loadStatus() {
-      const response = await fetch("/api/server-status", {
-        cache: "no-store"
-      });
+      try {
+        const response = await fetch("/api/server-status", {
+          cache: "no-store"
+        });
 
-      if (!response.ok || cancelled) {
+        if (!response.ok || cancelled) {
+          return;
+        }
+
+        const payload = (await response.json()) as ServerStatus;
+        setStatus(payload);
+      } catch {
         return;
       }
-
-      const payload = (await response.json()) as ServerStatus;
-      setStatus(payload);
     }
 
     void loadStatus();

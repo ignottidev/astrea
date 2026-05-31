@@ -14,8 +14,16 @@ import {
   serverPillars,
   systemShowcase
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
 
 const pillarIcons = [Crown, Castle, Banknote, Swords];
+
+export const metadata = createPageMetadata({
+  title: "Sobre o Mod Astrea Factions",
+  description:
+    "Conheça o Astrea Factions, servidor Hytale medieval de facções, Nexus, território, ouro e Fama.",
+  path: "/sobre"
+});
 
 export default function AboutPage() {
   return (
@@ -30,13 +38,13 @@ export default function AboutPage() {
               Sobre o servidor
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
-              Um reino de faccoes, magia e conquista.
+              Um reino de facções, magia e conquista.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              Astrea Factions e um servidor Hytale onde cada faccao nasce como
-              uma casa em disputa por terra, ouro e Fama. O centro de poder e o
+              Astrea Factions é um servidor Hytale onde cada facção disputa
+              terra, ouro e Fama. O centro de poder é o
               Nexus: ele funda a capital, abre o painel, sustenta claims e vira
-              o alvo principal quando a guerra comeca.
+              o alvo principal quando a guerra começa.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -102,16 +110,16 @@ export default function AboutPage() {
           <div className="grid gap-6 lg:grid-cols-[minmax(0,0.32fr)_minmax(0,0.68fr)] lg:items-end">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
-                A fantasia jogavel
+                A fantasia jogável
               </p>
               <h2 className="display mt-3 text-5xl md:text-6xl">
-                Vencer exige casa, castelo, cofre e guerra.
+                Vencer exige facção, castelo, cofre e guerra.
               </h2>
             </div>
             <p className="max-w-2xl leading-7 text-zinc-400 lg:justify-self-end">
-              O diferencial de Astrea e transformar regras de Factions em
-              narrativa de reino. Voce nao apenas entra para lutar: voce organiza
-              uma casa, sustenta fronteiras, financia melhorias e decide quando
+              O diferencial de Astrea é transformar regras de Factions em
+              narrativa de reino. Você não apenas entra para lutar: você organiza
+              uma facção, sustenta fronteiras, financia melhorias e decide quando
               vale declarar guerra.
             </p>
           </div>
@@ -139,9 +147,9 @@ export default function AboutPage() {
           <div>
             <h2 className="display text-5xl md:text-6xl">O que torna Astrea diferente</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              A promessa do servidor nao depende de frases genericas. O diferencial
-              esta em sistemas documentados: o Nexus e fisico, a guerra tem custo,
-              o territorio tem regra e a economia pune reinos mal administrados.
+              A promessa do servidor não depende de frases genéricas. O diferencial
+              está nos sistemas: o Nexus é físico, a guerra tem custo, o
+              território tem regra e a economia pune facções mal administradas.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-3">
@@ -160,11 +168,11 @@ export default function AboutPage() {
           <div>
             <h2 className="display text-5xl">Sistemas principais</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              Para novos jogadores, esta e a leitura ideal antes do guia. Ela
-              mostra a funcao de cada sistema sem entrar nas formulas e excecoes.
+              Para novos jogadores, esta é a leitura ideal antes do guia. Ela
+              mostra a função de cada sistema sem entrar nas fórmulas e exceções.
             </p>
             <Link href="/avancado" className="button-secondary mt-7 inline-flex gap-3">
-              Ir para avancado
+              Ir para avançado
               <ArrowRight size={17} />
             </Link>
           </div>

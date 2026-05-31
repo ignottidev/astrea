@@ -17,8 +17,16 @@ import {
   discordInvite,
   mediaSlots
 } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
 
 const typeIcons = [Newspaper, BookOpenText, Feather, ScrollText];
+
+export const metadata = createPageMetadata({
+  title: "Notícias do Servidor, Devlogs e Patch Notes",
+  description:
+    "Área editorial do Astrea Factions para devlogs, guias, patch notes e relatos de temporada.",
+  path: "/cronicas"
+});
 
 export default function ChroniclesPage() {
   return (
@@ -30,15 +38,15 @@ export default function ChroniclesPage() {
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,0.5fr)] lg:items-end">
           <div className="page-hero-copy">
             <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-              Cronicas
+              Crônicas
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
-              Noticias do reino, sem ruido.
+              Notícias do reino, sem ruído.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
               Devlogs, guias, patch notes e relatos de temporada ficam aqui. A
-              pagina nasce organizada para SEO e comunicacao oficial, mas sem
-              inventar noticia antes da primeira janela.
+              página nasce organizada para SEO e comunicação oficial, mas sem
+              inventar notícia antes da primeira janela.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -51,18 +59,18 @@ export default function ChroniclesPage() {
                 <MessageCircle size={17} />
               </a>
               <Link href="/referencia" className="button-secondary inline-flex gap-3">
-                Abrir referencia
+                Abrir referência
                 <ArrowRight size={17} />
               </Link>
             </div>
           </div>
 
           <div className="feature-quote page-reveal">
-            <p>Publicacao oficial</p>
-            <h2 className="display">Cada guerra precisa deixar historia.</h2>
+            <p>Publicação oficial</p>
+            <h2 className="display">Cada guerra precisa deixar história.</h2>
             <span>
-              Quando a temporada abrir, esta area vira o registro publico das
-              casas, rivalidades, ajustes e conquistas.
+              Quando a temporada abrir, esta área vira o registro público das
+              facções, rivalidades, ajustes e conquistas.
             </span>
           </div>
         </div>
@@ -95,8 +103,8 @@ export default function ChroniclesPage() {
           <div>
             <h2 className="display text-5xl md:text-6xl">Linha editorial</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              O objetivo e usar o site para explicar mudancas com clareza e
-              transformar acontecimentos do servidor em memoria publica.
+              O objetivo é usar o site para explicar mudanças com clareza e
+              transformar acontecimentos do servidor em memória pública.
             </p>
           </div>
           <div className="checklist-board">
@@ -115,8 +123,8 @@ export default function ChroniclesPage() {
           <div>
             <h2 className="display text-5xl">Acervo visual</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              Prints e videos reais do servidor devem acompanhar posts de maior
-              impacto: guerras, patches, guias e apresentacao de sistemas.
+              Prints e vídeos reais do servidor devem acompanhar posts de maior
+              impacto: guerras, patches, guias e apresentação de sistemas.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">

@@ -1,6 +1,6 @@
-import { MessageCircle, Menu } from "lucide-react";
+import { ChevronDown, MessageCircle, Menu } from "lucide-react";
 import Link from "next/link";
-import { discordInvite, navItems } from "@/lib/content";
+import { discordInvite, navItems, secondaryNavItems } from "@/lib/content";
 
 export function Header() {
   return (
@@ -20,6 +20,23 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <details className="wiki-menu relative">
+            <summary className="nav-link flex cursor-pointer list-none items-center gap-1 rounded px-3 py-2 transition">
+              Wiki
+              <ChevronDown size={13} />
+            </summary>
+            <div className="wiki-menu-panel absolute right-0 top-10 z-20 grid min-w-52 gap-1 rounded-md border border-white/10 bg-[#0e0c08]/95 p-2 shadow-[0_24px_80px_rgba(0,0,0,.48)] backdrop-blur-xl">
+              {secondaryNavItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="mobile-nav-link rounded px-3 py-2 text-xs font-bold uppercase transition"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </details>
         </nav>
 
         <div className="flex items-center gap-3">
@@ -29,7 +46,7 @@ export function Header() {
             rel="noreferrer"
             target="_blank"
           >
-            Discord
+            Registrar no Beta
             <MessageCircle size={16} strokeWidth={2.4} />
           </a>
 
@@ -50,13 +67,23 @@ export function Header() {
                   {item.label}
                 </Link>
               ))}
+              <div className="my-2 h-px bg-white/10" />
+              {secondaryNavItems.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="mobile-nav-link block rounded px-3 py-3 text-sm font-bold uppercase transition"
+                >
+                  {item.label}
+                </Link>
+              ))}
               <a
                 href={discordInvite}
                 className="button-primary mt-3 inline-flex w-full gap-3"
                 rel="noreferrer"
                 target="_blank"
               >
-                Entrar no Discord
+                Registrar no Beta
                 <MessageCircle size={16} />
               </a>
             </div>

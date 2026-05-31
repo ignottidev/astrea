@@ -7,7 +7,6 @@ import {
   CircleDot,
   Compass,
   Crown,
-  ExternalLink,
   Flag,
   Gem,
   Handshake,
@@ -53,13 +52,19 @@ const campaignHubs = [
   {
     href: "/beta",
     title: "Acesso ao beta",
-    text: "Passo a passo oficial para entrar, pegar cargo e preparar sua casa.",
+    text: "Passo a passo oficial para entrar, pegar cargo e preparar sua facção.",
     icon: MessageCircle
+  },
+  {
+    href: "/regras",
+    title: "Regras",
+    text: "Regulamento do Discord e do servidor in-game para a fase beta.",
+    icon: Shield
   },
   {
     href: "/temporada",
     title: "Temporada",
-    text: "Hall das Casas, regras e rankings preparados com informacoes em breve.",
+    text: "Hall das Facções, regras e rankings preparados com informações em breve.",
     icon: Hourglass
   },
   {
@@ -70,8 +75,8 @@ const campaignHubs = [
   },
   {
     href: "/cronicas",
-    title: "Cronicas",
-    text: "Devlogs, patch notes e relatos do reino quando o beta avancar.",
+    title: "Crônicas",
+    text: "Devlogs, patch notes e relatos do reino quando o beta avançar.",
     icon: Newspaper
   }
 ];
@@ -117,9 +122,9 @@ export default function Home() {
               <span className="block text-[var(--old-gold)]">Factions</span>
             </h1>
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-zinc-200 drop-shadow-[0_4px_20px_rgba(0,0,0,.62)] md:text-xl">
-              Um Factions medieval de casas rivais, fronteiras vivas e guerras
-              com consequencia. Entre no Discord, organize sua casa, erga o
-              Nexus e dispute territorio com estrategia.
+              Um Factions medieval de facções rivais, fronteiras vivas e guerras
+              com consequência. Participe do beta pelo Discord, organize sua
+              facção, erga o Nexus e dispute território com estratégia.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:mt-9">
               <a
@@ -128,7 +133,7 @@ export default function Home() {
                 rel="noreferrer"
                 target="_blank"
               >
-                Entrar no Discord
+                Participar do Beta
                 <ArrowRight size={17} strokeWidth={2.4} />
               </a>
               <Link href="/sobre" className="button-secondary inline-flex gap-3">
@@ -136,6 +141,9 @@ export default function Home() {
                 <BookOpen size={17} strokeWidth={2.4} />
               </Link>
             </div>
+            <p className="mx-auto mt-3 max-w-2xl text-sm font-bold uppercase tracking-[0.08em] text-amber-100/80">
+              Inscrição e liberação de vagas gerenciadas via Discord oficial.
+            </p>
 
             <div className="hero-route mt-8 grid w-full max-w-5xl gap-2 md:grid-cols-4">
               {conquestPath.map((item, index) => (
@@ -189,7 +197,7 @@ export default function Home() {
               Juramento do beta
             </p>
             <h2 className="display mt-3 text-4xl leading-none md:text-5xl">
-              A entrada e pelo Discord. O campo de batalha vem depois.
+              A entrada é pelo Discord. O campo de batalha vem depois.
             </h2>
           </div>
           <div className="grid gap-3 md:grid-cols-3">
@@ -211,12 +219,12 @@ export default function Home() {
                 Central da campanha
               </p>
               <h2 className="display mt-3 text-5xl md:text-6xl">
-                Tudo que prepara uma casa.
+                Tudo que prepara uma facção.
               </h2>
             </div>
             <p className="max-w-xl leading-7 text-zinc-400">
               O site agora funciona como central de entrada, temporada,
-              estrategia e comunicacao oficial do Astrea.
+              estratégia e comunicação oficial do Astrea.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
@@ -240,16 +248,16 @@ export default function Home() {
           <div className="grid gap-6 lg:grid-cols-[minmax(0,0.36fr)_minmax(0,0.64fr)] lg:items-end">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-                Evolucao visual do Nexus
+                Evolução visual do Nexus
               </p>
               <h2 className="display mt-3 text-5xl leading-none md:text-6xl">
-                O cristal cresce com o reino.
+              O cristal cresce com a facção.
               </h2>
             </div>
             <p className="max-w-2xl leading-7 text-zinc-400 lg:justify-self-end">
-              Pela wiki, o Nexus e o nucleo fisico da faccao. Ele nasce no L1,
-              ganha mais HP e aumenta o cap de chunks conforme sobe de nivel.
-              Os loops abaixo mostram os tres primeiros estagios em movimento.
+              O Nexus é o núcleo físico da facção. Ele nasce no L1, ganha mais
+              HP e aumenta o cap de chunks conforme sobe de nível. Os loops
+              abaixo mostram os três primeiros estágios em movimento.
             </p>
           </div>
 
@@ -271,9 +279,9 @@ export default function Home() {
               O mapa nasce do Nexus.
             </h2>
             <p className="mt-6 max-w-sm leading-7 text-zinc-400">
-              A wiki deixa claro: Astrea nao e so PvP. O servidor combina
-              capital, terras contiguas, outposts, economia, diplomacia e guerra
-              com consequencias reais.
+              Astrea não é apenas PvP: o servidor combina gestão da capital,
+              claims de terras contíguas, postos avançados, economia de mercado,
+              diplomacia e guerras com consequências reais.
             </p>
             <div className="mt-8 grid gap-4 text-sm text-zinc-300">
               <Legend color="bg-[#C99643]" label="Nexus e capital" />
@@ -290,13 +298,13 @@ export default function Home() {
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:p-9">
           <div>
             <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
-              Cerco, estandarte e presenca
+              Cerco, estandarte e presença
             </p>
             <h2 className="display mt-3 text-5xl md:text-6xl">A guerra precisa aparecer.</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              Estandartes marcam claims e outposts; arietes vendem a fantasia de
-              cerco que a wiki descreve: abrir caminho, pressionar estruturas e
-              obrigar faccoes a defenderem seu territorio.
+              Estandartes marcam claims e outposts; aríetes de cerco reforçam
+              a jogabilidade tática: use-os para abrir caminhos, forçar entrada
+              em perímetros protegidos e sitiar o Nexus inimigo.
             </p>
             <div className="mt-7 grid gap-3 text-sm text-zinc-300">
               <div className="flex items-center gap-3">
@@ -313,7 +321,7 @@ export default function Home() {
           <div className="grid gap-4 md:grid-cols-2">
             <article className="media-feature-card md:col-span-2">
               <video
-                aria-label="Estandarte de faccao tremulando"
+                aria-label="Estandarte de facção tremulando"
                 autoPlay
                 className="h-full w-full object-cover"
                 loop
@@ -329,7 +337,7 @@ export default function Home() {
                 <p className="text-[0.66rem] font-bold uppercase text-amber-200">
                   Faction Standard
                 </p>
-                <h3 className="display mt-2 text-3xl">Territorio visivel no mundo</h3>
+                <h3 className="display mt-2 text-3xl">Território visível no mundo</h3>
               </div>
             </article>
             {siegeAssets.map((asset) => (
@@ -349,8 +357,8 @@ export default function Home() {
               <h2 className="display mt-3 text-5xl md:text-6xl">O reino antes do beta</h2>
             </div>
             <p className="max-w-xl leading-7 text-zinc-400">
-              Capturas reais do mundo para dar identidade propria ao site antes
-              dos proximos trailers.
+              Capturas reais do mundo para dar identidade própria ao site antes
+              dos próximos trailers.
             </p>
           </div>
           <div className="gallery-grid">
@@ -369,9 +377,8 @@ export default function Home() {
             </p>
             <h2 className="display mt-3 text-5xl md:text-6xl">Sistemas reais da wiki</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              A comunicacao do site agora vende o que o mod ja documenta:
-              menos promessa vaga, mais mecanica concreta para o jogador querer
-              formar uma casa, erguer um Nexus e entrar na disputa por terras.
+              Escolha uma facção, erga um Nexus, dispute claims e transforme
+              economia, diplomacia e guerra em domínio territorial.
             </p>
             <ul className="mt-8 grid gap-4">
               {modFeatures.map((feature) => (
@@ -401,9 +408,9 @@ export default function Home() {
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
-                Mecanicas centrais
+                Mecânicas centrais
               </p>
-              <h2 className="display mt-3 text-5xl md:text-6xl">Como uma casa vence</h2>
+              <h2 className="display mt-3 text-5xl md:text-6xl">Como uma facção vence</h2>
             </div>
             <Link href="/sistemas" className="button-secondary inline-flex gap-3">
               Explorar sistemas
@@ -451,7 +458,7 @@ export default function Home() {
 
       <MotionSection id="roadmap" className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
-          <h2 className="display text-5xl md:text-6xl">Roadmap publico</h2>
+          <h2 className="display text-5xl md:text-6xl">Roadmap público</h2>
           <div className="reveal-line mt-8 h-px bg-gradient-to-r from-[#2F6F4E] via-[#C99643] to-transparent" />
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {roadmap.map((phase) => (
@@ -482,8 +489,8 @@ export default function Home() {
           <div>
             <h2 className="display text-5xl md:text-6xl">Acesso pelo Discord</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              O beta nao usa formulario no site. O jogador entra no Discord
-              oficial, segue os canais fixados e recebe por la todos os passos
+              O beta não usa formulário no site. O jogador entra no Discord
+              oficial, segue os canais fixados e recebe por lá todos os passos
               para liberar o acesso.
             </p>
             <div className="mt-8 grid gap-3">
@@ -522,15 +529,15 @@ export default function Home() {
             />
             <div className="relative z-10 max-w-2xl">
               <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-                Portao do beta
+                Portão do beta
               </p>
               <h3 className="display mt-4 text-5xl leading-none md:text-7xl">
-                Reuna sua casa antes da primeira guerra.
+                Reúna sua facção antes da primeira guerra.
               </h3>
               <p className="mt-5 max-w-xl text-lg leading-8 text-zinc-300">
                 O Discord centraliza regras, avisos, acesso ao beta, recrutamento
-                e organizacao das faccoes. Entre, leia o passo a passo e aguarde
-                as instrucoes da equipe.
+                e organização das facções. Entre, leia o passo a passo e aguarde
+                as instruções da equipe.
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <a
@@ -539,17 +546,8 @@ export default function Home() {
                   rel="noreferrer"
                   target="_blank"
                 >
-                  Abrir Discord oficial
+                  Entrar no Discord Oficial
                   <MessageCircle size={17} />
-                </a>
-                <a
-                  href={discordInvite}
-                  className="button-secondary inline-flex gap-3"
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  discord.gg/jxtsFxTC95
-                  <ExternalLink size={17} />
                 </a>
               </div>
             </div>
@@ -560,10 +558,10 @@ export default function Home() {
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.32fr)_minmax(0,0.68fr)] lg:p-9">
           <div>
-            <h2 className="display text-5xl">FAQ rapido</h2>
+            <h2 className="display text-5xl">FAQ rápido</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               Respostas diretas retiradas dos pontos mais importantes da wiki
-              para reduzir friccao antes do primeiro login.
+              para reduzir fricção antes do primeiro login.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">

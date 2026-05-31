@@ -6,6 +6,14 @@ import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
 import { SiteFooter } from "@/components/site-footer";
 import { commandGroups, faqItems, mediaSlots } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "Comandos e Guia de Referência",
+  description:
+    "Referência de comandos, suporte, preferências e perguntas frequentes do Astrea Factions.",
+  path: "/referencia"
+});
 
 export default function ReferencePage() {
   return (
@@ -17,15 +25,15 @@ export default function ReferencePage() {
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
             <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-              Referencia rapida
+              Referência rápida
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
-              Comandos, suporte e duvidas.
+              Comandos, suporte e dúvidas.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              A maior parte do gameplay acontece no Painel da Faccao, aberto no
-              Nexus. Esta pagina lista os comandos diretos de chat e respostas
-              para problemas comuns antes de chamar a moderacao.
+              A maior parte do gameplay acontece no Painel da Facção, aberto no
+              Nexus. Esta página lista os comandos diretos de chat e respostas
+              para problemas comuns antes de chamar a moderação.
             </p>
             <Link href="/avancado" className="button-primary mt-8 inline-flex gap-3">
               Ver area avancada
@@ -49,7 +57,7 @@ export default function ReferencePage() {
                     <thead>
                       <tr>
                         <th>Comando</th>
-                        <th>Descricao</th>
+                        <th>Descrição</th>
                         <th>Quem usa</th>
                         <th>Limite / custo</th>
                       </tr>
@@ -88,13 +96,13 @@ export default function ReferencePage() {
             <MessageSquareWarning className="text-amber-200" size={32} strokeWidth={1.8} />
             <h2 className="display mt-6 text-3xl">Bug report</h2>
             <p className="mt-3 text-sm leading-6 text-zinc-400">
-              /astrea bug report envia snapshot tecnico com mundo, coordenadas,
-              faccao, claim, guerras ativas e logs recentes.
+              /astrea bug report envia snapshot técnico com mundo, coordenadas,
+              facção, claim, guerras ativas e logs recentes.
             </p>
           </article>
           <article className="motion-card lore-card">
             <Settings className="text-emerald-200" size={32} strokeWidth={1.8} />
-            <h2 className="display mt-6 text-3xl">Preferencias</h2>
+            <h2 className="display mt-6 text-3xl">Preferências</h2>
             <p className="mt-3 text-sm leading-6 text-zinc-400">
               /astrea pref list mostra toggles pessoais. Friendly fire, por
               exemplo, so funciona quando os dois jogadores ativam a preferencia.
@@ -108,7 +116,7 @@ export default function ReferencePage() {
           <div>
             <h2 className="display text-5xl">FAQ</h2>
             <p className="mt-5 leading-7 text-zinc-400">
-              Perguntas comuns da wiki reorganizadas para consulta rapida.
+              Perguntas comuns reorganizadas para consulta rápida.
             </p>
           </div>
           <div className="grid gap-4 md:grid-cols-2">

@@ -6,6 +6,14 @@ import { NexusPlanner } from "@/components/nexus-planner";
 import { PageMotion } from "@/components/page-motion";
 import { SiteFooter } from "@/components/site-footer";
 import { discordInvite, toolSummaries } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "Calculadoras e Planejamento de Estratégia",
+  description:
+    "Calculadoras do Astrea Factions para Nexus, upgrades, upkeep, claims, tributo, P2P e cerco.",
+  path: "/ferramentas"
+});
 
 export default function ToolsPage() {
   return (
@@ -23,9 +31,9 @@ export default function ToolsPage() {
               Planeje antes de marchar.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
-              Calculadoras simples com base nas regras publicas do mod:
-              HP do Nexus, cap de chunks, tributo de vassalagem, taxa P2P e
-              resumo de guerra formal.
+              Calculadoras simples com base nas regras públicas do mod:
+              HP do Nexus, upgrade, upkeep, claim, tributo de vassalagem,
+              taxa P2P, cerco e resumo de guerra formal.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -46,10 +54,10 @@ export default function ToolsPage() {
 
           <div className="feature-quote page-reveal">
             <Calculator size={34} />
-            <h2 className="display">Numeros mudam decisoes.</h2>
+            <h2 className="display">Números mudam decisões.</h2>
             <span>
-              Estas ferramentas evitam promessa vaga: cada resultado aponta
-              para uma regra documentada ou para um campo marcado como em breve.
+              Estas ferramentas ajudam líderes a estimar custo, risco e tempo
+              antes de gastar recursos da facção.
             </span>
           </div>
         </div>

@@ -16,13 +16,13 @@ const alegreyaSans = Alegreya_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Astrea | Hytale Factions",
+  title: "Astrea Factions | Servidor Hytale de Guerra Territorial e Economia",
   description:
-    "Astrea e um servidor Hytale Factions em beta fechado, focado em casas de faccao, Nexus, guerra territorial, economia e progressao por Fama.",
+    "Astrea é um servidor Hytale Factions em beta fechado, focado em facções, Nexus, guerra territorial, economia e progressão por Fama.",
   openGraph: {
-    title: "Astrea | Reinos, Nexus e guerra territorial",
+    title: "Astrea Factions | Guerra territorial, Nexus e economia",
     description:
-      "Entre no Discord oficial do Astrea para receber acesso ao beta fechado e preparar sua faccao para Nexus, territorio e guerra.",
+      "Entre no Discord oficial do Astrea para receber acesso ao beta fechado e preparar sua facção para Nexus, território e guerra.",
     url: siteUrl,
     siteName: "Astrea",
     locale: "pt_BR",

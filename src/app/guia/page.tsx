@@ -6,6 +6,14 @@ import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
 import { SiteFooter } from "@/components/site-footer";
 import { discordInvite, firstTenMinutes, mediaSlots, recipeHighlights } from "@/lib/content";
+import { createPageMetadata } from "@/lib/metadata";
+
+export const metadata = createPageMetadata({
+  title: "Guia de Primeiros Passos",
+  description:
+    "Guia inicial do Astrea Factions: lobby, bancada, Nexus, Chunk Zero e primeiros passos.",
+  path: "/guia"
+});
 
 export default function GuidePage() {
   return (
@@ -17,15 +25,15 @@ export default function GuidePage() {
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
             <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-              Comecando em Astrea
+              Começando em Astrea
             </p>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Do lobby ao primeiro Nexus.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-zinc-300">
               Este caminho resume os primeiros minutos no servidor: ler o lobby,
-              craftar a Bancada de Faccoes, criar o Nexus, plantar a Chunk Zero e
-              abrir o Painel da Faccao para organizar seu reino.
+              craftar a Bancada de Facções, criar o Nexus, plantar a Chunk Zero e
+              abrir o Painel da Facção para organizar sua facção.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
@@ -38,7 +46,7 @@ export default function GuidePage() {
                 <ArrowRight size={17} />
               </a>
               <Link href="/avancado" className="button-secondary inline-flex gap-3">
-                Ver receitas avancadas
+                Ver receitas avançadas
                 <BookOpen size={17} />
               </Link>
             </div>
@@ -77,10 +85,10 @@ export default function GuidePage() {
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:p-9">
           <div>
-            <h2 className="display text-5xl">Depois da fundacao</h2>
+            <h2 className="display text-5xl">Depois da fundação</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               A partir do primeiro Nexus, o jogo deixa de ser tutorial e vira
-              estrategia: expandir sem inflar upkeep, escolher quem vira Officer,
+              estratégia: expandir sem inflar upkeep, escolher quem vira Officer,
               preparar guerra e alimentar o banco.
             </p>
             <Link href="/sistemas" className="button-secondary mt-7 inline-flex gap-3">

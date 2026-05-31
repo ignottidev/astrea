@@ -9,7 +9,11 @@ export async function GET() {
   const presence = await getDiscordPresence();
 
   return NextResponse.json(
-    { ...getServerStatus(), onlineCount: presence?.online ?? null },
+    {
+      ...getServerStatus(),
+      memberCount: presence?.members ?? null,
+      onlineCount: presence?.online ?? null
+    },
     {
       headers: {
         "cache-control": "no-store"

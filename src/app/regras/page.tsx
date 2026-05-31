@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { discordInvite } from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
@@ -24,9 +25,9 @@ export default function RulesPage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={Scale} tone="gold">
               Regulamento oficial
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Competir forte, jogar limpo.
             </h1>
@@ -112,9 +113,9 @@ function RulesPanel({
     <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
       <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
         <div>
-          <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+          <SectionLabel icon={ShieldAlert} tone="gold">
             {eyebrow}
-          </p>
+          </SectionLabel>
           <h2 className="display mt-3 text-5xl md:text-6xl">{title}</h2>
         </div>
         <p className="max-w-xl leading-7 text-zinc-400">

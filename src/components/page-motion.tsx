@@ -100,23 +100,30 @@ export function PageMotion() {
       );
     }
 
-    gsap.utils.toArray<HTMLElement>(".motion-card, .command-row, .page-reveal").forEach((card) => {
-      gsap.fromTo(
-        card,
-        { autoAlpha: 0, y: 30, clipPath: "inset(0 0 14% 0)" },
-        {
-          autoAlpha: 1,
-          y: 0,
-          clipPath: "inset(0 0 0% 0)",
-          duration: 0.76,
-          ease: "power3.out",
-          scrollTrigger: {
-            trigger: card,
-            start: "top 94%"
-          }
-        }
-      );
-    });
+    // Revelação em onda: cards do mesmo grupo entram juntos, com stagger,
+    // em vez de cada card disparar isolado (sensação mais viva e coordenada).
+    const revealTargets = ".motion-card, .command-row, .page-reveal";
+    const cards = gsap.utils.toArray<HTMLElement>(revealTargets);
+
+    if (cards.length > 0) {
+      gsap.set(cards, { autoAlpha: 0, y: 32, scale: 0.985 });
+
+      ScrollTrigger.batch(cards, {
+        start: "top 90%",
+        onEnter: (batch) =>
+          gsap.to(batch, {
+            autoAlpha: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.7,
+            ease: "power3.out",
+            stagger: 0.09,
+            overwrite: true
+          })
+      });
+
+      ScrollTrigger.refresh();
+    }
 
     const mediaOrbits = gsap.utils.toArray<HTMLElement>(".media-frame-standard");
 

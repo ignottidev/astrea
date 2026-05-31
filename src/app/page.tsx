@@ -12,6 +12,7 @@ import {
   Handshake,
   Hammer,
   Hourglass,
+  Images,
   MessageCircle,
   Newspaper,
   Shield,
@@ -24,6 +25,7 @@ import { HeroVisual } from "@/components/hero-visual";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { StatusBeacon } from "@/components/status-beacon";
 import { TerritoryMap } from "@/components/territory-map";
@@ -49,7 +51,18 @@ import {
 import { getDiscordPresence } from "@/lib/discord-presence";
 import { getServerStatus } from "@/lib/server-status";
 
+const ptNumber = new Intl.NumberFormat("pt-BR");
 const systemIcons = [Crown, Compass, Swords, Handshake, Banknote, Gem, Shield];
+// Ícones por estatística de systemShowcase: Facção, Nexus, Guerra, Economia.
+const showcaseIcons = [Crown, Gem, Swords, Banknote];
+// Emojis por etapa da rota de conquista (ordem de conquestPath).
+const conquestEmoji = ["🤝", "🛡️", "🏰", "⚔️"];
+// Ícone + cor por lore beat (Nexus, Fama, Derrota) para dar ritmo ao grid.
+const loreBeatStyles = [
+  { icon: Gem, color: "text-[var(--old-gold)]" },
+  { icon: Crown, color: "text-emerald-300" },
+  { icon: Swords, color: "text-[#ee9faa]" }
+];
 const campaignHubs = [
   {
     href: "/beta",
@@ -85,7 +98,11 @@ const campaignHubs = [
 
 export default async function Home() {
   const presence = await getDiscordPresence();
-  const status = { ...getServerStatus(), onlineCount: presence?.online ?? null };
+  const status = {
+    ...getServerStatus(),
+    memberCount: presence?.members ?? null,
+    onlineCount: presence?.online ?? null
+  };
   const commandSignals = heroSignals.map((signal, index) =>
     index === 2
       ? {
@@ -147,13 +164,39 @@ export default async function Home() {
             <p className="mx-auto mt-3 max-w-2xl text-sm font-bold uppercase tracking-[0.08em] text-amber-100/80">
               Inscrição e liberação de vagas gerenciadas via Discord oficial.
             </p>
+            {typeof status.memberCount === "number" && status.memberCount > 0 ? (
+              <p className="mx-auto mt-4 flex items-center justify-center gap-2.5 text-sm text-zinc-300">
+                <span className="relative flex h-2 w-2" aria-hidden="true">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300/70" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
+                </span>
+                <span>
+                  <strong className="font-bold text-white">
+                    {ptNumber.format(status.memberCount)}
+                  </strong>{" "}
+                  membros
+                </span>
+                <span className="text-zinc-600">·</span>
+                <span>
+                  <strong className="font-bold text-emerald-200">
+                    {ptNumber.format(status.onlineCount ?? 0)}
+                  </strong>{" "}
+                  online no Discord
+                </span>
+              </p>
+            ) : null}
 
             <div className="hero-route mt-8 grid w-full max-w-5xl gap-2 md:grid-cols-4">
               {conquestPath.map((item, index) => (
                 <div key={item.title} className="hero-route-step">
                   <span>{index + 1}</span>
                   <div>
-                    <p>{item.title}</p>
+                    <p>
+                      <span className="hero-route-emoji" aria-hidden="true">
+                        {conquestEmoji[index]}
+                      </span>
+                      {item.title}
+                    </p>
                     <small>{item.text}</small>
                   </div>
                 </div>
@@ -184,21 +227,27 @@ export default async function Home() {
 
       <MotionSection className="section-frame px-5 py-8 lg:px-8">
         <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-3">
-          {loreBeats.map((beat) => (
-            <article key={beat.title} className="motion-card lore-card">
-              <h2 className="display text-3xl">{beat.title}</h2>
-              <p className="mt-3 text-sm leading-6 text-zinc-400">{beat.text}</p>
-            </article>
-          ))}
+          {loreBeats.map((beat, index) => {
+            const lore = loreBeatStyles[index] ?? loreBeatStyles[0];
+            const LoreIcon = lore.icon;
+
+            return (
+              <article key={beat.title} className="motion-card lore-card">
+                <LoreIcon className={lore.color} size={26} strokeWidth={1.8} />
+                <h2 className="display mt-4 text-3xl">{beat.title}</h2>
+                <p className="mt-3 text-sm leading-6 text-zinc-400">{beat.text}</p>
+              </article>
+            );
+          })}
         </div>
       </MotionSection>
 
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="oath-strip mx-auto grid max-w-7xl gap-4 p-5 md:grid-cols-[minmax(0,0.32fr)_minmax(0,0.68fr)] lg:p-7">
           <div>
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={Handshake} tone="gold">
               Juramento do beta
-            </p>
+            </SectionLabel>
             <h2 className="display mt-3 text-4xl leading-none md:text-5xl">
               A entrada é pelo Discord. O campo de batalha vem depois.
             </h2>
@@ -218,9 +267,9 @@ export default async function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
+              <SectionLabel icon={Compass} tone="green">
                 Central da campanha
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl md:text-6xl">
                 Tudo que prepara uma facção.
               </h2>
@@ -250,9 +299,9 @@ export default async function Home() {
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,0.36fr)_minmax(0,0.64fr)] lg:items-end">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              <SectionLabel icon={Gem} tone="gold">
                 Evolução visual do Nexus
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl leading-none md:text-6xl">
               O cristal cresce com a facção.
               </h2>
@@ -275,9 +324,9 @@ export default async function Home() {
       <MotionSection id="guerra" className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:p-9">
           <div>
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
+            <SectionLabel icon={Flag} tone="green">
               Cartografia de conquista
-            </p>
+            </SectionLabel>
             <h2 className="display mt-3 text-5xl leading-none md:text-6xl">
               O mapa nasce do Nexus.
             </h2>
@@ -300,9 +349,9 @@ export default async function Home() {
       <MotionSection className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:p-9">
           <div>
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
+            <SectionLabel icon={Swords} tone="wine">
               Cerco, estandarte e presença
-            </p>
+            </SectionLabel>
             <h2 className="display mt-3 text-5xl md:text-6xl">A guerra precisa aparecer.</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               Estandartes marcam claims e outposts; aríetes de cerco reforçam
@@ -354,9 +403,9 @@ export default async function Home() {
         <div className="mx-auto max-w-7xl">
           <div className="mb-6 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              <SectionLabel icon={Images} tone="gold">
                 Galeria in-game
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl md:text-6xl">O reino antes do beta</h2>
             </div>
             <p className="max-w-xl leading-7 text-zinc-400">
@@ -375,9 +424,9 @@ export default async function Home() {
       <MotionSection id="mod-exclusivo" className="px-5 py-8 lg:px-8">
         <div className="panel mx-auto grid max-w-7xl gap-8 p-6 lg:grid-cols-[minmax(0,0.36fr)_minmax(0,0.64fr)] lg:p-9">
           <div>
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={Crown} tone="gold">
               Factions medieval-fantasia
-            </p>
+            </SectionLabel>
             <h2 className="display mt-3 text-5xl md:text-6xl">Sistemas reais da wiki</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               Escolha uma facção, erga um Nexus, dispute claims e transforme
@@ -410,9 +459,9 @@ export default async function Home() {
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-emerald-200">
+              <SectionLabel icon={Shield} tone="green">
                 Mecânicas centrais
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl md:text-6xl">Como uma facção vence</h2>
             </div>
             <Link href="/sistemas" className="button-secondary inline-flex gap-3">
@@ -421,9 +470,13 @@ export default async function Home() {
             </Link>
           </div>
           <div className="showcase-grid mt-8">
-            {systemShowcase.map((item) => (
+            {systemShowcase.map((item, index) => {
+              const ShowcaseIcon = showcaseIcons[index] ?? Crown;
+
+              return (
               <article key={item.title} className="showcase-card motion-card">
-                <p className="text-[0.68rem] font-bold uppercase text-amber-200">
+                <p className="flex items-center gap-2 text-[0.68rem] font-bold uppercase text-amber-200">
+                  <ShowcaseIcon size={15} strokeWidth={2.2} />
                   {item.title}
                 </p>
                 <div className="mt-5 flex items-end gap-3">
@@ -434,7 +487,8 @@ export default async function Home() {
                 </div>
                 <p className="mt-5 text-sm leading-6 text-zinc-400">{item.text}</p>
               </article>
-            ))}
+              );
+            })}
           </div>
           <div className="mt-4 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
             {factionSystems.slice(0, 4).map((system, index) => {
@@ -535,9 +589,11 @@ export default async function Home() {
                 <Crown size={13} />
                 {founderReward.badge}
               </span>
-              <p className="mt-4 text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
-                Portão do beta
-              </p>
+              <div className="mt-4">
+                <SectionLabel icon={Flag} tone="gold">
+                  Portão do beta
+                </SectionLabel>
+              </div>
               <h3 className="display mt-4 text-5xl leading-none md:text-7xl">
                 Reúna sua facção antes da primeira guerra.
               </h3>

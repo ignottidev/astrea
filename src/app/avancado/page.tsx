@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import {
   advancedSections,
@@ -29,9 +30,9 @@ export default function AdvancedPage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={ScrollText} tone="gold">
               Avançado
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Receitas, fórmulas e decisões de líder.
             </h1>

@@ -6,8 +6,9 @@ export type ServerStatus = {
   message: string;
   discordInvite: string | null;
   updatedAt: string;
-  // Preenchido pela rota/SSR a partir do widget do Discord; null quando
-  // indisponível ou desabilitado. getServerStatus não define este campo.
+  // Preenchidos pela rota/SSR a partir da API de convite do Discord; null
+  // quando indisponível. getServerStatus não define estes campos.
+  memberCount?: number | null;
   onlineCount?: number | null;
 };
 

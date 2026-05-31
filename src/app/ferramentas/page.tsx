@@ -4,6 +4,7 @@ import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { NexusPlanner } from "@/components/nexus-planner";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { discordInvite, toolSummaries } from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
@@ -24,9 +25,9 @@ export default function ToolsPage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,0.5fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={Calculator} tone="gold">
               Ferramentas
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Planeje antes de marchar.
             </h1>

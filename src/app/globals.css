@@ -175,6 +175,42 @@ input:focus-visible,
   text-transform: uppercase;
 }
 
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid;
+  border-radius: 999px;
+  padding: 0.34rem 0.74rem 0.34rem 0.62rem;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.section-label svg {
+  flex: none;
+}
+
+.section-label-gold {
+  border-color: rgba(201, 150, 67, 0.34);
+  background: rgba(201, 150, 67, 0.1);
+  color: #f3d493;
+}
+
+.section-label-green {
+  border-color: rgba(47, 111, 78, 0.46);
+  background: rgba(47, 111, 78, 0.14);
+  color: #8fe3b6;
+}
+
+.section-label-wine {
+  border-color: rgba(143, 47, 60, 0.46);
+  background: rgba(143, 47, 60, 0.16);
+  color: #ee9faa;
+}
+
 .brand-name {
   text-shadow: 0 0 24px rgba(201, 150, 67, 0.12);
 }
@@ -518,8 +554,16 @@ input:focus-visible,
 }
 
 .hero-route-step p {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   color: var(--moon-white);
   font-weight: 900;
+}
+
+.hero-route-emoji {
+  font-size: 0.95rem;
+  line-height: 1;
 }
 
 .hero-route-step small {
@@ -677,11 +721,11 @@ input:focus-visible,
 .compact-media-note::before {
   position: absolute;
   left: 0;
+  right: 0;
   top: 0;
-  bottom: 0;
-  width: 3px;
+  height: 1px;
   content: "";
-  background: linear-gradient(180deg, rgba(201, 150, 67, 0.74), rgba(47, 111, 78, 0.4));
+  background: linear-gradient(90deg, transparent, rgba(201, 150, 67, 0.55), transparent);
 }
 
 .step-card > span {
@@ -1153,12 +1197,12 @@ input:focus-visible,
 .lore-card::before {
   position: absolute;
   left: 0;
+  right: 0;
   top: 0;
-  bottom: 0;
-  width: 3px;
+  height: 1px;
   pointer-events: none;
   content: "";
-  background: linear-gradient(180deg, rgba(201, 150, 67, 0.72), rgba(47, 111, 78, 0.42));
+  background: linear-gradient(90deg, transparent, rgba(201, 150, 67, 0.5), transparent);
 }
 
 .lore-card > * {
@@ -1230,11 +1274,11 @@ input:focus-visible,
 .showcase-card::before {
   position: absolute;
   left: 0;
+  right: 0;
   top: 0;
-  bottom: 0;
-  width: 3px;
+  height: 1px;
   content: "";
-  background: linear-gradient(180deg, rgba(201, 150, 67, 0.78), rgba(47, 111, 78, 0.42));
+  background: linear-gradient(90deg, transparent, rgba(201, 150, 67, 0.55), transparent);
 }
 
 .showcase-card {
@@ -1636,6 +1680,30 @@ input:focus-visible,
     background-position:
       120px -180px,
       212px -220px;
+  }
+}
+
+.nexus-halo {
+  animation: nexus-pulse 3.4s ease-in-out infinite;
+}
+
+@keyframes nexus-pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.war-front-line {
+  animation: war-front 1s linear infinite;
+}
+
+@keyframes war-front {
+  to {
+    stroke-dashoffset: -10;
   }
 }
 

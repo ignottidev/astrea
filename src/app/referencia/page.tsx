@@ -4,6 +4,7 @@ import { Header } from "@/components/header";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { commandGroups, faqItems, mediaSlots } from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
@@ -24,9 +25,9 @@ export default function ReferencePage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={HelpCircle} tone="gold">
               Referência rápida
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Comandos, suporte e dúvidas.
             </h1>

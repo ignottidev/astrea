@@ -1,27 +1,44 @@
 export type DiscordPresence = {
+  members: number;
   online: number;
 };
 
-// ID do servidor (guild) oficial do Astrea. Sobrescrevível por env var.
-const DEFAULT_GUILD_ID = "1499825547566518403";
+// Código do convite oficial. Sobrescrevível derivando de ASTREA_DISCORD_INVITE.
+const DEFAULT_INVITE_CODE = "27pN9eRUFW";
 
-// Busca a contagem de membros online via widget público do Discord.
-// Requer o Widget habilitado no servidor (Configurações do servidor > Widget).
-// Em qualquer falha retorna null, mantendo a UI intacta (nenhum dado falso ou
-// zerado é exibido).
+function resolveInviteCode() {
+  const fromEnv = process.env.ASTREA_DISCORD_INVITE?.trim();
+
+  if (fromEnv) {
+    try {
+      const code = new URL(fromEnv).pathname.replace(/^\/+/, "");
+      if (code) {
+        return code;
+      }
+    } catch {
+      // Cai no default abaixo.
+    }
+  }
+
+  return DEFAULT_INVITE_CODE;
+}
+
+// Lê contagem de membros e online via API pública de convites do Discord
+// (with_counts). Não exige Widget habilitado. Em qualquer falha retorna null,
+// mantendo a UI intacta (nenhum dado falso ou zerado é exibido).
 export async function getDiscordPresence(): Promise<DiscordPresence | null> {
-  const guildId = process.env.ASTREA_DISCORD_GUILD_ID?.trim() || DEFAULT_GUILD_ID;
+  const code = resolveInviteCode();
 
-  if (!/^\d{5,25}$/.test(guildId)) {
+  if (!/^[A-Za-z0-9-]{2,32}$/.test(code)) {
     return null;
   }
 
   try {
     const response = await fetch(
-      `https://discord.com/api/v10/guilds/${guildId}/widget.json`,
+      `https://discord.com/api/v10/invites/${code}?with_counts=true`,
       {
-        // Cache no servidor por 2 minutos para não bater na API a cada request.
-        next: { revalidate: 120 }
+        // Cache no servidor por 5 minutos: evita bater na API a cada request.
+        next: { revalidate: 300 }
       }
     );
 
@@ -29,14 +46,22 @@ export async function getDiscordPresence(): Promise<DiscordPresence | null> {
       return null;
     }
 
-    const payload = (await response.json()) as { presence_count?: unknown };
-    const online = Number(payload.presence_count);
+    const payload = (await response.json()) as {
+      approximate_member_count?: unknown;
+      approximate_presence_count?: unknown;
+    };
 
-    if (!Number.isFinite(online) || online <= 0) {
+    const members = Number(payload.approximate_member_count);
+    const online = Number(payload.approximate_presence_count);
+
+    if (!Number.isFinite(members) || members <= 0) {
       return null;
     }
 
-    return { online: Math.floor(online) };
+    return {
+      members: Math.floor(members),
+      online: Number.isFinite(online) && online > 0 ? Math.floor(online) : 0
+    };
   } catch {
     return null;
   }

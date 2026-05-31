@@ -11,6 +11,7 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import {
   betaAccessSteps,
@@ -41,9 +42,9 @@ export default function BetaPage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.48fr)_minmax(0,0.52fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={MessageCircle} tone="gold">
               Acesso ao beta
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               Entre preparado, não perdido.
             </h1>
@@ -70,9 +71,9 @@ export default function BetaPage() {
           </div>
 
           <div className="panel page-reveal p-5 lg:p-7">
-            <p className="text-[0.68rem] font-bold uppercase tracking-[0.18em] text-amber-200">
+            <SectionLabel icon={ShieldCheck} tone="gold">
               Perfil oficial do servidor
-            </p>
+            </SectionLabel>
             <div className="profile-grid mt-5">
               {officialServerProfile.map((item) => (
                 <div key={item.label} className="profile-row">

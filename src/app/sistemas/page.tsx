@@ -16,6 +16,7 @@ import { Header } from "@/components/header";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { TerritoryMap } from "@/components/territory-map";
 import {
@@ -49,9 +50,9 @@ export default function SystemsPage() {
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.48fr)_minmax(0,0.52fr)] lg:items-end">
           <div className="page-hero-copy">
-            <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+            <SectionLabel icon={Shield} tone="gold">
               Sistemas principais
-            </p>
+            </SectionLabel>
             <h1 className="page-title display mt-4 max-w-4xl leading-[0.9]">
               O manual de guerra do reino.
             </h1>
@@ -85,9 +86,9 @@ export default function SystemsPage() {
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,0.34fr)_minmax(0,0.66fr)] lg:items-end">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              <SectionLabel icon={Crown} tone="gold">
                 Condições de domínio
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl md:text-6xl">
                 A temporada é vencida em quatro frentes.
               </h2>
@@ -145,9 +146,9 @@ export default function SystemsPage() {
         <div className="panel mx-auto max-w-7xl p-6 lg:p-9">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="text-[0.72rem] font-bold uppercase tracking-[0.22em] text-amber-200">
+              <SectionLabel icon={Gem} tone="gold">
                 Evolução do Nexus
-              </p>
+              </SectionLabel>
               <h2 className="display mt-3 text-5xl md:text-6xl">Da fundação ao império</h2>
             </div>
             <Shield className="text-amber-200" size={42} strokeWidth={1.5} />

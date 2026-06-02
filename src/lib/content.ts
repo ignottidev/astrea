@@ -1,3 +1,5 @@
+import { resolvePublicDiscordInvite } from "./discord";
+
 export const navItems = [
   { href: "/", label: "Início" },
   { href: "/beta", label: "Beta" },
@@ -15,7 +17,95 @@ export const secondaryNavItems = [
   { href: "/sobre", label: "Sobre" }
 ];
 
-export const discordInvite = "https://discord.gg/27pN9eRUFW";
+export const discordInvite = resolvePublicDiscordInvite();
+
+export const hytaleMedia = {
+  heroCastle: {
+    src: "/media/hytale/roddan-lonely-castle.webp",
+    alt: "Castelo medieval envolto por nevoa em uma montanha"
+  },
+  nightCastle: {
+    src: "/media/hytale/roddan-night-castle.webp",
+    alt: "Castelo iluminado durante a noite"
+  },
+  ruinedCastle: {
+    src: "/media/hytale/roddan-castle-ruins.webp",
+    alt: "Castelo escuro visto contra um ceu verde de tempestade"
+  },
+  riverFortress: {
+    src: "/media/hytale/river-fortress.webp",
+    alt: "Fortaleza de pedra proxima a um rio e floresta"
+  },
+  pvpBattle: {
+    src: "/media/hytale/pvp-battle.webp",
+    alt: "Dois jogadores duelando com armas em uma construcao medieval"
+  },
+  combatPostcard: {
+    src: "/media/hytale/combat-postcard.webp",
+    alt: "Jogador armado em combate contra outro lutador"
+  },
+  dungeonCombat: {
+    src: "/media/hytale/dungeon-combat.webp",
+    alt: "Jogador segurando uma espada em um dungeon com inimigos"
+  },
+  stoneCircleCrystals: {
+    src: "/media/hytale/stone-circle-crystals.webp",
+    alt: "Cristais verdes brilhando dentro de um circulo de pedra"
+  },
+  crystalPanorama: {
+    src: "/media/hytale/crystal-panorama.webp",
+    alt: "Panorama com cristais verdes em destaque no terreno"
+  },
+  iceCaveCrystals: {
+    src: "/media/hytale/ice-cave-crystals.webp",
+    alt: "Caverna gelada iluminada por cristais azuis"
+  },
+  zone3Outpost: {
+    src: "/media/hytale/zone3-outpost.webp",
+    alt: "Posto avancado em ruinas sob neve"
+  },
+  outlanderCamp: {
+    src: "/media/hytale/outlander-camp.webp",
+    alt: "Acampamento fortificado com tochas e nevoa"
+  },
+  zone3Encampment: {
+    src: "/media/hytale/zone3-encampment.webp",
+    alt: "Acampamento noturno com fogueiras e construcoes"
+  },
+  otiumMarket: {
+    src: "/media/hytale/otium-market.webp",
+    alt: "Mercado medieval com tendas e predios de pedra"
+  },
+  scavengerTreasure: {
+    src: "/media/hytale/scavenger-treasure.webp",
+    alt: "Pilha de ouro e tesouros em uma sala escura"
+  },
+  mineEntrance: {
+    src: "/media/hytale/mine-entrance.webp",
+    alt: "Entrada de mina com trilhos, madeira e pedra"
+  },
+  crafting: {
+    src: "/media/hytale/crafting.webp",
+    alt: "Personagem em uma bancada de crafting dentro de uma sala"
+  },
+  autumnForest: {
+    src: "/media/hytale/autumn-forest.webp",
+    alt: "Floresta outonal vista atraves de uma estrutura de pedra"
+  }
+} as const;
+
+export const pageHeroBackdrops = {
+  beta: { ...hytaleMedia.outlanderCamp, position: "center 48%" },
+  regras: { ...hytaleMedia.ruinedCastle, position: "center 38%" },
+  temporada: { ...hytaleMedia.nightCastle, position: "center 48%" },
+  sistemas: { ...hytaleMedia.riverFortress, position: "center 48%" },
+  ferramentas: { ...hytaleMedia.iceCaveCrystals, position: "center 52%" },
+  cronicas: { ...hytaleMedia.autumnForest, position: "center 48%" },
+  guia: { ...hytaleMedia.mineEntrance, position: "center 48%" },
+  referencia: { ...hytaleMedia.crystalPanorama, position: "center 50%" },
+  avancado: { ...hytaleMedia.scavengerTreasure, position: "center 46%" },
+  sobre: { ...hytaleMedia.heroCastle, position: "center 50%" }
+} as const;
 
 export const heroSignals = [
   {
@@ -765,12 +855,12 @@ export const mediaSlots = [
   },
   {
     type: "image",
-    title: "Panorama do Reino",
+    title: "Fronteira fortificada",
     description:
-      "Visão ampla do território para dar escala ao mundo, aos rios, fortalezas e rotas de expansão.",
-    target: "Referência",
-    src: "/media/astrea/realm-panorama.webp",
-    alt: "Panorama amplo do reino Astrea com rios, montanhas e construções medievais"
+      "Fortaleza no rio para explicar rotas, fronteiras, claims e leitura territorial antes da guerra.",
+    target: "Referência / Sistemas",
+    src: hytaleMedia.riverFortress.src,
+    alt: hytaleMedia.riverFortress.alt
   }
 ];
 
@@ -815,26 +905,51 @@ export const visualGallery = [
     text: "Primeira impressão do reino: água, montanhas, muralhas e rotas naturais para expansão."
   },
   {
+    title: "Fronteira no rio",
+    src: hytaleMedia.riverFortress.src,
+    alt: hytaleMedia.riverFortress.alt,
+    text: "Fortaleza, rio e floresta reforçam a ideia de claims, rotas e pontos de defesa."
+  },
+  {
+    title: "Duelo pela muralha",
+    src: hytaleMedia.pvpBattle.src,
+    alt: hytaleMedia.pvpBattle.alt,
+    text: "Imagem direta de espada, defesa e conflito para dar peso à promessa de guerra."
+  },
+  {
+    title: "Círculo de cristais",
+    src: hytaleMedia.stoneCircleCrystals.src,
+    alt: hytaleMedia.stoneCircleCrystals.alt,
+    text: "Cristais e rito visual conectam o visitante ao Nexus como coração da facção."
+  },
+  {
+    title: "Mercado do reino",
+    src: hytaleMedia.otiumMarket.src,
+    alt: hytaleMedia.otiumMarket.alt,
+    text: "Comércio, banco e ouro deixam claro que a guerra também é sustentada por economia."
+  },
+  {
+    title: "Acampamento de campanha",
+    src: hytaleMedia.outlanderCamp.src,
+    alt: hytaleMedia.outlanderCamp.alt,
+    text: "Tochas, portões e neblina ajudam a vender a preparação antes da primeira janela."
+  },
+  {
     title: "Santuário do Nexus",
     src: "/media/astrea/nexus-shrine-night.webp",
     alt: "Santuário noturno de madeira e tochas no território Astrea",
     text: "Ambiente de base e reunião para facções que querem transformar um claim em fortaleza."
-  },
-  {
-    title: "Panorama de guerra",
-    src: "/media/astrea/realm-panorama.webp",
-    alt: "Mapa amplo do reino com rios, vilas, montanhas e campos",
-    text: "Escala territorial para mostrar que rotas, pontes, rios e montanhas importam no jogo político."
-  },
-  {
-    title: "Estandarte da facção",
-    src: "/media/astrea/faction-standard-balcony.webp",
-    alt: "Estandarte azul em uma fortificação de madeira e pedra",
-    text: "Identidade visual da facção no mundo, ligada a claims, defesa e leitura de território."
   }
 ];
 
 export const siegeAssets = [
+  {
+    title: "Duelo armado",
+    src: hytaleMedia.pvpBattle.src,
+    alt: hytaleMedia.pvpBattle.alt,
+    text:
+      "Espada, movimento e confronto direto reforçam que a disputa de território termina no campo de batalha."
+  },
   {
     title: "Aríete de campanha",
     src: "/media/astrea/siege-ram-cart.webp",

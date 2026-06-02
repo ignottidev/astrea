@@ -3,12 +3,14 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { PageHeroBackdrop } from "@/components/page-hero-backdrop";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import {
   advancedSections,
   economyFacts,
   nexusLevels,
+  pageHeroBackdrops,
   recipeHighlights,
   warFacts
 } from "@/lib/content";
@@ -28,6 +30,7 @@ export default function AdvancedPage() {
       <Header />
 
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
+        <PageHeroBackdrop {...pageHeroBackdrops.avancado} />
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
             <SectionLabel icon={ScrollText} tone="gold">

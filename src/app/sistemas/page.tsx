@@ -16,6 +16,7 @@ import { Header } from "@/components/header";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { PageHeroBackdrop } from "@/components/page-hero-backdrop";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { TerritoryMap } from "@/components/territory-map";
@@ -25,6 +26,7 @@ import {
   discordInvite,
   mediaSlots,
   nexusLevels,
+  pageHeroBackdrops,
   relicSystems,
   systemShowcase,
   techCategories,
@@ -48,6 +50,7 @@ export default function SystemsPage() {
       <Header />
 
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
+        <PageHeroBackdrop {...pageHeroBackdrops.sistemas} />
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.48fr)_minmax(0,0.52fr)] lg:items-end">
           <div className="page-hero-copy">
             <SectionLabel icon={Shield} tone="gold">

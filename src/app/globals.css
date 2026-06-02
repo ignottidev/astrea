@@ -184,9 +184,8 @@ input:focus-visible,
   padding: 0.34rem 0.74rem 0.34rem 0.62rem;
   font-size: 0.66rem;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.04em;
   line-height: 1;
-  text-transform: uppercase;
 }
 
 .section-label svg {
@@ -246,7 +245,15 @@ input:focus-visible,
 }
 
 .nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
   white-space: nowrap;
+}
+
+.brand-lockup {
+  min-height: 44px;
 }
 
 .header-discord {
@@ -265,12 +272,27 @@ input:focus-visible,
 }
 
 .mobile-nav-link {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
   color: rgba(244, 234, 210, 0.82);
+}
+
+.wiki-menu-panel .mobile-nav-link {
+  min-height: 44px;
 }
 
 .mobile-nav-link:hover {
   color: var(--parchment);
   background: rgba(201, 150, 67, 0.1);
+}
+
+.site-footer nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
 }
 
 .footer-mark {
@@ -307,7 +329,8 @@ input:focus-visible,
 }
 
 .page-title {
-  font-size: clamp(2.85rem, 7.2vw, 6.25rem);
+  font-size: clamp(2.85rem, 6vw, 5.25rem);
+  text-wrap: balance;
 }
 
 @media (min-width: 640px) {
@@ -318,19 +341,19 @@ input:focus-visible,
 
 @media (min-width: 768px) {
   .hero-title {
-    font-size: 6.2rem;
+    font-size: 5.4rem;
   }
 }
 
 @media (min-width: 1280px) {
   .hero-title {
-    font-size: 8rem;
+    font-size: 6rem;
   }
 }
 
 @media (min-width: 1536px) {
   .hero-title {
-    font-size: 8.8rem;
+    font-size: 6rem;
   }
 }
 
@@ -603,6 +626,28 @@ input:focus-visible,
 .page-hero > * {
   position: relative;
   z-index: 1;
+}
+
+.page-hero > .page-hero-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.page-hero-backdrop img {
+  opacity: 0.46;
+  filter: saturate(1.08) contrast(1.14) brightness(0.82);
+}
+
+.page-hero-backdrop::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background:
+    radial-gradient(ellipse at 22% 36%, rgba(5, 5, 10, 0.5), transparent 34rem),
+    linear-gradient(90deg, rgba(5, 5, 10, 0.94), rgba(5, 5, 10, 0.64) 48%, rgba(5, 5, 10, 0.86)),
+    linear-gradient(180deg, rgba(10, 9, 6, 0.26), var(--obsidian) 96%);
 }
 
 .hero-console {
@@ -1491,6 +1536,12 @@ input:focus-visible,
 .data-table code {
   color: #f6d996;
   font-size: 0.86rem;
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .relic-card {

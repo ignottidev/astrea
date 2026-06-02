@@ -4,9 +4,16 @@ import { Header } from "@/components/header";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { PageHeroBackdrop } from "@/components/page-hero-backdrop";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
-import { discordInvite, firstTenMinutes, mediaSlots, recipeHighlights } from "@/lib/content";
+import {
+  discordInvite,
+  firstTenMinutes,
+  mediaSlots,
+  pageHeroBackdrops,
+  recipeHighlights
+} from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata = createPageMetadata({
@@ -23,6 +30,7 @@ export default function GuidePage() {
       <Header />
 
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
+        <PageHeroBackdrop {...pageHeroBackdrops.guia} />
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.52fr)_minmax(0,0.48fr)] lg:items-end">
           <div className="page-hero-copy">
             <SectionLabel icon={BookOpen} tone="gold">

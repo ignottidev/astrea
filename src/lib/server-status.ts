@@ -1,3 +1,5 @@
+import { resolvePublicDiscordInvite } from "./discord";
+
 export type ServerStatus = {
   name: "Astrea";
   phase: string;
@@ -12,14 +14,7 @@ export type ServerStatus = {
   onlineCount?: number | null;
 };
 
-const DEFAULT_DISCORD_INVITE = "https://discord.gg/27pN9eRUFW";
 const DEFAULT_STATUS_MESSAGE = "Acesso ao beta centralizado no Discord oficial do Astrea.";
-const ALLOWED_DISCORD_HOSTS = new Set([
-  "discord.gg",
-  "www.discord.gg",
-  "discord.com",
-  "www.discord.com"
-]);
 
 type StatusEnv = Partial<
   Record<
@@ -35,26 +30,6 @@ type StatusEnv = Partial<
 function cleanPublicText(value: string | undefined) {
   const cleanValue = value?.trim();
   return cleanValue ? cleanValue : null;
-}
-
-function cleanDiscordInvite(value: string | undefined) {
-  const cleanValue = cleanPublicText(value);
-
-  if (!cleanValue) {
-    return DEFAULT_DISCORD_INVITE;
-  }
-
-  try {
-    const url = new URL(cleanValue);
-
-    if (url.protocol !== "https:" || !ALLOWED_DISCORD_HOSTS.has(url.hostname)) {
-      return DEFAULT_DISCORD_INVITE;
-    }
-
-    return url.href;
-  } catch {
-    return DEFAULT_DISCORD_INVITE;
-  }
 }
 
 export function getServerStatus(env?: StatusEnv): ServerStatus {
@@ -77,7 +52,7 @@ export function getServerStatus(env?: StatusEnv): ServerStatus {
         : "discord",
     nextTestWindow: cleanPublicText(source.ASTREA_NEXT_TEST_WINDOW),
     message: cleanPublicText(source.ASTREA_STATUS_MESSAGE) || DEFAULT_STATUS_MESSAGE,
-    discordInvite: cleanDiscordInvite(source.ASTREA_DISCORD_INVITE),
+    discordInvite: resolvePublicDiscordInvite(source.ASTREA_DISCORD_INVITE),
     updatedAt: new Date().toISOString()
   };
 }

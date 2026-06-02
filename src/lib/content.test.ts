@@ -9,9 +9,11 @@ import {
   firstTenMinutes,
   heroSignals,
   hallOfHouses,
+  hytaleMedia,
   mediaSlots,
   nexusLevels,
   nexusCrystalLoops,
+  pageHeroBackdrops,
   recipeHighlights,
   seasonPreview,
   siegeAssets,
@@ -77,17 +79,29 @@ describe("wiki-backed content model", () => {
     expect(mediaSlots).toHaveLength(5);
     expect(mediaSlots.some((slot) => slot.type === "video")).toBe(true);
     expect(mediaSlots.every((slot) => Boolean(slot.src))).toBe(true);
+    expect(mediaSlots.at(-1)?.src).toBe(hytaleMedia.riverFortress.src);
     expect(heroSignals[1].value).toBe("Painel da Facção");
   });
 
   it("maps the delivered image and video assets into public content", () => {
     expect(nexusCrystalLoops.map((loop) => loop.level)).toEqual(["L1", "L2", "L3"]);
     expect(nexusCrystalLoops.every((loop) => loop.src.endsWith(".webm"))).toBe(true);
-    expect(visualGallery).toHaveLength(4);
+    expect(visualGallery).toHaveLength(7);
+    expect(visualGallery.map((asset) => asset.src)).toEqual(
+      expect.arrayContaining([
+        hytaleMedia.riverFortress.src,
+        hytaleMedia.pvpBattle.src,
+        hytaleMedia.stoneCircleCrystals.src,
+        hytaleMedia.otiumMarket.src,
+        hytaleMedia.outlanderCamp.src
+      ])
+    );
     expect(siegeAssets.map((asset) => asset.title)).toEqual([
+      "Duelo armado",
       "Aríete de campanha",
       "Aríete manual"
     ]);
+    expect(Object.values(pageHeroBackdrops).every((asset) => asset.src.startsWith("/media/hytale/"))).toBe(true);
   });
 
   it("separates public server overview from advanced reference", () => {

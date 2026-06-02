@@ -19,13 +19,12 @@ export function PageMotion() {
     if (heroCrest) {
       gsap.fromTo(
         heroCrest,
-        { autoAlpha: 0, scale: 0.72, rotate: 32, filter: "blur(10px)" },
+        { autoAlpha: 0, scale: 0.82, rotate: 32 },
         {
           autoAlpha: 1,
           scale: 1,
           rotate: 45,
-          filter: "blur(0px)",
-          duration: 1.05,
+          duration: 0.9,
           ease: "expo.out"
         }
       );
@@ -38,13 +37,12 @@ export function PageMotion() {
     if (heroItems.length > 0) {
       gsap.fromTo(
         heroItems,
-        { autoAlpha: 0, y: 30, filter: "blur(10px)" },
+        { autoAlpha: 0, y: 18 },
         {
           autoAlpha: 1,
           y: 0,
-          filter: "blur(0px)",
-          duration: 0.9,
-          stagger: 0.08,
+          duration: 0.68,
+          stagger: 0.055,
           ease: "power3.out"
         }
       );
@@ -73,13 +71,12 @@ export function PageMotion() {
     if (consoleItems.length > 0) {
       gsap.fromTo(
         consoleItems,
-        { autoAlpha: 0, x: 34, filter: "blur(10px)" },
+        { autoAlpha: 0, x: 28 },
         {
           autoAlpha: 1,
           x: 0,
-          filter: "blur(0px)",
           delay: 0.28,
-          duration: 0.86,
+          duration: 0.7,
           ease: "power3.out"
         }
       );

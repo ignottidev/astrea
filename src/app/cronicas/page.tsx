@@ -10,13 +10,15 @@ import Link from "next/link";
 import { Header } from "@/components/header";
 import { MotionSection } from "@/components/motion-section";
 import { PageMotion } from "@/components/page-motion";
+import { PageHeroBackdrop } from "@/components/page-hero-backdrop";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import {
   chroniclePrinciples,
   chronicles,
   discordInvite,
-  mediaSlots
+  mediaSlots,
+  pageHeroBackdrops
 } from "@/lib/content";
 import { createPageMetadata } from "@/lib/metadata";
 
@@ -36,6 +38,7 @@ export default function ChroniclesPage() {
       <Header />
 
       <section className="page-hero px-5 pb-10 pt-28 lg:px-8 lg:pb-14">
+        <PageHeroBackdrop {...pageHeroBackdrops.cronicas} />
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,0.5fr)] lg:items-end">
           <div className="page-hero-copy">
             <SectionLabel icon={Newspaper} tone="gold">

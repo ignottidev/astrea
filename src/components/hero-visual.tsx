@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { hytaleMedia } from "@/lib/content";
 
 export function HeroVisual() {
   return (
@@ -6,11 +7,10 @@ export function HeroVisual() {
       <Image
         alt=""
         className="hero-background-image object-cover"
-        fetchPriority="high"
         fill
-        loading="eager"
+        priority
         sizes="100vw"
-        src="/media/astrea/realm-harbor-hero.webp"
+        src={hytaleMedia.heroCastle.src}
       />
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(201,150,67,0.2),transparent_28%),radial-gradient(ellipse_at_50%_70%,rgba(47,111,78,0.18),transparent_34%),linear-gradient(90deg,rgba(5,5,10,.95)_0%,rgba(5,5,10,.72)_50%,rgba(5,5,10,.95)_100%)]" />
       <div className="cartography-grid absolute inset-0" />

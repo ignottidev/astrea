@@ -10,7 +10,10 @@ export function Header() {
           <span className="display brand-name text-2xl leading-none md:text-3xl">Astrea</span>
         </Link>
 
-        <nav className="nav-rail hidden items-center gap-2 text-[0.7rem] font-bold uppercase lg:flex">
+        <nav
+          aria-label="Navegação principal"
+          className="nav-rail hidden items-center gap-2 text-[0.7rem] font-bold uppercase lg:flex"
+        >
           {navItems.map((item) => (
             <Link
               key={item.href}

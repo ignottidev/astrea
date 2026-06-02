@@ -21,6 +21,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { Header } from "@/components/header";
+import { HeroTitle } from "@/components/hero-title";
 import { HeroVisual } from "@/components/hero-visual";
 import { MediaFrame } from "@/components/media-frame";
 import { MotionSection } from "@/components/motion-section";
@@ -137,10 +138,7 @@ export default async function Home() {
                 src="/media/astrea/astrea-logo.png"
               />
             </div>
-            <h1 className="hero-title display mx-auto mt-7 max-w-[980px] leading-[0.86] text-white drop-shadow-[0_10px_44px_rgba(0,0,0,.58)]">
-              <span className="block">Astrea</span>
-              <span className="block text-[var(--old-gold)]">Factions</span>
-            </h1>
+            <HeroTitle />
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-zinc-200 drop-shadow-[0_4px_20px_rgba(0,0,0,.62)] md:text-xl">
               Um Factions medieval de facções rivais, fronteiras vivas e guerras
               com consequência. Participe do beta pelo Discord, organize sua
@@ -165,7 +163,7 @@ export default async function Home() {
               Inscrição e liberação de vagas gerenciadas via Discord oficial.
             </p>
             {typeof status.memberCount === "number" && status.memberCount > 0 ? (
-              <p className="mx-auto mt-4 flex items-center justify-center gap-2.5 text-sm text-zinc-300">
+              <p className="hero-presence mx-auto mt-4 flex items-center justify-center gap-2.5 text-sm text-zinc-300">
                 <span className="relative flex h-2 w-2" aria-hidden="true">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300/70" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
@@ -355,8 +353,8 @@ export default async function Home() {
             <h2 className="display mt-3 text-5xl md:text-6xl">A guerra precisa aparecer.</h2>
             <p className="mt-5 leading-7 text-zinc-400">
               Estandartes marcam claims e outposts; aríetes de cerco reforçam
-              a jogabilidade tática: use-os para abrir caminhos, forçar entrada
-              em perímetros protegidos e sitiar o Nexus inimigo.
+              a jogabilidade tática; espadas e linha de frente deixam claro que
+              cada avanço precisa ser defendido no campo.
             </p>
             <div className="mt-7 grid gap-3 text-sm text-zinc-300">
               <div className="flex items-center gap-3">
@@ -367,11 +365,16 @@ export default async function Home() {
                 <Hammer size={18} className="text-amber-200" />
                 Aríetes reforçam a leitura de cerco e invasão.
               </div>
+              <div className="flex items-center gap-3">
+                <Swords size={18} className="text-amber-200" />
+                Duelo e coordenação decidem quem alcança o Nexus.
+              </div>
             </div>
           </div>
 
           <div className="grid gap-4 md:grid-cols-2">
-            <article className="media-feature-card md:col-span-2">
+            <ImageFeatureCard asset={siegeAssets[0]} />
+            <article className="media-feature-card">
               <video
                 aria-label="Estandarte de facção tremulando"
                 autoPlay
@@ -392,7 +395,7 @@ export default async function Home() {
                 <h3 className="display mt-2 text-3xl">Território visível no mundo</h3>
               </div>
             </article>
-            {siegeAssets.map((asset) => (
+            {siegeAssets.slice(1).map((asset) => (
               <ImageFeatureCard key={asset.title} asset={asset} />
             ))}
           </div>
@@ -633,7 +636,7 @@ export default async function Home() {
           </div>
           <div className="grid gap-4 md:grid-cols-2">
             {faqItems.slice(0, 4).map((item) => (
-              <details key={item.question} className="rounded border border-white/10 bg-white/[0.025] p-4">
+              <details key={item.question} className="faq-item rounded border border-white/10 bg-white/[0.025] p-4">
                 <summary className="cursor-pointer font-semibold text-zinc-100">
                   {item.question}
                 </summary>

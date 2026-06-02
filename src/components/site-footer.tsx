@@ -26,7 +26,10 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="grid gap-5">
-          <nav className="flex flex-wrap gap-4 text-xs font-bold uppercase text-zinc-300">
+          <nav
+            aria-label="Navegação do rodapé"
+            className="flex flex-wrap gap-4 text-xs font-bold uppercase text-zinc-300"
+          >
             {[...navItems, ...secondaryNavItems].map((item) => (
               <Link key={item.href} href={item.href} className="hover:text-[var(--old-gold)]">
                 {item.label}

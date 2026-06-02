@@ -1,0 +1,286 @@
+[
+  {
+    "id": 530,
+    "file": "/media/hytale/roddan-lonely-castle.webp",
+    "role": "Hero principal / castelo e escala medieval",
+    "caption": "Castello solitario di Roddan",
+    "galleryUrl": "https://hytale.it/gallery/image/530-castello-solitario-di-roddan/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5c829ba536e672001743d596_roddan_lonely_castle.jpg.b18a4838e3d638c565521f10a27fd72c.jpg",
+    "category": "Screenshots",
+    "tags": [
+      "costruzione",
+      "zona3"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 302,
+    "file": "/media/hytale/roddan-night-castle.webp",
+    "role": "Temporada / Hall das faccoes",
+    "caption": "Castello di Roddan",
+    "galleryUrl": "https://hytale.it/gallery/image/302-castello-di-roddan/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_05/5eaaeb8d26563f00171074e7_roddan.png.982cb3273727aee52880cf38be4c34fb.png",
+    "category": "Screenshots",
+    "tags": [
+      "costruzione",
+      "notte",
+      "player"
+    ]
+  },
+  {
+    "id": 632,
+    "file": "/media/hytale/roddan-castle-ruins.webp",
+    "role": "Regras / guerra justa",
+    "caption": "Castello di Roddan 2",
+    "galleryUrl": "https://hytale.it/gallery/image/632-castello-di-roddan-2/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5e7ba42b3c9a2a0010679378_98___roddan_castle_2.jpg.04b93621fa543cc8043660bcf475765e.jpg",
+    "category": "Screenshots",
+    "tags": [],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 806,
+    "file": "/media/hytale/river-fortress.webp",
+    "role": "Territorio / fronteira no rio",
+    "caption": "Fortezza sul fiume",
+    "galleryUrl": "https://hytale.it/gallery/image/806-fortezza-sul-fiume/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_08/5cf77a2cf2e0410a51bb59892366e30a_river_fort.png.d00a1cbd38e5b07580cad681bbbabd19.png",
+    "category": "Screenshots",
+    "tags": [
+      "alberi",
+      "costruzione",
+      "fiume",
+      "fogliame",
+      "foresta",
+      "panorama",
+      "zona3"
+    ]
+  },
+  {
+    "id": 1004,
+    "file": "/media/hytale/pvp-battle.webp",
+    "role": "Guerra / duelo armado",
+    "caption": "Battaglia PvP",
+    "galleryUrl": "https://hytale.it/gallery/image/1004-battaglia-pvp/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2022_02/FE-YgRoXsAoO_q9.png.686738662c1084e5f525dd23cd8f0c60.png",
+    "category": "Screenshots",
+    "tags": [
+      "armi",
+      "duello",
+      "orbis",
+      "player",
+      "wallpaper"
+    ]
+  },
+  {
+    "id": 875,
+    "file": "/media/hytale/combat-postcard.webp",
+    "role": "Guerra secundaria / combate dinamico",
+    "caption": "Combattimento (Postcard #34)",
+    "galleryUrl": "https://hytale.it/gallery/image/875-combattimento-postcard-34/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2021_06/E4LF2gFX0AAih0o.png.1fd79e4044676ee46a9632895177815a.png",
+    "category": "Screenshots",
+    "tags": [
+      "armature",
+      "armi",
+      "combattimento",
+      "players",
+      "postcard",
+      "vfx"
+    ]
+  },
+  {
+    "id": 814,
+    "file": "/media/hytale/dungeon-combat.webp",
+    "role": "Dungeon / espada e perigo",
+    "caption": "Combattimento nei dungeon (Postcard #1)",
+    "galleryUrl": "https://hytale.it/gallery/image/814-combattimento-nei-dungeon-postcard-1/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2021_05/EhkMiRXXcAESrQn.png.070c8ead578c8a2bef77fd793e05c2d1.png",
+    "category": "Screenshots",
+    "tags": [
+      "armi",
+      "candele",
+      "creature",
+      "cristalli",
+      "dungeon",
+      "mazza",
+      "player",
+      "postcard",
+      "scheletri",
+      "spada"
+    ]
+  },
+  {
+    "id": 677,
+    "file": "/media/hytale/stone-circle-crystals.webp",
+    "role": "Nexus / cristais",
+    "caption": "Cerchi di pietra",
+    "galleryUrl": "https://hytale.it/gallery/image/677-cerchi-di-pietra/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5e7ba07d50cbcd001176c61f_40___stone_circle.png.940da2e0c0033fea8bfff5e95639f2f9.png",
+    "category": "Screenshots",
+    "tags": [
+      "cerchio-magico",
+      "cristalli",
+      "wallpaper"
+    ]
+  },
+  {
+    "id": 855,
+    "file": "/media/hytale/crystal-panorama.webp",
+    "role": "Nexus / mapa e territorio",
+    "caption": "Panorama Zona 1 (Postcard #19)",
+    "galleryUrl": "https://hytale.it/gallery/image/855-panorama-zona-1-postcard-19/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2021_02/EumtkywXUAEfCAF.png.4e7224b71c88ca92869c1666973aa582.png",
+    "category": "Screenshots",
+    "tags": [
+      "cristalli",
+      "panorama",
+      "postcard",
+      "zona1"
+    ]
+  },
+  {
+    "id": 866,
+    "file": "/media/hytale/ice-cave-crystals.webp",
+    "role": "Ferramentas / calculo frio e cristais",
+    "caption": "Grotta di ghiaccio (Postcard #26)",
+    "galleryUrl": "https://hytale.it/gallery/image/866-grotta-di-ghiaccio-postcard-26/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2021_04/EzGwNQFWUAMuTtK.png.4f62d06057ff6af45ea996f6e111211d.png",
+    "category": "Screenshots",
+    "tags": [
+      "cristalli",
+      "ghiaccio",
+      "postcard",
+      "zona3"
+    ]
+  },
+  {
+    "id": 826,
+    "file": "/media/hytale/zone3-outpost.webp",
+    "role": "Outpost / posto avancado",
+    "caption": "Avamposto Zona 3 (Postcard #9)",
+    "galleryUrl": "https://hytale.it/gallery/image/826-avamposto-zona-3-postcard-9/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_11/Emt_-ltXcAgnIP6.png.68888e1732f040df00957b7adffe8b66.png",
+    "category": "Screenshots",
+    "tags": [
+      "creature",
+      "nevicata",
+      "postcard",
+      "rovine",
+      "scheletri",
+      "wallpaper",
+      "zona3"
+    ]
+  },
+  {
+    "id": 569,
+    "file": "/media/hytale/outlander-camp.webp",
+    "role": "Beta / acampamento e preparacao",
+    "caption": "Atmosfera campo Outlander",
+    "galleryUrl": "https://hytale.it/gallery/image/569-atmosfera-campo-outlander/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5d37259a18cd04001749be54_outlander_camp_atmosphere.jpg.8446a01a3aafcb4ff988ae52ede7b76d.jpg",
+    "category": "Screenshots",
+    "tags": [
+      "accampamento",
+      "outlander",
+      "tempo-atmosferico",
+      "zona3"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 548,
+    "file": "/media/hytale/zone3-encampment.webp",
+    "role": "Discord / faccao reunida",
+    "caption": "Accampamento Zona 3",
+    "galleryUrl": "https://hytale.it/gallery/image/548-accampamento-zona-3/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5cb09f4b36e672001743d5e3_zone_3_encampment_2.jpg.3bbc68ce2d48c9a8d4a23f5e6b884d61.jpg",
+    "category": "Screenshots",
+    "tags": [
+      "accampamento",
+      "wallpaper",
+      "zona3"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 683,
+    "file": "/media/hytale/otium-market.webp",
+    "role": "Economia / mercado",
+    "caption": "Mercato di Otium",
+    "galleryUrl": "https://hytale.it/gallery/image/683-mercato-di-otium/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5eaaeb8d26563f00171074e8_otium_palaces_2.png.46e22479193dce3291b9842eb0c1c848.png",
+    "category": "Screenshots",
+    "tags": [
+      "wallpaper"
+    ]
+  },
+  {
+    "id": 865,
+    "file": "/media/hytale/scavenger-treasure.webp",
+    "role": "Tributo / ouro / pilhagem",
+    "caption": "Tesoro Scavenger (Postcard #25)",
+    "galleryUrl": "https://hytale.it/gallery/image/865-tesoro-scavenger-postcard-25/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2021_04/EyikhMaWEAEj0zo.png.9dbb5390a25507ce2a2f06ae6bfef99d.png",
+    "category": "Screenshots",
+    "tags": [
+      "goblin",
+      "oro",
+      "postcard",
+      "scavenger"
+    ]
+  },
+  {
+    "id": 549,
+    "file": "/media/hytale/mine-entrance.webp",
+    "role": "Guia / mineracao e farm",
+    "caption": "Entrata miniera Zona 3",
+    "galleryUrl": "https://hytale.it/gallery/image/549-entrata-miniera-zona-3/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_07/5cb09f4b36e672001743d5e4_zone_3_mine_entrance.jpg.64c74dc52540d85f61004e4c39d231f5.jpg",
+    "category": "Screenshots",
+    "tags": [
+      "cart",
+      "caverna",
+      "wallpaper",
+      "zona3"
+    ],
+    "width": 1920,
+    "height": 1080
+  },
+  {
+    "id": 1072,
+    "file": "/media/hytale/crafting.webp",
+    "role": "Craft / primeiros passos",
+    "caption": "Crafting",
+    "galleryUrl": "https://hytale.it/gallery/image/1072-crafting/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2022_07/115170f5441a496beba1cc17b99a8044.png.dfe99ba6dd4612a4cb4ce4dc808bd1b1.png",
+    "category": "Screenshots",
+    "tags": [
+      "crafting"
+    ]
+  },
+  {
+    "id": 829,
+    "file": "/media/hytale/autumn-forest.webp",
+    "role": "Cronicas / atmosfera editorial",
+    "caption": "Foresta autunnale (Postcard #12)",
+    "galleryUrl": "https://hytale.it/gallery/image/829-foresta-autunnale-postcard-12/",
+    "sourceUrl": "https://cdn.hytale.it/portal/monthly_2020_12/EoaGyTvW8AQ9n6K.png.4aac989052f0eaa29e480dc5bbd14143.png",
+    "category": "Screenshots",
+    "tags": [
+      "alberi",
+      "autunno",
+      "fiume",
+      "fogliame",
+      "foresta",
+      "postcard",
+      "transizione",
+      "wallpaper",
+      "zona1"
+    ]
+  }
+]

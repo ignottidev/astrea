@@ -1,37 +1,15 @@
+import { resolveDiscordInviteCode } from "./discord";
+
 export type DiscordPresence = {
   members: number;
   online: number;
 };
 
-// Código do convite oficial. Sobrescrevível derivando de ASTREA_DISCORD_INVITE.
-const DEFAULT_INVITE_CODE = "27pN9eRUFW";
-
-function resolveInviteCode() {
-  const fromEnv = process.env.ASTREA_DISCORD_INVITE?.trim();
-
-  if (fromEnv) {
-    try {
-      const code = new URL(fromEnv).pathname.replace(/^\/+/, "");
-      if (code) {
-        return code;
-      }
-    } catch {
-      // Cai no default abaixo.
-    }
-  }
-
-  return DEFAULT_INVITE_CODE;
-}
-
-// Lê contagem de membros e online via API pública de convites do Discord
-// (with_counts). Não exige Widget habilitado. Em qualquer falha retorna null,
-// mantendo a UI intacta (nenhum dado falso ou zerado é exibido).
+// Le contagem de membros e online via API publica de convites do Discord
+// (with_counts). Nao exige Widget habilitado. Em qualquer falha retorna null,
+// mantendo a UI intacta (nenhum dado falso ou zerado sera exibido).
 export async function getDiscordPresence(): Promise<DiscordPresence | null> {
-  const code = resolveInviteCode();
-
-  if (!/^[A-Za-z0-9-]{2,32}$/.test(code)) {
-    return null;
-  }
+  const code = resolveDiscordInviteCode();
 
   try {
     const response = await fetch(

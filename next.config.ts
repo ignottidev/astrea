@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 // A Content-Security-Policy é definida dinamicamente (com nonce) em
-// src/middleware.ts. Aqui ficam apenas os headers de segurança estáticos.
+// src/proxy.ts. Aqui ficam apenas os headers de segurança estáticos.
 const securityHeaders = [
   {
     key: "Referrer-Policy",
